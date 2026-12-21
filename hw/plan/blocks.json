@@ -1,0 +1,100 @@
+{
+  "name": "id12-roadcount-a",
+  "goal": "RoadCount ข้อ 1 (แทร็ก A) เลขผู้สอบ 12: เว็บ Next.js+PostgreSQL+docker compose (พอร์ต 3430) + สคริปต์เทรน/ประเมิน/serve/loadgen ของ YOLO11s + เอกสาร + ชุดทดสอบ ตามโครง repo ใน /workspace/final-hw/brief-a/FORMATS-AND-REPO.md ก่อนเริ่มทุกบล็อกให้อ่าน /workspace/final-hw/brief-a/TEAM-RULES.md, /workspace/final-hw/HANDOFF.md และไฟล์ brief-a ที่เกี่ยวกับบล็อกตัวเอง (PROBLEM.md, RUBRIC.md, WEB-SPEC.md, EVIDENCE-AND-SERVING.md, FORMATS-AND-REPO.md, TRAINING-RECIPE.md) path ผลทั้งหมดอยู่ใต้รากของ repo (= cwd) เช่น hw/docs/... ห้ามเห็นหรือใช้ชุดวัดผลลับ ห้ามแสดงความลับ ห้าม push ห้ามใช้ GPU",
+  "blocks": [
+    {
+      "id": "B01", "title": "โครง hw/ + สัญญากลาง CONTRACT.md", "size": "M", "depends_on": [], "skill": "yolo", "difficulty": 4,
+      "output": "hw/docs/CONTRACT.md",
+      "done": "มีโครงโฟลเดอร์ hw/ ครบตาม FORMATS-AND-REPO.md และ CONTRACT.md ครบ 8 หัวข้อ: service/พอร์ต · env + .env.example · HTTP contract web-NGINX-upstream (raw.boxes, X-Request-Id, X-Upstream, Bearer) · ตาราง DB/Outbox · data-testid/data-* ทั้งหมด · schema ของ predictions/loadgen_raw/summary/failover_timeline · แผนที่ไฟล์→บล็อกเจ้าของ · interface ฟังก์ชันกติกา R1-R4/G1-G12 (JS ใน web และ Python mirror ใน ai/eval ใช้ test vectors ชุดเดียวกันที่ hw/test/vectors/rules-vectors.json เจ้าของคือ B04)",
+      "detail": "บล็อกแรก: เขียนสัญญาที่ทุกบล็อกอ่าน อย่าเขียนโค้ดแอป ใช้ค่าตายตัวจาก WEB-SPEC.md/EVIDENCE-AND-SERVING.md/FORMATS-AND-REPO.md (ชื่อ service web db nginx mock-ai-0 mock-ai-1, พอร์ต 3430, upstream 8101-8104 และ 8201-8204, ล็อก NGINX log_format hw) เลือกให้ชัดว่า endpoint ของโมเดลคือ POST /predict รับภาพ (multipart) ตอบ JSON {tag?, raw:{boxes:[{cls,conf,xyxy}],conf_threshold,imgsz}} ฝั่ง mock ใช้ชื่อไฟล์ตามหัวข้อรูปแบบจำลองใน PROBLEM.md สร้าง hw/app/.env.example (ไม่มีความลับจริง)",
+      "timeout": 1800
+    },
+    {
+      "id": "B02", "title": "เอกสารกลุ่ม A: User Stories · Requirements · Design · Test data", "size": "L", "depends_on": ["B01"], "skill": "yolo", "difficulty": 3,
+      "output": "hw/docs/DESIGN.md",
+      "done": "มีครบ 5 ไฟล์ใน hw/docs: USER-STORIES.md (≥15 เรื่อง Must/Should/Could อ้างบทสัมภาษณ์ผู้ใช้ 3 บทบาท) · REQUIREMENTS.md (FR · BR G1-G12+R1-R4 ค่าขอบ 3 จุดตรงโจทย์ · NFR≥6 พร้อม SLO p95≤500ms error<1% และเกณฑ์คุณภาพ · ตาราง US→REQ ครอบทุก Must) · DESIGN.md (Mermaid 4 ภาพ Architecture/ER/Sequence/State · API contract Dispatcher-NGINX · Outbox/Dispatcher G3-G6 · ข้อกำหนดเว็บเพื่อการตรวจครบ 5 ส่วน) · TEST-DATA.md (ข้อมูลค่าขอบทุกจุด R1-R4) · BUGS-SECRET.md (3 กติกาที่ผิดพร้อมค่าขอบที่ผิด)",
+      "detail": "เกณฑ์คะแนน A1 A2a A2b A2c A3a A3b A3c A4 ใน RUBRIC.md ต้องครบทุกข้อ อ้างคำพูดจากหัวข้อ 1.1 ใน PROBLEM.md ตรง ๆ ไม่แต่งเพิ่ม Mermaid ต้องเรนเดอร์บน GitHub ได้ (ตรวจไวยากรณ์) BUGS-SECRET.md เป็นไฟล์ที่ผู้ทดสอบ (B14) ไม่เปิดก่อนรัน BUG-HUNT",
+      "timeout": 2400
+    },
+    {
+      "id": "B03", "title": "ภาพประกอบเว็บ: โลโก้ + ภาพสถานะว่าง", "size": "S", "depends_on": [], "skill": "image", "difficulty": 1,
+      "output": "hw/app/web/public/roadcount-logo.png",
+      "done": "PNG โลโก้ RoadCount (ถนนและรถ สีสุภาพ พื้นโปร่ง) ใช้ในหัวเว็บ",
+      "timeout": 900
+    },
+    {
+      "id": "B04", "title": "กติกา R1-R4/G1-G12 + DB schema + Outbox + Dispatcher", "size": "L", "depends_on": ["B01"], "skill": "cyolo", "difficulty": 3,
+      "output": "hw/app/web/lib/rules.mjs",
+      "done": "rules.mjs (ฟังก์ชันล้วน R1-R4 G1-G12 ตาม PROBLEM.md) + hw/test/vectors/rules-vectors.json (ค่าขอบทุกจุดทั้ง 3 ด้านของ R1-R4 และ G1-G12) + hw/app/web/db/schema.sql + outbox/dispatcher module (G4 ด่วนไม่เกิน 4 ติดกัน, G5 ลองซ้ำ 3 ครั้ง, SKIP LOCKED) และ node --test ผ่านทั้งหมดโดยไม่ใช้ DB จริง",
+      "detail": "คิดสถานะที่เว็บเท่านั้น ฝั่ง GPU ส่งเฉพาะ raw อย่าเดาเกณฑ์ ใช้ตารางค่าขอบใน PROBLEM.md เทียบเป็นจำนวนเต็ม ตรวจ R4 จากภาพจริงเสมอ (ด้านสั้น<320) แม้ในโหมดจำลอง",
+      "timeout": 2400
+    },
+    {
+      "id": "B05", "title": "เว็บ API: auth · สิทธิ์ · ส่งชุด · ผล · แก้ผล · รายงาน · telemetry · test API · health", "size": "L", "depends_on": ["B04"], "skill": "cyolo", "difficulty": 3,
+      "output": "hw/app/web/server.mjs",
+      "done": "server.mjs + Dockerfile ของ web: /api/health={status:ok} · ล็อกอิน 4 บัญชี (รหัสผ่าน Hw-test-pass) · G1-G3 G6(429+Retry-After) G8 G9 G11 G12 · /api/test/reset และ /api/test/dispatcher (ต้องมี X-Test-Key) · data-seq/data-attempts · /telemetry ข้อมูล upstream (data-state up/down ตามนิยาม) · build-stamp data · บริการรันได้ด้วย node โดยไม่มี GPU และ node --test ของ API ผ่าน",
+      "detail": "อ่าน hw/docs/CONTRACT.md และโมดูลของ B04 เท่านั้น ห้ามแก้ไฟล์ B04 หน้าเว็บ UI เป็นของ B06 ให้ B05 เปิด route ที่ UI ต้องใช้ตาม CONTRACT",
+      "timeout": 2400
+    },
+    {
+      "id": "B06", "title": "UI Next.js ทุกหน้า + data-testid + build-stamp", "size": "L", "depends_on": ["B05", "B03"], "skill": "yolo", "difficulty": 3,
+      "output": "hw/app/web/pages/index.jsx",
+      "done": "หน้า /login /submit /results /report /telemetry ภาษาไทย มี data-testid และ data-* ครบตามตารางใน WEB-SPEC.md ทุกแถว · build-stamp ท้ายทุกหน้า · /results ไม่แบ่งหน้า ≥300 แถว · ผู้ไม่มีสิทธิ์ถูกพากลับ /login หรือ 403 · next build ผ่าน",
+      "timeout": 2400
+    },
+    {
+      "id": "B07", "title": "docker compose + NGINX (จำลอง) + mock-ai + BUG_MODE", "size": "M", "depends_on": ["B05"], "skill": "cyolo", "difficulty": 2,
+      "output": "hw/app/docker-compose.yml",
+      "done": "docker-compose.yml ชื่อ service web db nginx mock-ai-0 mock-ai-1 · nginx least_conn + failover + log_format hw เขียนที่ hw/app/logs/nginx_access.log · mock-ai ตอบตามชื่อไฟล์ (poison=500, fail2=500 สองครั้งแรก, MOCK_DELAY_MS) · BUG_MODE=1 ทำกติกาผิด 3 ข้อตาม BUGS-SECRET.md · .env.example ตาม CONTRACT · docker compose config ผ่าน",
+      "detail": "ยังไม่ต้อง build จริงถ้าไม่มี docker ในที่รัน แต่ต้องตรวจ yaml/สคริปต์ด้วยเครื่องมือที่มี อ่านชุดข้อมูลบั๊กจาก hw/docs/BUGS-SECRET.md (B02) ถ้ายังไม่มีไฟล์ให้ใช้ ID กติกาจาก CONTRACT",
+      "timeout": 1800
+    },
+    {
+      "id": "B08", "title": "สคริปต์เตรียมข้อมูล + เทรน YOLO11s ตาม TRAINING-RECIPE", "size": "L", "depends_on": ["B01"], "skill": "yolo", "difficulty": 4,
+      "output": "hw/app/ai/train/train.py",
+      "done": "ai/train/ ติดตั้ง/ตรวจ (pin ultralytics==8.3.230 + polars scipy opencv libgl1) · โหลด Dataset แปลง 12→3 คลาส (class-map.json) · split.json+DATA-CARD.md · train.py ตาม TRAINING-RECIPE (วัดวินาที/epoch → กำหนด epochs ใช้ 40-45 นาที ไม่ใช้ time=, save_period=1, seed จาก nonce ผ่าน env, เขียน train-log.csv/val-log.csv/train-config.json/model-card.json/curves.png ตาม schema ใน FORMATS-AND-REPO.md) · select.py กวาด checkpoint×conf บน validation ด้วย status_agreement · smoke test CPU ผ่านกับ 20 ภาพ",
+      "detail": "ห้ามใช้ split test ห้ามแตะ hidden_eval ถ้าไม่มีอินเทอร์เน็ตหรือชุดข้อมูลให้ทดสอบด้วยภาพสังเคราะห์ขนาดเล็กตามโครงเดียวกัน และบันทึกว่าไม่ได้ทดสอบกับข้อมูลจริง อ่านค่า SEED/NONCE จาก env เท่านั้น ห้ามเขียนค่าลงไฟล์",
+      "timeout": 2400
+    },
+    {
+      "id": "B09", "title": "สคริปต์ประเมิน: validation + ชุดลับผ่าน NGINX + COMPARE", "size": "L", "depends_on": ["B08", "B04"], "skill": "yolo", "difficulty": 3,
+      "output": "hw/app/ai/eval/evaluate.py",
+      "done": "evaluate.py (1) val_predictions.jsonl ตาม schema พร้อม truth (2) ยิงชุดลับผ่าน http://127.0.0.1:8080 ตามลำดับ ORDER ที่คำนวณจาก nonce ส่งพร้อมกัน 4 คำขอ 1 คำขอต่อ id baseline ก่อน trained ไม่ส่งซ้ำ บันทึก error ไม่ตัดทิ้ง บันทึกความคืบหน้าเป็นไฟล์เพื่อ resume (3) rules.py mirror ของ rules.mjs ผ่าน rules-vectors.json เดียวกัน (4) metrics.py คำนวณ status_agreement+WAPE สามคลาสตามตัวอย่างในโจทย์ (ทดสอบด้วยตัวอย่าง 4 ภาพ ได้ 50.0/7.5/0.0/9.1) (5) compare.py สร้างตัวเลขสำหรับ COMPARE.md · ทดสอบกับ mock server ด้วยข้อมูลสังเคราะห์ ผ่าน",
+      "detail": "สคริปต์ต้อง ‘ครั้งเดียวจบ’ สำหรับชุดลับ อย่าให้โค้ดอ่านเนื้อภาพชุดลับเพื่ออย่างอื่นนอกจากส่งให้ NGINX ห้ามบันทึกภาพชุดลับลงที่ใด ๆ นอกเครื่องเช่า",
+      "timeout": 2400
+    },
+    {
+      "id": "B10", "title": "serve บนเครื่องเช่า: FastAPI micro-batch + NGINX GPU + setup", "size": "L", "depends_on": ["B01"], "skill": "cyolo", "difficulty": 3,
+      "output": "hw/app/ai/serve/serve.py",
+      "done": "serve.py (FastAPI + micro-batching ต่อ process, 4 process ต่อ GPU พอร์ต 8101-8104/8201-8204, CUDA_VISIBLE_DEVICES ตามกลุ่ม, สลับน้ำหนัก baseline↔trained, ตอบ raw.boxes ทุกกรอบ conf>=0.10 + conf_threshold + imgsz, ตรวจ Bearer key) · nginx_gpu.conf (least_conn, proxy_next_upstream error timeout non_idempotent, client_max_body_size 32m, log_format hw, ไม่มีคีย์จริง ใช้ include ไฟล์แยก) · start_cluster.sh/stop script (LF) · setup_rented.sh (ตรวจ torch True 2, ติดตั้ง libgl1 libglib2.0-0 nginx) · ทดสอบ import และ unit test บน CPU ผ่าน",
+      "timeout": 2400
+    },
+    {
+      "id": "B11", "title": "loadgen c1/c2/c3 + failover + summary + selfcheck", "size": "L", "depends_on": ["B10"], "skill": "cyolo", "difficulty": 3,
+      "output": "hw/app/ai/loadgen/loadgen.py",
+      "done": "loadgen.py (closed-loop think time 0, ขั้น N ตามโจทย์, warm-up 10s + วัด 60s, หยุดเมื่อไม่ผ่าน SLO 2 ขั้นติดกัน, บันทึก loadgen_raw.jsonl ตาม schema ทุกคำขอ) · failover.py (N_f=max(1,floor(c3*0.5)), 90s, หยุดกลุ่ม GPU 1 ที่วินาที 30, failover_timeline.json) · summarize.py (นิยามเดียวกับ hw_checker nearest-rank p95, capacity, error) · selfcheck.py ตรวจ K7 K8 K9 K10 K11 K12 K15 + โครง repo + เพดานขนาดไฟล์ · ทดสอบกับ mock ผ่าน",
+      "timeout": 2400
+    },
+    {
+      "id": "B12", "title": "เครื่องมือหลักฐาน: dashboard · capture · blur · xfer · ffmpeg · gif · backcheck", "size": "L", "depends_on": ["B01"], "skill": "cyolo", "difficulty": 3,
+      "output": "hw/app/dashboard/index.html",
+      "done": "dashboard 4 ช่อง 1280x720 (Vast Instances, nvidia-smi 2 GPU, กราฟ loss, ความคืบหน้า eval, มุมจอ UTC/nonce/commit/phase) · capture.cjs จับ JPEG q70 กว้าง 1280 ทุก 20 วินาที เขียน .tmp→ตรวจ decode/ขนาด→rename + ฉีด CSS เบลออีเมล/ยอดเงิน/key + ส่งภาพขึ้นเครื่องเช่าทันที · xfer.py แบ่งก้อน+sha256+resume · mk_timelapse.sh (ffmpeg 1 fps) · gif.cjs 960px 10fps ≤20s ≤3MB พร้อม ffprobe ตรวจ · backcheck.cjs (≤60s เบลอข้อมูลส่วนตัว) · destroy ที่ยืนยันอัตโนมัติ · ทดสอบแต่ละตัวกับหน้าจำลอง ผ่าน",
+      "detail": "ห้ามอ่าน/เก็บ storage state ของ Vast.ai ลงใน repo ให้รับ path จาก env เท่านั้น ใช้ Playwright ที่ติดตั้งใน container แล้ว",
+      "timeout": 2400
+    },
+    {
+      "id": "B13", "title": "Test Plan ≥30 เคส + Charters + Exploration (ตรวจไขว้ต่างค่าย)", "size": "M", "depends_on": ["B02"], "skill": "review", "difficulty": 3, "worker": "yolo", "max_rounds": 2,
+      "output": "hw/test/TEST-PLAN.md",
+      "done": "TEST-PLAN.md มี Test Case ≥30 (รหัส TC-...) รวม Test Case ขั้นต่ำของ PROBLEM.md หัวข้อ 9 ครบทุกข้อ (17 ข้อ) · ตาราง Traceability ทุก FR และ BR มี TC ≥1 · Exit Criteria เป็นตัวเลข ≥2 ข้อ · hw/test/CHARTERS.md ≥4 ใบ · ผู้ตรวจ (ต่างค่าย) ระบุข้อบกพร่องและผู้ทำแก้ครบข้อรุนแรงสูง",
+      "detail": "ผู้ทำ = Claude ผู้ตรวจ = Codex เสมอ (เกณฑ์ D3) เขียนผลที่คาดไว้ก่อนผลที่พบใน EXPLORATION เมื่อถึงขั้น B14",
+      "timeout": 2400
+    },
+    {
+      "id": "B14", "title": "รวม: e2e Playwright ทุก TC + GIF + BUG-HUNT + PLAN-REVIEW + เอกสารส่งมอบ", "size": "L", "depends_on": ["B06", "B07", "B09", "B11", "B12", "B13"], "skill": "yolo", "difficulty": 4, "exclusive": true,
+      "output": "hw/DELIVERY.md",
+      "done": "compose ขึ้นใน clone สะอาด health 200 ภายใน 600 วินาที · test/e2e รันทุก TC ผ่านหรือจัดสาเหตุ (เว็บผิด/แผนผิด/สคริปต์ผิด) พร้อม GIF ทุก TC ใน hw/evidence/gif (960px 10fps ≤3MB) · TEST-REPORT.md · EXPLORATION.md · BUG-HUNT.md ตรงผลรัน BUG_MODE=1 ใน hw/test/evidence/bughunt/ · PLAN-REVIEW.md ระบุบัญชี/CLI ผู้ตรวจที่ตรง ledger.jsonl ของ run นี้ · DELIVERY.md ตาราง US→REQ→TC→ผล + ข้อสรุปตาม Exit Criteria · hw/PROMPTS.md · submission.json ตาม FORMATS · README.md ตาม FORMATS (ชื่อ รหัสพนักงาน ใส่เป็น <รอกรอกจากเจ้าของ>) · rubric-check.md ตาราง A1..E3b→ไฟล์→วิธีตรวจ→ผล",
+      "detail": "อ่าน run_id จาก /workspace/plans/id12-roadcount-a/run.json แล้วอ่าน ledger ที่ /workspace/.agent-team/<run_id>/ เพื่อเขียน PLAN-REVIEW.md ให้ตรงของจริง ห้ามเปิด BUGS-SECRET.md ก่อนรัน BUG-HUNT ห้ามแก้ผลทดสอบที่คาดหวังเพื่อให้ผ่าน แก้ไฟล์ของบล็อกอื่นได้เฉพาะบั๊กที่ทดสอบพบ และต้องบันทึกใน TEST-REPORT.md",
+      "timeout": 3000
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 // RU-SYS (TEST-PLAN 2.2): must be the first RU of round A.
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { test, expect, consolePage } from '../lib/fixture.mjs';
 import { APP_DIR, PROJECT, REPO, sh, compose, sleep, BASE } from '../lib/env.mjs';
@@ -10,11 +11,11 @@ test('TC-SYS-1 เปิดระบบใน clone สะอาด · health 20
   test.setTimeout(900000);
   const c = await consolePage(page, 'TC-SYS-1 · git clone → cp .env.example .env → docker compose up -d --build → GET /api/health');
   const cloneRoot = path.resolve(APP_DIR, '../..');
-  // Safety: only a scratch clone under <repo>/.local/ may be deleted and re-cloned.
-  if (!cloneRoot.startsWith(path.join(REPO, '.local') + path.sep)) throw new Error(`APP_DIR must be a clone under .local/ (got ${APP_DIR})`);
+  // Safety: only a scratch clone under <repo>/.local/ or the OS temp folder may be deleted and re-cloned.
+  if (![path.join(REPO, '.local'), os.tmpdir()].some(d => cloneRoot.startsWith(d + path.sep))) throw new Error(`APP_DIR must be a clone under .local/ or ${os.tmpdir()} (got ${APP_DIR})`);
   await c.log(`$ docker compose -p ${PROJECT} down -v   # stop the previous stack`, 'cmd');
   try { compose('down', '-v', '--remove-orphans'); } catch (e) { await c.log(String(e.stderr || e).slice(0, 200), 'dim'); }
-  await c.log(`$ rm -rf ${path.relative(REPO, cloneRoot)} && git clone ${path.relative(REPO, CLONE_SRC)} ${path.relative(REPO, cloneRoot)}`, 'cmd');
+  await c.log(`$ rm -rf ${cloneRoot} && git clone ${CLONE_SRC} ${cloneRoot}`, 'cmd');
   fs.rmSync(cloneRoot, { recursive: true, force: true });
   sh('git', ['clone', '-q', CLONE_SRC, cloneRoot]);
   const head = sh('git', ['-C', cloneRoot, 'rev-parse', '--short=7', 'HEAD']).trim();

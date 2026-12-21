@@ -1,0 +1,50 @@
+[
+ {
+  "user": null,
+  "url": "/login",
+  "http": 200,
+  "text": "hw-12a-xxxxxx · mock · ad37e0e · 2026-12-21T08:13:52Z",
+  "commit": "ad37e0e",
+  "local_utc": "2026-12-21T08:13:52.147Z"
+ },
+ {
+  "user": "staff1",
+  "url": "/submit",
+  "http": 200,
+  "text": "hw-12a-xxxxxx · mock · ad37e0e · 2026-12-21T08:13:53Z",
+  "commit": "ad37e0e",
+  "local_utc": "2026-12-21T08:13:53.156Z"
+ },
+ {
+  "user": "staff1",
+  "url": "/results",
+  "http": 200,
+  "text": "hw-12a-xxxxxx · mock · ad37e0e · 2026-12-21T08:13:54Z",
+  "commit": "ad37e0e",
+  "local_utc": "2026-12-21T08:13:54.058Z"
+ },
+ {
+  "user": "reviewer1",
+  "url": "/report",
+  "http": 200,
+  "text": "hw-12a-xxxxxx · mock · ad37e0e · 2026-12-21T08:13:54Z",
+  "commit": "ad37e0e",
+  "local_utc": "2026-12-21T08:13:54.972Z"
+ },
+ {
+  "user": "admin1",
+  "url": "/telemetry",
+  "http": 200,
+  "text": "hw-12a-xxxxxx · mock · ad37e0e · 2026-12-21T08:13:55Z",
+  "commit": "ad37e0e",
+  "local_utc": "2026-12-21T08:13:55.918Z"
+ },
+ {
+  "user": "staff1",
+  "url": "/telemetry",
+  "http": 403,
+  "text": "hw-12a-xxxxxx · mock · ad37e0e · 2026-12-21T08:13:56Z",
+  "commit": "ad37e0e",
+  "local_utc": "2026-12-21T08:13:56.766Z"
+ }
+]

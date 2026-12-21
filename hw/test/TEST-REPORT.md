@@ -1,6 +1,6 @@
 # รายงานทดสอบ
 
-รวมถึงรอบ 6: ผ่าน 115, ไม่ผ่าน 3 (TC-BLD-1, TC-SEC-2, TC-BUG-1), รอรัน 1 (TC-SYS-1) จาก 119 TC; GIF 118/119 · ดูผลรายข้อและหลักฐานด้านล่าง
+รวมถึงรอบ 7 (clean clone จาก commit `ad37e0e`): ผ่าน 117, ไม่ผ่าน 2 (TC-SEC-2, TC-BUG-1) จาก 119 TC; GIF 119/119 · ผลรายข้อที่ใช้คือผลล่าสุดของแต่ละข้อ ดูหัวข้อรอบ 7 ท้ายไฟล์
 
 รัน unit/script ขณะ BUG_MODE=1 แต่เป็นฟังก์ชันและสคริปต์แยก ไม่เรียก active-rules ของเว็บ; เคสเว็บรัน BUG_MODE=0. รอบ A ไม่ครบตามลำดับ RU ในแผน จึงเป็นผลบางส่วนเท่านั้น. สแนปช็อต clone รอบก่อนมีบันทึก up 121 วินาทีและ health 200 อีก 5 วินาทีใน `evidence/sys/sys1-previous-run.log` แต่ไม่มีผล TC-SYS-1 ตามสคริปต์หรือหลักฐานยืนยัน clone จาก commit ส่งมอบ (repository ยังไม่มี commit); จึงยังไม่ถือว่าผ่าน clean clone. ไม่มีการแก้ไฟล์บล็อกอื่น
 
@@ -109,9 +109,9 @@
 | TC-G12-6 | P2 | ผ่าน | รอบ 3 | มี |
 | TC-G12-7 | P2 | ผ่าน | รอบ 3 | มี |
 | TC-G12-8 | P2 | ผ่าน | รอบ 3 | มี |
-| TC-SYS-1 | P1 | ไม่ได้รันครบ | clone build แบบ offline timeout; ไม่ได้ health | ไม่มี |
-| TC-SYS-2 | P2 | ผ่าน | รอบ 3; SYS-2 ทดสอบ stack เดิม | มี |
-| TC-BLD-1 | P2 | ไม่ผ่าน | สภาพส่งมอบ: ไม่มี commit จริง แสดง unknown; หน้า 403 แสดง stamp แล้ว | มี |
+| TC-SYS-1 | P1 | ผ่าน | รอบ 7: clone `ad37e0e` → up --build 42.5 วิ + health 200 อีก 5.2 วิ = 47.7 วิ (≤600); git status ว่าง | มี |
+| TC-SYS-2 | P2 | ผ่าน | รอบ 7 บน stack จาก clean clone | มี |
+| TC-BLD-1 | P2 | ผ่าน | รอบ 7: ทุกหน้ารวม 403 แสดง `ad37e0e` ตรง HEAD ของ clone (อ่านจาก `/repo-git`, `GIT_COMMIT` ว่าง) | มี |
 | TC-RES-1 | P2 | ผ่าน | รอบ 5; mock stack เดิม | มี |
 | TC-RES-2 | P2 | ผ่าน | รอบ 5; mock stack เดิม | มี |
 | TC-RES-3 | P2 | ผ่าน | รอบ 5; mock stack เดิม | มี |
@@ -119,7 +119,7 @@
 | TC-TAPI-2 | P2 | ผ่าน | รอบ 5; mock stack เดิม | มี |
 | TC-OUT-1 | P2 | ผ่าน | รอบ 5; mock stack เดิม | มี |
 | TC-SEC-1 | P2 | ผ่าน | รอบ 5; mock stack เดิม | มี |
-| TC-SEC-2 | P2 | ไม่ผ่าน | แผน literal grep ชนข้อความปกติ; ดูหลักฐาน | มี |
+| TC-SEC-2 | P2 | ไม่ผ่าน | แผนผิด: literal grep ชนข้อความปกติและไฟล์ผลของตัวเอง; รอบ 7 ผลเดิม | มี |
 | TC-NGX-1 | P2 | ผ่าน | รอบ 5; mock stack เดิม | มี |
 | TC-LB-1 | P1 | ผ่าน | รอบ 5; mock stack เดิม | มี |
 | TC-FO-1 | P1 | ผ่าน | รอบ 5; mock stack เดิม | มี |
@@ -162,3 +162,13 @@ BUG_MODE=1 รอบ 5 รัน G6-1..7 ครบเป็นรายการ
 TC-FLT-1 ครั้งแรก **สคริปต์ผิด**: `ALERT` กรองเหลือหนึ่งแถวถูกต้อง แต่สคริปต์เลือกค่า option ว่างเมื่อกลับทั้งหมด ขณะที่เว็บใช้ `ALL` และแผนระบุเพียงให้กลับเป็นทั้งหมด. เปลี่ยนการเลือกเป็น label `ทุกสถานะ` และตรวจ `results-status-filter` โดยตรง โดยไม่เปลี่ยนผลคาด 3 → 1 ALERT → 3; รันซ้ำผ่าน (`evidence/round6-filter/results.json`, `evidence/round6/filter-retest.log`, `../evidence/gif/TC-FLT-1.gif`).
 
 TC-BLD-1 ยังไม่ผ่าน: คาด commit 7 ตัวอักษร hex แต่ได้ `unknown` เพราะไม่มี commit ส่งมอบและไม่ได้กำหนด GIT_COMMIT; การรันหยุดที่หน้า login จึงไม่ได้ตรวจทุกหน้าในเคสนี้. ตรวจหน้า 403 แยกได้ HTTP 403 และ footer แสดง tag, mode, commit และ UTC พร้อม data attributes (`evidence/round6/TC-BLD-1-403.json`, `../evidence/gif/TC-BLD-403.gif`); บั๊ก footer ว่างเดิมปิดแล้ว แต่ยังยืนยัน stamp กับ commit จริงไม่ได้ (`../evidence/gif/TC-BLD-1.gif`). TC-SEC-2 ยังล้มตาม literal grep ซึ่งมี false positives ตามบันทึกรอบก่อน ไม่ใช่ข้อยืนยันว่าพบความลับ. TC-SYS-1 รอ network และ clean clone; TC-BUG-1 ไม่รันใหม่ในรอบนี้.
+
+## รอบ 7 · clean clone จาก commit ส่งมอบ
+
+**TC-SYS-1 ผ่าน.** ทำตามแผน: `git clone /workspace/final-hw/track-a /tmp/clean-clone-r7` (HEAD `ad37e0e` · ไม่แตะ Git ของ repo จริง ไม่มี remote ไม่ push) → `cd hw/app && cp .env.example .env && docker compose up -d --build` → poll `GET /api/health` ทุก 5 วินาที. คำสั่ง up จบใน **42.5 วินาที**, health ตอบ 200 `{"status":"ok"}` อีก **5.2 วินาที** หลังจากนั้น รวมตั้งแต่สั่ง up ถึง health 200 = **47.7 วินาที** (≤ 600); `git status --porcelain` ใน clone ว่าง (`.env` ถูก ignore). หลักฐาน `evidence/sys/TC-SYS-1.json`, `evidence/round7/sys-results.json`, `../evidence/gif/TC-SYS-1.gif`. ข้อจำกัด: เครื่องนี้มี Docker layer cache จากรอบก่อน; จึงวัดเสริมด้วย `docker compose build --no-cache` แล้ว `up -d` ได้ build 92 วินาที และนับถึง health 200 รวม **105 วินาที** (`evidence/round7/sys1-nocache.log`); base image (node, postgres, nginx) อยู่ในเครื่องแล้ว ไม่ได้วัดเวลา pull. ใช้ `-p rc12a-clone` เพราะชื่อ project ตั้งต้นจากโฟลเดอร์ (`app`) ชน image `app-web` ของโปรเจกต์อื่นในเครื่องนี้ (ไม่ได้แก้ไฟล์ใน clone). spec `e2e/tests/01-sys.spec.mjs` (ไฟล์ของ B14) แก้ safety check ให้ยอมให้ clone อยู่ใต้ `os.tmpdir()` นอกเหนือจาก `.local/`; ผลคาดไม่เปลี่ยน.
+
+**TC-BLD-1 ผ่าน.** รันใน regression บน stack จาก clone และเก็บข้อความ stamp แยก (`evidence/round7/TC-BLD-1-stamps.json`): `/login` `/submit` `/results` `/report` `/telemetry` (admin1, 200) และ `/telemetry` ของ staff1 (403) แสดง `hw-12a-xxxxxx · mock · ad37e0e · <UTC>Z` และ `data-commit="ad37e0e"` ตรง `git rev-parse --short=7 HEAD` ของ clone; เวลา UTC ห่างเวลาเครื่องทดสอบ < 1 วินาที. web อ่าน commit จาก `.git` ที่ mount เป็น `/repo-git` ตาม CONTRACT §2 (`GIT_COMMIT` ว่าง) จึงไม่ต้องส่ง GIT_COMMIT และไม่พบข้อบกพร่องของเว็บ/compose. ผลล้มรอบก่อนมาจาก repo ที่ยังไม่มี commit ไม่ใช่โค้ด; ข้อบกพร่อง footer 403 ว่างปิดตั้งแต่รอบ 6. `STUDENT_TAG` ยังเป็นค่า placeholder `hw-12a-xxxxxx` จาก `.env.example` (รอเจ้าของใส่ nonce จริง) ซึ่งเข้ารูปแบบที่แผนกำหนด.
+
+**Regression บน stack จาก clone:** ทุก spec 02–09 (116 เคส) ผ่าน 115 ไม่ผ่าน 1 (TC-SEC-2); รวม TC-SYS-1/2 = 118 เคส ผ่าน 117 (`evidence/round7/results.json`, `run.log`). เทียบรอบ 6 (stack เดิม 117 เคส: ผ่าน 114 ล้ม TC-SEC-2, TC-FLT-1, TC-BLD-1): ไม่มีเคสที่เคยผ่านแล้วล้ม; TC-FLT-1 ผ่านต่อเนื่องจากการแก้สคริปต์รอบ 6; TC-BLD-1 เปลี่ยนเป็นผ่าน. ผลบน clone ตรงกับของเดิม. TC-SEC-2 ล้มเหมือนเดิมจาก literal grep (รวมบรรทัดในไฟล์ผล `evidence/sys/TC-SEC-2.txt` ที่เทสต์เขียนเอง) จัดเป็น **แผนผิด** ไม่ใช่หลักฐานว่าพบความลับ. TC-BUG-1 ไม่อยู่ในขอบเขตรอบนี้และคงผลไม่ผ่าน. สร้าง GIF ใหม่จากวิดีโอรอบ 7 ทั้ง 118 เคส; ตรวจทั้ง 119 ไฟล์ว่ากว้าง 960 px, frame 100 ms (10 fps), ≤ 3 MB ครบ (`evidence/round7/gif.log`).
+
+ปิดงาน: `docker compose -p rc12a-clone down -v --rmi local` แล้วลบ `/tmp/clean-clone-r7`; เปิด stack `rc12a` เดิมกลับตามสภาพก่อนเริ่ม. ไม่ใช้ GPU ไม่แตะชุดลับ ไม่แก้ไฟล์ของบล็อกอื่น.

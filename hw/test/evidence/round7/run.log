@@ -1,0 +1,514 @@
+
+Running 116 tests using 1 worker
+
+  ✓    1 tests/02-unit.spec.mjs:21:1 › TC-ANS-2 ฟังก์ชันกติกา JS ผ่าน vector ร่วม · countAnswer ที่ค่าขอบ @UNIT (4.7s)
+  ✓    2 tests/02-unit.spec.mjs:42:1 › TC-ANS-3 ฟังก์ชันกติกา Python ผ่าน vector ชุดเดียวกัน · ตรงกับ JS @UNIT (3.2s)
+  ✓    3 tests/02-unit.spec.mjs:72:1 › TC-G6-7 ตาราง Retry-After ระดับฟังก์ชัน g6Check @UNIT (2.9s)
+  ✓    4 tests/02-unit.spec.mjs:85:1 › TC-G9-7 วันตามเวลา Asia/Bangkok · g9OkRate ที่ค่าขอบ G10 @UNIT (2.6s)
+  ✓    5 tests/02-unit.spec.mjs:98:1 › TC-AI-1 ตารางแปลงคลาส (train.py class-map) @SCR (3.5s)
+  ✓    6 tests/02-unit.spec.mjs:120:1 › TC-AI-2 สคริปต์เทรนไม่ใช้ split test (selftest · smoke stub) @SCR (8.7s)
+  ✓    7 tests/02-unit.spec.mjs:147:1 › TC-AI-3 ตัวชี้วัดคำนวณตรงตัวอย่างโจทย์ §6 @SCR (3.3s)
+  ✓    8 tests/02-unit.spec.mjs:166:1 › TC-AI-4 สัญญา POST /predict ของ serve (engine ทดสอบ · CPU) @SCR (3.5s)
+  ✓    9 tests/02-unit.spec.mjs:181:1 › TC-AI-5 เกณฑ์ผ่านของ loadgen ที่ค่าขอบ (p95 500/501 · error 0.9/1.0%) @SCR (3.6s)
+  ✘   10 tests/02-unit.spec.mjs:216:1 › TC-SEC-2 ไม่มีความลับใน repository @SYS (26.2s)
+  ✓   11 tests/03-rules.spec.mjs:48:3 › TC-R1-1 R1 ใต้เส้น T = 16 · c15_b0_t0.jpg → OK @E2E (3.9s)
+  ✓   12 tests/03-rules.spec.mjs:48:3 › TC-R1-2 R1 เท่ากับเส้น T = 16 · c16_b0_t0.jpg → WARN @E2E (2.1s)
+  ✓   13 tests/03-rules.spec.mjs:48:3 › TC-R1-3 R1 เหนือเส้น T = 16 · c17_b0_t0.jpg → WARN @E2E (2.2s)
+  ✓   14 tests/03-rules.spec.mjs:48:3 › TC-R1-4 R1 ใต้เส้น T = 31 · c30_b0_t0.jpg → WARN @E2E (2.1s)
+  ✓   15 tests/03-rules.spec.mjs:48:3 › TC-R1-5 R1 เท่ากับเส้น T = 31 · c31_b0_t0.jpg → ALERT @E2E (2.0s)
+  ✓   16 tests/03-rules.spec.mjs:48:3 › TC-R1-6 R1 เหนือเส้น T = 31 · c32_b0_t0.jpg → ALERT @E2E (2.0s)
+  ✓   17 tests/03-rules.spec.mjs:48:3 › TC-R2-1 R2 ใต้เส้น 40% · c7_b3_t0.jpg → OK @E2E (2.1s)
+  ✓   18 tests/03-rules.spec.mjs:48:3 › TC-R2-2 R2 เท่ากับเส้น 40% · c6_b4_t0.jpg → OK @E2E (2.2s)
+  ✓   19 tests/03-rules.spec.mjs:48:3 › TC-R2-3 R2 เหนือเส้น 40% · c5_b5_t0.jpg → WARN @E2E (2.1s)
+  ✓   20 tests/03-rules.spec.mjs:48:3 › TC-R3-1 R3 ใต้เส้น truck = 8 · c9_b0_t7.jpg → WARN @E2E (2.1s)
+  ✓   21 tests/03-rules.spec.mjs:48:3 › TC-R3-2 R3 เท่ากับเส้น truck = 8 · c8_b0_t8.jpg → ALERT @E2E (2.4s)
+  ✓   22 tests/03-rules.spec.mjs:48:3 › TC-R3-3 R3 เหนือเส้น truck = 8 · c7_b0_t9.jpg → ALERT @E2E (2.4s)
+  ✓   23 tests/03-rules.spec.mjs:48:3 › TC-R4-1 R4 ด้านสั้น 319 · c5_b0_t0.jpg → INVALID @E2E (2.1s)
+  ✓   24 tests/03-rules.spec.mjs:48:3 › TC-R4-2 R4 ด้านสั้น 320 · c5_b0_t0.jpg → OK @E2E (2.0s)
+  ✓   25 tests/03-rules.spec.mjs:48:3 › TC-R4-3 R4 ด้านสั้น 321 · c5_b0_t0.jpg → OK @E2E (2.1s)
+  ✓   26 tests/03-rules.spec.mjs:48:3 › TC-PRI-1 G7 หลายกติกาชนกัน (R2 WARN · R3 ALERT · R4 INVALID) · c2_b0_t8.jpg → INVALID @E2E (2.1s)
+  ✓   27 tests/03-rules.spec.mjs:48:3 › TC-R2-4 R2 ไม่ใช้เมื่อ T = 0 · c0_b0_t0.jpg → OK @E2E (2.2s)
+  ✓   28 tests/03-rules.spec.mjs:48:3 › TC-R2-5 R2 เลื่อนเป็น WARN แม้ T < 16 · c0_b1_t0.jpg → WARN @E2E (2.0s)
+  ✓   29 tests/03-rules.spec.mjs:48:3 › TC-R3-4 R3 ชนะ R2 แม้ T < 16 · c0_b0_t8.jpg → ALERT @E2E (2.0s)
+  ✓   30 tests/03-rules.spec.mjs:48:3 › TC-R4-4 ด้านสั้นเป็นความกว้าง 319 × 640 · c5_b0_t0_w.jpg → INVALID @E2E (2.1s)
+  ✓   31 tests/03-rules.spec.mjs:48:3 › TC-R4-5 อ่านขนาดจาก PNG (IHDR) 640 × 319 · c5_b0_t0.png → INVALID @E2E (2.1s)
+  ✓   32 tests/03-rules.spec.mjs:48:3 › TC-R4-6 JPEG ที่อ่านขนาดไม่ได้ (มี ffd8ff ไม่มี SOF) → รับแล้ว INVALID · c5_b0_t0_trunc.jpg → INVALID @E2E (2.2s)
+  ✓   33 tests/03-rules.spec.mjs:48:3 › TC-PRI-2 R1 ALERT แพ้ R4 · c31_b0_t0.jpg → INVALID @E2E (2.0s)
+  ✓   34 tests/03-rules.spec.mjs:53:1 › TC-MOCK-1 ชื่อไฟล์ไม่ตรงรูปแบบ → ค่าตั้งต้น c5_b0_t0 @E2E (2.8s)
+  ✓   35 tests/03-rules.spec.mjs:61:1 › TC-MOCK-2 ชื่อมีข้อความต่อท้าย c12_b1_t3_a.jpg → WARN @E2E (2.8s)
+  ✓   36 tests/03-rules.spec.mjs:67:1 › TC-MOCK-3 ไม่สนตัวพิมพ์ทั้งชื่อและนามสกุล C16_B0_T0.JPG → WARN @E2E (2.1s)
+  ✓   37 tests/03-rules.spec.mjs:71:1 › TC-ANS-1 กรอบหลอก conf 0.12 ของ mock ไม่ถูกนับ (GET /api/items · reviewer1) @API (3.8s)
+  ✓   38 tests/04-submit.spec.mjs:47:1 › TC-SUB-1 ส่งชุดสำเร็จและผูกเขตของผู้ส่ง (staff2 → U2) @E2E (2.0s)
+  ✓   39 tests/04-submit.spec.mjs:57:1 › TC-G1-1 ชุดว่าง → ปฏิเสธ G1_EMPTY @E2E (3.4s)
+  ✓   40 tests/04-submit.spec.mjs:60:1 › TC-G1-2 1 ภาพ (เส้นล่าง เท่ากับ) → รับ OK @E2E (2.0s)
+  ✓   41 tests/04-submit.spec.mjs:63:1 › TC-G1-3 29 ภาพ → รับ 29 แถว @E2E (4.3s)
+  ✓   42 tests/04-submit.spec.mjs:66:1 › TC-G1-4 30 ภาพ → รับ 30 แถว · OK ครบภายใน 60 วินาที @E2E (4.4s)
+  ✓   43 tests/04-submit.spec.mjs:71:1 › TC-G1-5 31 ภาพ → ปฏิเสธ G1_TOO_MANY @E2E (3.5s)
+  ✓   44 tests/04-submit.spec.mjs:75:1 › TC-G2-1 ขนาด 5 MB − 1 ไบต์ (5,242,879) → รับ OK @E2E (4.7s)
+  ✓   45 tests/04-submit.spec.mjs:78:1 › TC-G2-2 ขนาด 5 MB พอดี (5,242,880) → รับ OK @E2E (4.6s)
+  ✓   46 tests/04-submit.spec.mjs:81:1 › TC-G2-3 ขนาด 5 MB + 1 ไบต์ ในชุดที่มีไฟล์ดี → ปฏิเสธ G2_SIZE @E2E (4.9s)
+  ✓   47 tests/04-submit.spec.mjs:84:1 › TC-G2-4 ไฟล์ผิดชนิด (GIF จริง) → ปฏิเสธ G2_TYPE @E2E (3.6s)
+  ✓   48 tests/04-submit.spec.mjs:87:1 › TC-G2-5 ไฟล์ข้อความ → ปฏิเสธ G2_TYPE @E2E (3.5s)
+  ✓   49 tests/04-submit.spec.mjs:90:1 › TC-G2-6 นามสกุล .jpg แต่เนื้อไม่ใช่ภาพ → ปฏิเสธ G2_TYPE @E2E (3.5s)
+  ✓   50 tests/04-submit.spec.mjs:93:1 › TC-G2-7 PNG จริงถูกรับ → OK @E2E (1.9s)
+  ✓   51 tests/04-submit.spec.mjs:98:1 › TC-G3-1 ชุดด่วน 4 ภาพ → รับ 4 แถว ด่วน @E2E (2.1s)
+  ✓   52 tests/04-submit.spec.mjs:101:1 › TC-G3-2 ชุดด่วน 5 ภาพ (เท่ากับเส้น) → รับ 5 แถว ด่วน @E2E (3.1s)
+  ✓   53 tests/04-submit.spec.mjs:104:1 › TC-G3-3 ชุดด่วน 6 ภาพ → ปฏิเสธ G3_URGENT_LIMIT @E2E (3.5s)
+  ✓   54 tests/04-submit.spec.mjs:107:1 › TC-G3-4 6 ภาพแบบปกติถูกรับ @E2E (3.1s)
+  ✓   55 tests/04-submit.spec.mjs:111:1 › TC-G4-3 ไม่มีปกติรอ → ด่วนติดกัน 10 รายการ เรียง U1…U10 @E2E (4.9s)
+  ✓   56 tests/05-g6.spec.mjs:8:1 › TC-G6-2 P 199 plus 1 reaches 200 @E2E (2.8s)
+  ✓   57 tests/06-access.spec.mjs:5:1 › TC-TAPI-1 test API requires key @API (1.3s)
+  ✓   58 tests/06-access.spec.mjs:14:1 › TC-AUTH-1 wrong password @E2E (1.4s)
+  ✓   59 tests/06-access.spec.mjs:21:1 › TC-AUTH-2 four account homes @E2E (2.2s)
+  ✓   60 tests/06-access.spec.mjs:24:1 › TC-AUTH-3 logout @E2E (1.5s)
+  ✓   61 tests/06-access.spec.mjs:28:1 › TC-G12-7 unauthenticated @E2E (1.6s)
+  ✓   62 tests/06-access.spec.mjs:32:1 › TC-G12-3 admin cannot submit @E2E (1.5s)
+  ✓   63 tests/06-access.spec.mjs:37:1 › TC-G12-5 staff cannot access telemetry @E2E (1.4s)
+  ✓   64 tests/06-access.spec.mjs:41:1 › TC-G12-6 staff cannot access reports @E2E (1.5s)
+  ✓   65 tests/06-access.spec.mjs:45:1 › TC-G12-8 reviewer cannot submit and admin cannot view results @API (1.9s)
+  ✓   66 tests/07-isolation.spec.mjs:11:1 › TC-G12-1 staff sees only own unit @E2E (1.4s)
+  ✓   67 tests/07-isolation.spec.mjs:16:1 › TC-G12-2 reviewer sees both units @E2E (1.5s)
+  ✓   68 tests/07-isolation.spec.mjs:20:1 › TC-G12-4 admin cannot override @API (1.7s)
+  ✓   69 tests/07-isolation.spec.mjs:25:1 › TC-G9-3 empty report @E2E (1.5s)
+  ✓   70 tests/08-round4.spec.mjs:12:2 › G4 › TC-G4-1 four urgent in sequence @E2E (1.4s)
+  ✓   71 tests/08-round4.spec.mjs:13:2 › G4 › TC-G4-2 normal after four urgent @E2E (1.5s)
+  ✓   72 tests/08-round4.spec.mjs:14:2 › G4 › TC-G4-4 FIFO and contiguous sequence @E2E (1.6s)
+  ✓   73 tests/08-round4.spec.mjs:21:2 › G5 › TC-G5-6 seq unchanged during retry @E2E (1.5s)
+  ✓   74 tests/08-round4.spec.mjs:22:149 › G5 › TC-G5-1 retry outcome @E2E (1.4s)
+  ✓   75 tests/08-round4.spec.mjs:22:149 › G5 › TC-G5-2 retry outcome @E2E (1.5s)
+  ✓   76 tests/08-round4.spec.mjs:22:149 › G5 › TC-G5-4 retry outcome @E2E (1.6s)
+  ✓   77 tests/08-round4.spec.mjs:23:2 › G5 › TC-G5-3 poison no fourth attempt @E2E (13.0s)
+  ✓   78 tests/08-round4.spec.mjs:24:2 › G5 › TC-G5-5 submit poison again @E2E (3.0s)
+  ✓   79 tests/08-round4.spec.mjs:28:30 › TC-G6-1 capacity boundary @E2E (3.8s)
+  ✓   80 tests/08-round4.spec.mjs:28:30 › TC-G6-3 capacity boundary @E2E (2.7s)
+  ✓   81 tests/08-round4.spec.mjs:28:30 › TC-G6-4 capacity boundary @API (2.2s)
+  ✓   82 tests/08-round4.spec.mjs:28:30 › TC-G6-5 capacity boundary @E2E (3.1s)
+  ✓   83 tests/08-round4.spec.mjs:28:30 › TC-G6-6 capacity boundary @E2E (15.2s)
+  ✓   84 tests/08-round4.spec.mjs:39:192 › TC-G8-1 reason boundary @E2E (2.9s)
+  ✓   85 tests/08-round4.spec.mjs:39:192 › TC-G8-2 reason boundary @E2E (2.8s)
+  ✓   86 tests/08-round4.spec.mjs:39:192 › TC-G8-3 reason boundary @E2E (2.8s)
+  ✓   87 tests/08-round4.spec.mjs:39:192 › TC-G8-4 reason boundary @E2E (2.9s)
+  ✓   88 tests/08-round4.spec.mjs:39:192 › TC-G8-5 reason boundary @E2E (2.9s)
+  ✓   89 tests/08-round4.spec.mjs:39:192 › TC-G8-6 reason boundary @E2E (2.8s)
+  ✓   90 tests/08-round4.spec.mjs:39:192 › TC-G8-7 reason boundary @E2E (2.9s)
+  ✓   91 tests/08-round4.spec.mjs:40:1 › TC-G8-8 unauthorized override @E2E (2.7s)
+  ✓   92 tests/08-round4.spec.mjs:41:1 › TC-G8-9 repeated override keeps original and history @E2E (3.3s)
+  ✓   93 tests/08-round4.spec.mjs:42:1 › TC-G8-10 queued override prohibited @E2E (1.7s)
+  ✓   94 tests/08-round4.spec.mjs:48:161 › TC-G10-1 report threshold @E2E (6.5s)
+  ✓   95 tests/08-round4.spec.mjs:48:161 › TC-G10-3 report threshold @E2E (6.1s)
+  ✓   96 tests/08-round4.spec.mjs:49:1 › TC-G10-2 threshold 70 @E2E (3.7s)
+  ✓   97 tests/08-round4.spec.mjs:50:1 › TC-G9-1 invalid and error excluded @E2E (3.7s)
+  ✓   98 tests/08-round4.spec.mjs:51:1 › TC-G9-2 report after override @E2E (4.7s)
+  ✓   99 tests/08-round4.spec.mjs:52:214 › TC-G9-4 report calculation @E2E (2.2s)
+  ✓  100 tests/08-round4.spec.mjs:52:214 › TC-G9-5 report calculation @E2E (2.7s)
+  ✓  101 tests/08-round4.spec.mjs:52:214 › TC-G9-6 report calculation @E2E (2.2s)
+  ✓  102 tests/08-round4.spec.mjs:53:1 › TC-G9-8 default Bangkok date and previous day @E2E (2.3s)
+  ✓  103 tests/08-round4.spec.mjs:54:92 › TC-G11-1 CSV report @E2E (3.9s)
+  ✓  104 tests/08-round4.spec.mjs:54:92 › TC-G11-2 CSV report @E2E (4.2s)
+  ✓  105 tests/09-round5.spec.mjs:8:1 › TC-RES-1 300 results (26.1s)
+  ✓  106 tests/09-round5.spec.mjs:9:1 › TC-RES-2 auto refresh (3.1s)
+  ✓  107 tests/09-round5.spec.mjs:10:1 › TC-RES-3 attributes (1.6s)
+  ✓  108 tests/09-round5.spec.mjs:11:1 › TC-TAPI-2 reset and seq (2.8s)
+  ✓  109 tests/09-round5.spec.mjs:12:1 › TC-OUT-1 restart (14.6s)
+  ✓  110 tests/09-round5.spec.mjs:13:1 › TC-NGX-1 request IDs (4.8s)
+  ✓  111 tests/09-round5.spec.mjs:14:1 › TC-LB-1 distribution (4.0s)
+  ✓  112 tests/09-round5.spec.mjs:15:1 › TC-FO-1 failover (36.4s)
+  ✓  113 tests/09-round5.spec.mjs:16:1 › TC-TEL-1 pending (4.0s)
+  ✓  114 tests/09-round5.spec.mjs:17:1 › TC-FLT-1 status filter (2.4s)
+  ✓  115 tests/09-round5.spec.mjs:18:1 › TC-BLD-1 build stamp (3.3s)
+  ✓  116 tests/09-round5.spec.mjs:19:1 › TC-SEC-1 authorization (2.5s)
+
+
+  1) tests/02-unit.spec.mjs:216:1 › TC-SEC-2 ไม่มีความลับใน repository @SYS ────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -   1
+    + Received  + 371
+
+    - Array []
+    + Array [
+    +   "hw/app/ai/train/train.py:423 [hf_]",
+    +   "hw/app/ai/train/train.py:424 [hf_]",
+    +   "hw/app/ai/train/train.py:425 [hf_]",
+    +   "hw/app/ai/train/train.py:428 [hf_]",
+    +   "hw/app/ai/train/train.py:446 [hf_]",
+    +   "hw/app/ai/train/train.py:490 [hf_]",
+    +   "hw/app/ai/train/train.py:492 [hf_]",
+    +   "hw/app/ai/train/train.py:497 [hf_]",
+    +   "hw/app/ai/train/train.py:539 [hf_]",
+    +   "hw/app/ai/train/train.py:540 [hf_]",
+    +   "hw/app/ai/train/train.py:543 [hf_]",
+    +   "hw/app/ai/train/train.py:545 [hf_]",
+    +   "hw/app/ai/train/train.py:546 [hf_]",
+    +   "hw/app/ai/train/train.py:563 [hf_]",
+    +   "hw/app/ai/train/train.py:564 [hf_]",
+    +   "hw/app/web/server.mjs:74 [password=]",
+    +   "hw/test/TEST-PLAN.md:262 [sk-]",
+    +   "hw/test/TEST-PLAN.md:262 [hf_]",
+    +   "hw/test/TEST-PLAN.md:262 [password=]",
+    +   "hw/test/e2e/tests/02-unit.spec.mjs:221 [sk-]",
+    +   "hw/test/e2e/tests/02-unit.spec.mjs:221 [hf_]",
+    +   "hw/test/e2e/tests/02-unit.spec.mjs:221 [password=]",
+    +   "hw/test/e2e/tests/02-unit.spec.mjs:232 [sk-]",
+    +   "hw/test/e2e/tests/02-unit.spec.mjs:232 [hf_]",
+    +   "hw/test/evidence/round-a/unit-results.json:452 [sk-]",
+    +   "hw/test/evidence/round-a/unit-results.json:452 [hf_]",
+    +   "hw/test/evidence/round-a/unit-results.json:452 [password=]",
+    +   "hw/test/evidence/round-a/unit-results.json:453 [sk-]",
+    +   "hw/test/evidence/round-a/unit-results.json:453 [hf_]",
+    +   "hw/test/evidence/round-a/unit-results.json:453 [password=]",
+    +   "hw/test/evidence/round-a/unit-results.json:468 [sk-]",
+    +   "hw/test/evidence/round-a/unit-results.json:468 [hf_]",
+    +   "hw/test/evidence/round-a/unit-results.json:468 [password=]",
+    +   "hw/test/evidence/round3/results.json:172 [sk-]",
+    +   "hw/test/evidence/round3/results.json:172 [hf_]",
+    +   "hw/test/evidence/round3/results.json:172 [password=]",
+    +   "hw/test/evidence/round3/results.json:173 [sk-]",
+    +   "hw/test/evidence/round3/results.json:173 [hf_]",
+    +   "hw/test/evidence/round3/results.json:173 [password=]",
+    +   "hw/test/evidence/round3/results.json:188 [sk-]",
+    +   "hw/test/evidence/round3/results.json:188 [hf_]",
+    +   "hw/test/evidence/round3/results.json:188 [password=]",
+    +   "hw/test/evidence/round3/videos/TC-SEC-2.json:1 [hf_]",
+    +   "hw/test/evidence/round6/results.json:495 [sk-]",
+    +   "hw/test/evidence/round6/results.json:495 [hf_]",
+    +   "hw/test/evidence/round6/results.json:495 [password=]",
+    +   "hw/test/evidence/round6/results.json:496 [sk-]",
+    +   "hw/test/evidence/round6/results.json:496 [hf_]",
+    +   "hw/test/evidence/round6/results.json:496 [password=]",
+    +   "hw/test/evidence/round6/results.json:511 [sk-]",
+    +   "hw/test/evidence/round6/results.json:511 [hf_]",
+    +   "hw/test/evidence/round6/results.json:511 [password=]",
+    +   "hw/test/evidence/round6/run.log:140 [hf_]",
+    +   "hw/test/evidence/round6/run.log:141 [hf_]",
+    +   "hw/test/evidence/round6/run.log:142 [hf_]",
+    +   "hw/test/evidence/round6/run.log:143 [hf_]",
+    +   "hw/test/evidence/round6/run.log:144 [hf_]",
+    +   "hw/test/evidence/round6/run.log:145 [hf_]",
+    +   "hw/test/evidence/round6/run.log:146 [hf_]",
+    +   "hw/test/evidence/round6/run.log:147 [hf_]",
+    +   "hw/test/evidence/round6/run.log:148 [hf_]",
+    +   "hw/test/evidence/round6/run.log:149 [hf_]",
+    +   "hw/test/evidence/round6/run.log:150 [hf_]",
+    +   "hw/test/evidence/round6/run.log:151 [hf_]",
+    +   "hw/test/evidence/round6/run.log:152 [hf_]",
+    +   "hw/test/evidence/round6/run.log:153 [hf_]",
+    +   "hw/test/evidence/round6/run.log:154 [hf_]",
+    +   "hw/test/evidence/round6/run.log:155 [password=]",
+    +   "hw/test/evidence/round6/run.log:156 [sk-]",
+    +   "hw/test/evidence/round6/run.log:157 [hf_]",
+    +   "hw/test/evidence/round6/run.log:158 [password=]",
+    +   "hw/test/evidence/round6/run.log:159 [sk-]",
+    +   "hw/test/evidence/round6/run.log:160 [hf_]",
+    +   "hw/test/evidence/round6/run.log:161 [password=]",
+    +   "hw/test/evidence/round6/run.log:162 [sk-]",
+    +   "hw/test/evidence/round6/run.log:163 [hf_]",
+    +   "hw/test/evidence/round6/run.log:164 [sk-]",
+    +   "hw/test/evidence/round6/run.log:165 [hf_]",
+    +   "hw/test/evidence/round6/run.log:166 [password=]",
+    +   "hw/test/evidence/round6/run.log:167 [sk-]",
+    +   "hw/test/evidence/round6/run.log:168 [hf_]",
+    +   "hw/test/evidence/round6/run.log:169 [password=]",
+    +   "hw/test/evidence/round6/run.log:170 [sk-]",
+    +   "hw/test/evidence/round6/run.log:171 [hf_]",
+    +   "hw/test/evidence/round6/run.log:172 [password=]",
+    +   "hw/test/evidence/round6/run.log:173 [sk-]",
+    +   "hw/test/evidence/round6/run.log:174 [hf_]",
+    +   "hw/test/evidence/round6/run.log:175 [password=]",
+    +   "hw/test/evidence/round6/run.log:176 [sk-]",
+    +   "hw/test/evidence/round6/run.log:177 [hf_]",
+    +   "hw/test/evidence/round6/run.log:178 [password=]",
+    +   "hw/test/evidence/round6/run.log:179 [sk-]",
+    +   "hw/test/evidence/round6/run.log:180 [hf_]",
+    +   "hw/test/evidence/round6/run.log:181 [password=]",
+    +   "hw/test/evidence/round6/run.log:182 [hf_]",
+    +   "hw/test/evidence/round6/run.log:183 [hf_]",
+    +   "hw/test/evidence/round6/run.log:184 [hf_]",
+    +   "hw/test/evidence/round6/run.log:185 [hf_]",
+    +   "hw/test/evidence/round6/run.log:186 [hf_]",
+    +   "hw/test/evidence/round6/run.log:187 [hf_]",
+    +   "hw/test/evidence/round6/run.log:188 [hf_]",
+    +   "hw/test/evidence/round6/run.log:189 [hf_]",
+    +   "hw/test/evidence/round6/run.log:190 [hf_]",
+    +   "hw/test/evidence/round6/run.log:191 [hf_]",
+    +   "hw/test/evidence/round6/run.log:192 [hf_]",
+    +   "hw/test/evidence/round6/run.log:193 [hf_]",
+    +   "hw/test/evidence/round6/run.log:194 [hf_]",
+    +   "hw/test/evidence/round6/run.log:195 [hf_]",
+    +   "hw/test/evidence/round6/run.log:196 [hf_]",
+    +   "hw/test/evidence/round6/run.log:197 [hf_]",
+    +   "hw/test/evidence/round6/run.log:198 [password=]",
+    +   "hw/test/evidence/round6/run.log:199 [sk-]",
+    +   "hw/test/evidence/round6/run.log:200 [hf_]",
+    +   "hw/test/evidence/round6/run.log:201 [password=]",
+    +   "hw/test/evidence/round6/run.log:202 [sk-]",
+    +   "hw/test/evidence/round6/run.log:203 [hf_]",
+    +   "hw/test/evidence/round6/run.log:204 [password=]",
+    +   "hw/test/evidence/round6/run.log:205 [sk-]",
+    +   "hw/test/evidence/round6/run.log:206 [hf_]",
+    +   "hw/test/evidence/round6/run.log:207 [sk-]",
+    +   "hw/test/evidence/round6/run.log:208 [hf_]",
+    +   "hw/test/evidence/round6/run.log:209 [password=]",
+    +   "hw/test/evidence/round6/run.log:210 [sk-]",
+    +   "hw/test/evidence/round6/run.log:211 [hf_]",
+    +   "hw/test/evidence/round6/run.log:212 [password=]",
+    +   "hw/test/evidence/round6/run.log:213 [sk-]",
+    +   "hw/test/evidence/round6/run.log:214 [hf_]",
+    +   "hw/test/evidence/round6/run.log:215 [password=]",
+    +   "hw/test/evidence/round6/run.log:216 [hf_]",
+    +   "hw/test/evidence/round6/run.log:217 [hf_]",
+    +   "hw/test/evidence/round6/run.log:218 [hf_]",
+    +   "hw/test/evidence/round6/run.log:219 [hf_]",
+    +   "hw/test/evidence/round6/run.log:220 [hf_]",
+    +   "hw/test/evidence/round6/run.log:221 [hf_]",
+    +   "hw/test/evidence/round6/run.log:222 [hf_]",
+    +   "hw/test/evidence/round6/run.log:223 [hf_]",
+    +   "hw/test/evidence/round6/run.log:224 [hf_]",
+    +   "hw/test/evidence/round6/run.log:225 [hf_]",
+    +   "hw/test/evidence/round6/run.log:226 [hf_]",
+    +   "hw/test/evidence/round6/run.log:227 [hf_]",
+    +   "hw/test/evidence/round6/run.log:228 [hf_]",
+    +   "hw/test/evidence/round6/run.log:229 [hf_]",
+    +   "hw/test/evidence/round6/run.log:230 [hf_]",
+    +   "hw/test/evidence/round6/run.log:231 [password=]",
+    +   "hw/test/evidence/round6/run.log:232 [sk-]",
+    +   "hw/test/evidence/round6/run.log:233 [hf_]",
+    +   "hw/test/evidence/round6/run.log:234 [password=]",
+    +   "hw/test/evidence/round6/run.log:235 [sk-]",
+    +   "hw/test/evidence/round6/run.log:236 [sk-]",
+    +   "hw/test/evidence/round6/run.log:237 [hf_]",
+    +   "hw/test/evidence/round6/run.log:238 [sk-]",
+    +   "hw/test/evidence/round6/run.log:239 [password=]",
+    +   "hw/test/evidence/round6/run.log:240 [sk-]",
+    +   "hw/test/evidence/round6/run.log:241 [hf_]",
+    +   "hw/test/evidence/round6/run.log:242 [sk-]",
+    +   "hw/test/evidence/round6/run.log:243 [hf_]",
+    +   "hw/test/evidence/round6/run.log:244 [sk-]",
+    +   "hw/test/evidence/round6/run.log:245 [hf_]",
+    +   "hw/test/evidence/round6/run.log:246 [password=]",
+    +   "hw/test/evidence/round6/run.log:247 [sk-]",
+    +   "hw/test/evidence/round6/run.log:248 [hf_]",
+    +   "hw/test/evidence/round6/run.log:249 [password=]",
+    +   "hw/test/evidence/round6/run.log:250 [sk-]",
+    +   "hw/test/evidence/round6/run.log:251 [hf_]",
+    +   "hw/test/evidence/round6/run.log:252 [password=]",
+    +   "hw/test/evidence/round6/run.log:253 [hf_]",
+    +   "hw/test/evidence/round6/run.log:254 [hf_]",
+    +   "hw/test/evidence/round6/run.log:255 [hf_]",
+    +   "hw/test/evidence/round6/run.log:256 [hf_]",
+    +   "hw/test/evidence/round6/run.log:257 [hf_]",
+    +   "hw/test/evidence/round6/run.log:258 [hf_]",
+    +   "hw/test/evidence/round6/run.log:259 [hf_]",
+    +   "hw/test/evidence/round6/run.log:260 [hf_]",
+    +   "hw/test/evidence/round6/run.log:261 [hf_]",
+    +   "hw/test/evidence/round6/run.log:262 [hf_]",
+    +   "hw/test/evidence/round6/run.log:263 [hf_]",
+    +   "hw/test/evidence/round6/run.log:264 [hf_]",
+    +   "hw/test/evidence/round6/run.log:265 [hf_]",
+    +   "hw/test/evidence/round6/run.log:266 [hf_]",
+    +   "hw/test/evidence/round6/run.log:267 [hf_]",
+    +   "hw/test/evidence/round6/run.log:268 [password=]",
+    +   "hw/test/evidence/round6/run.log:269 [sk-]",
+    +   "hw/test/evidence/round6/run.log:270 [hf_]",
+    +   "hw/test/evidence/round6/run.log:271 [password=]",
+    +   "hw/test/evidence/round6/run.log:272 [sk-]",
+    +   "hw/test/evidence/round6/run.log:273 [sk-]",
+    +   "hw/test/evidence/round6/run.log:274 [hf_]",
+    +   "hw/test/evidence/round6/run.log:275 [hf_]",
+    +   "hw/test/evidence/round6/run.log:276 [sk-]",
+    +   "hw/test/evidence/round6/run.log:277 [password=]",
+    +   "hw/test/evidence/round6/run.log:278 [password=]",
+    +   "hw/test/evidence/round6/run.log:279 [sk-]",
+    +   "hw/test/evidence/round6/run.log:280 [hf_]",
+    +   "hw/test/evidence/round6/run.log:281 [sk-]",
+    +   "hw/test/evidence/round6/run.log:282 [hf_]",
+    +   "hw/test/evidence/round6/run.log:283 [sk-]",
+    +   "hw/test/evidence/round6/run.log:284 [hf_]",
+    +   "hw/test/evidence/round6/run.log:285 [password=]",
+    +   "hw/test/evidence/round6/run.log:286 [sk-]",
+    +   "hw/test/evidence/round6/run.log:287 [hf_]",
+    +   "hw/test/evidence/round6/run.log:288 [sk-]",
+    +   "hw/test/evidence/round6/run.log:289 [hf_]",
+    +   "hw/test/evidence/round6/run.log:290 [sk-]",
+    +   "hw/test/evidence/round6/run.log:291 [hf_]",
+    +   "hw/test/evidence/round6/run.log:292 [password=]",
+    +   "hw/test/evidence/round6/run.log:293 [sk-]",
+    +   "hw/test/evidence/round6/run.log:294 [password=]",
+    +   "hw/test/evidence/round6/run.log:295 [hf_]",
+    +   "hw/test/evidence/round6/run.log:296 [password=]",
+    +   "hw/test/evidence/round6/run.log:297 [password=]",
+    +   "hw/test/evidence/round6/videos/TC-SEC-2.json:1 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:6 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:7 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:8 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:9 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:10 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:11 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:12 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:13 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:14 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:15 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:16 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:17 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:18 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:19 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:20 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:21 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:22 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:23 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:24 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:25 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:26 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:27 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:28 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:29 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:30 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:31 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:32 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:33 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:34 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:35 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:36 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:37 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:38 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:39 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:40 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:41 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:42 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:43 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:44 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:45 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:46 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:47 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:48 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:49 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:50 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:51 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:52 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:53 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:54 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:55 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:56 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:57 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:58 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:59 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:60 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:61 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:62 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:63 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:64 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:65 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:66 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:67 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:68 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:69 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:70 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:71 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:72 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:73 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:74 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:75 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:76 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:77 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:78 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:79 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:80 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:81 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:82 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:83 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:84 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:85 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:86 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:87 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:88 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:89 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:90 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:91 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:92 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:93 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:94 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:95 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:96 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:97 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:98 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:99 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:100 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:101 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:102 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:103 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:104 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:105 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:106 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:107 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:108 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:109 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:110 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:111 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:112 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:113 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:114 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:115 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:116 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:117 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:118 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:119 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:120 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:121 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:122 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:123 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:124 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:125 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:126 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:127 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:128 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:129 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:130 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:131 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:132 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:133 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:134 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:135 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:136 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:137 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:138 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:139 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:140 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:141 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:142 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:143 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:144 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:145 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:146 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:147 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:148 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:149 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:150 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:151 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:152 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:153 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:154 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:155 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:156 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:157 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:158 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:159 [sk-]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:160 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:161 [hf_]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:162 [password=]",
+    +   "hw/test/evidence/sys/TC-SEC-2.txt:163 [password=]",
+    + ]
+
+      246 |   fs.writeFileSync(path.join(REPO, 'hw/test/evidence/sys/TC-SEC-2.txt'), [`files=${list.length}`, `env_files=${envFiles.join(',')}`, `token_shaped=${tokenHits.length}`, `storage_state_files=${storage.length}`, `literal_grep_hits=${hits.length}`, ...hits].join('\n') + '\n');
+      247 |   expect(envFiles).toEqual([]);
+    > 248 |   expect(hits).toEqual([]);
+          |                ^
+      249 | });
+      250 |
+        at /workspace/final-hw/track-a/hw/test/e2e/tests/02-unit.spec.mjs:248:16
+
+    Error Context: ../../../.local/e2e-out/R7-reg/test-output/02-unit-TC-SEC-2-ไม่มีความลับใน-repository-SYS/error-context.md
+
+  1 failed
+    tests/02-unit.spec.mjs:216:1 › TC-SEC-2 ไม่มีความลับใน repository @SYS ─────────────────────────
+  115 passed (7.5m)

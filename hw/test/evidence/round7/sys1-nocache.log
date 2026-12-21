@@ -1,0 +1,32 @@
+# R7 supplementary: no layer cache, clone HEAD ad37e0e, project rc12a-clone
+ Network rc12a-clone_default Removed 
+start 2026-12-21T08:16:22Z
+#1 DONE 0.0s
+#2 DONE 0.0s
+#3 DONE 0.0s
+#4 DONE 1.5s
+#5 DONE 1.5s
+#6 DONE 0.0s
+#7 DONE 0.0s
+#8 DONE 0.0s
+#9 DONE 0.1s
+#11 DONE 0.1s
+#13 DONE 0.1s
+#14 DONE 0.0s
+#15 DONE 0.1s
+#16 DONE 0.4s
+#17 DONE 0.4s
+#19 DONE 0.0s
+#20 DONE 0.0s
+#18 33.48 added 35 packages in 32s
+#18 DONE 34.5s
+#21 DONE 0.2s
+#22 13.62  ✓ Compiled successfully
+#22 DONE 26.4s
+#23 DONE 27.8s
+#24 DONE 0.0s
+build_seconds=92 rc=0
+ Container rc12a-clone-web-1 Starting 
+ Container rc12a-clone-web-1 Started 
+health=200 total_from_build_start_seconds=105 2026-12-21T08:18:07Z
+{"tag":"hw-12a-xxxxxx","mode":"mock","commit":"ad37e0e","utc":"2026-12-21T08:18:07.517Z","instance":""}

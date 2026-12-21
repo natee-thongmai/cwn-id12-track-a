@@ -82,3 +82,15 @@
 - [2026-12-21 12:32:40 · B09@yolo1] CONTRACT-ISSUE (for B04): `rules-vectors.json` uses the key `vectors` but CONTRACT §8.2 says `cases`, and the file has no `metric` scope vectors and none for `upstream_states`/`attempt_upstream_outcomes` · `test_rules_vectors.py` accepts both keys and adds the §8.3 minimum vectors itself · those vectors give the same results in `rules.mjs` (node), `rules.py` and B08's `train.py`, so no differences to report
 
 - [2026-12-21 12:50:41 · team.py] บัญชี yolo2 หยุดรับงานใหม่: โควตา 100% ≥ เกณฑ์ 80% (งานที่รันอยู่ปล่อยให้จบ)
+
+- [2026-12-21 13:28:17 · B14@cyolo1] รอบปกติผ่าน 55 จาก 57 เคสที่รัน; BUG-HUNT แบบ blind พบ 2/3 กติกา และยืนยันข้อที่สามหลังเปิดรายละเอียดแล้ว
+
+- [2026-12-21 13:38:43 · B14@cyolo1] **ยังไม่ผ่านเกณฑ์เสร็จ** — ผ่าน 69/119 เคส, GIF 70/119; clean clone build แบบ offline timeout และ BUG-HUNT แบบ blind ยังไม่ครบ
+
+- [2026-12-21 13:53:53 · B14@cyolo1] รอบ 4 ผ่าน 35 เคสใหม่; รวม 104/119, GIF 105/119; BUG_MODE=1 พบ G6 ตอบ 429 ที่ขอบ 200 และกลับโหมดปกติผ่าน G6 ทั้ง 6 เคส
+
+- [2026-12-21 14:03:59 · B14@cyolo1] รอบ 5 พบตัวกรองสถานะหายและ build stamp ไม่ครบ; BUG-HUNT รอบนี้พบ G6 1/3 กติกา รวมหลักฐานเดิมได้ 3/3 แต่ไม่ใช่ blind ทั้งหมด
+
+- [2026-12-21 14:26:40 · B14@cyolo1] รอบ 6 ไม่พบเคสถอยหลัง; TC-FLT-1 ผ่านหลังแก้สคริปต์โดยคงผลคาด ส่วน TC-BLD-1 ยังล้มเพราะไม่มี commit ส่งมอบจริง
+
+- [2026-12-21 15:36:22 · team.py] บัญชี yolo1 หยุดรับงานใหม่: เกินงบโทเค็นลูกทีม (866359 > 700000) (งานที่รันอยู่ปล่อยให้จบ)

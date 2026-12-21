@@ -1,6 +1,6 @@
 # สถานะส่งมอบ RoadCount
 
-**ยังส่งมอบไม่ได้**: ผ่าน 115/119, ไม่ผ่าน 3, รอ clean clone 1; GIF 118/119. รอบ blind พบ 2/3 กติกา; หลังเปิดเอกสารยืนยันครบ 3/3 แต่รอบ B ยังไม่ครบ. ไม่มีผล train/evaluation/serving GPU หรือ summary.json จริง
+**ยังส่งมอบไม่ได้**: ผ่าน 117/119, ไม่ผ่าน 2 (TC-SEC-2 แผนผิด, TC-BUG-1 P1); GIF 119/119. clean clone จาก commit `ad37e0e` ขึ้น health 200 ใน 47.7 วินาที (TC-SYS-1 ผ่าน) และ build-stamp แสดง commit จริง (TC-BLD-1 ผ่าน). ที่ขาด: EX-2 และ EX-8 (TC-BUG-1: รอบ blind พบ 2/3 กติกา; หลังเปิดเอกสารยืนยันครบ 3/3 แต่รอบ B ยังไม่ครบ) · ไม่มีผล train/evaluation/serving GPU หรือ summary.json จริง
 
 | User Story (Must) | Requirement | Test Case ตามแผน | ผล |
 |---|---|---|---|
@@ -25,18 +25,18 @@
 | US-19 | FR-21 FR-22 · — · NFR-01 NFR-05 | TC-G1-4 · TC-AI-5 | ผ่านเฉพาะ TC ที่ระบุ |
 | US-20 | FR-19 FR-20 FR-21 · R1 R2 R3 G7 · NFR-02 NFR-09 NFR-10 | TC-AI-1 … TC-AI-3 · TC-BUG-1 | ยังไม่ครบ; TC-BUG-1 ไม่ผ่าน |
 | US-21 | FR-07 · — · NFR-04 | TC-SEC-1 · TC-AI-4 | ผ่าน TC ที่ระบุบน mock |
-| US-22 | FR-07 FR-14 FR-15 FR-16 FR-18 FR-21 FR-22 · — · NFR-03 NFR-05 NFR-06 | TC-LB-1 · TC-FO-1 · TC-NGX-1 · TC-BLD-1 · TC-SYS-1 | ยังไม่ครบ/ดูผลรายข้อ |
+| US-22 | FR-07 FR-14 FR-15 FR-16 FR-18 FR-21 FR-22 · — · NFR-03 NFR-05 NFR-06 | TC-LB-1 · TC-FO-1 · TC-NGX-1 · TC-BLD-1 · TC-SYS-1 | ผ่านทั้ง 5 บน mock (SYS-1/BLD-1 ใน clean clone รอบ 7) |
 | US-23 | FR-05 FR-07 FR-18 · G5 · NFR-07 | TC-G5-1 … TC-G5-6 · TC-OUT-1 | ผ่าน TC ที่ระบุบน mock |
 | US-28 (Could) | FR-23 | TC-FLT-1 | ผ่านรอบ 6 หลังแก้ตัวเลือกในสคริปต์ |
 
 | Exit | ผล |
 |---|---|
-| EX-1 | ไม่ผ่าน: TC-SYS-1 รอ clean clone |
-| EX-2 | ไม่ผ่าน: TC-SYS-1 รอรัน และ TC-BUG-1 ไม่ผ่าน |
-| EX-3 | ผ่านเชิงตัวเลข: 115/119 = 96.6%; ข้อที่ไม่ผ่านจัดสาเหตุใน TEST-REPORT |
-| EX-4 | ยังยืนยันไม่ได้: TC-SYS-1 รอรัน และ TC-BLD-1 รอ commit ส่งมอบ |
-| EX-5 | ไม่ผ่าน: GIF 118/119 ขาด TC-SYS-1 |
-| EX-6 | ยังยืนยันไม่ได้: snapshot commit และ clone แล้วแต่ offline compose build timeout ก่อน health; 30 ภาพดู TC-G1-4 |
+| EX-1 | ผ่านเชิงนับ: 119/119 มีผล (TC-SYS-1 รันรอบ 7); รอบ A รันเป็นหลายรอบย่อย ไม่ตามลำดับ RU เดียว |
+| EX-2 | ไม่ผ่าน: P1 56/57 · TC-BUG-1 ไม่ผ่าน (TC-SYS-1 ผ่านแล้ว) |
+| EX-3 | ผ่าน: 117/119 = 98.3% (≥95%); ข้อที่ไม่ผ่าน 2 ข้อจัดสาเหตุครบใน TEST-REPORT |
+| EX-4 | ผ่าน: ข้อบกพร่องเว็บที่เปิดอยู่ 0 (TC-FLT-1 ปิดรอบ 6, TC-BLD-1 ปิดรอบ 7); TC-SEC-2 เป็นแผนผิด TC-BUG-1 เป็นการรันไม่ครบ ไม่ใช่ข้อบกพร่องเว็บ |
+| EX-5 | ผ่าน: GIF 119/119 ตรวจแล้วกว้าง 960 px · 10 fps · ≤3 MB (TC-BUG-1 เป็นฉาก G6-2) |
+| EX-6 | ผ่าน: clean clone health 200 ใน 47.7 วินาที (ไม่ใช้ layer cache 105 วินาที) ≤600; TC-G1-4 ผ่าน |
 | EX-7 | ผ่าน: TC-ANS-2 และ TC-ANS-3 |
 | EX-8 | ไม่ผ่าน: BUG-HUNT แบบ blind 2/3; ตรวจเพิ่มเติมหลังเปิดรายละเอียดยืนยัน 3/3 แต่รอบ B ไม่ครบ |
 
@@ -50,3 +50,5 @@
 รอบ 5: TC-RES-1/2/3, TC-TAPI-2, TC-OUT-1, TC-SEC-1, TC-NGX-1, TC-LB-1, TC-FO-1 และ TC-TEL-1 ผ่านบน mock; TC-FLT-1 และ TC-BLD-1 ไม่ผ่าน ดูสาเหตุและหลักฐานใน `test/TEST-REPORT.md`. ตรวจ G6 ทั้งชุดหลังเปิดเอกสาร ไม่ใช่ blind; BUG_MODE=0 ผ่าน 7/7.
 
 รอบ 6: regression ชุดเดิม 114 ผ่าน 3 ล้มจาก 117; TC-FLT-1 ผ่านเมื่อแก้ตัวเลือกในสคริปต์โดยคงผลคาด, TC-BLD-1 ยังล้มเพราะไม่มี commit จริง, TC-SEC-2 ล้มจาก literal grep. ไม่พบเคสที่เคยผ่านแล้วถอยหลัง. หน้า 403 แสดง footer แล้ว; TC-SYS-1 และ TC-BUG-1 ไม่รันใหม่ ดู `test/TEST-REPORT.md`.
+
+รอบ 7: clean clone จาก commit `ad37e0e` ใน `/tmp` (ไม่แตะ Git จริง ไม่ push): TC-SYS-1 ผ่าน (up 42.5 วิ + health 5.2 วิ = 47.7 วิ; วัดเสริมแบบ `--no-cache` 105 วิ), TC-BLD-1 ผ่าน (ทุกหน้ารวม 403 แสดง `ad37e0e`), regression บน stack จาก clone ผ่าน 117/118 ล้ม TC-SEC-2 เหมือนเดิม ไม่มีเคสถอยหลัง. ปิด stack และลบ clone แล้ว. ดู `test/TEST-REPORT.md` หัวข้อรอบ 7 และ `test/evidence/round7/`.

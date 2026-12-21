@@ -403,10 +403,10 @@
   },
   "B06": {
    "status": "ok",
-   "spec": "yolo",
+   "spec": "cyolo1",
    "kind": null,
    "type": "task",
-   "pinned": false,
+   "pinned": true,
    "difficulty": 3,
    "spec_node": {
     "id": "B06",
@@ -417,7 +417,7 @@
     "difficulty": 3,
     "cwd": "/workspace/plans/id12-roadcount-a/app",
     "timeout": 2400,
-    "prompt": "เป้าหมายรวมของโปรเจกต์: RoadCount ข้อ 1 (แทร็ก A) เลขผู้สอบ 12: เว็บ Next.js+PostgreSQL+docker compose (พอร์ต 3430) + สคริปต์เทรน/ประเมิน/serve/loadgen ของ YOLO11s + เอกสาร + ชุดทดสอบ ตามโครง repo ใน /workspace/final-hw/brief-a/FORMATS-AND-REPO.md ก่อนเริ่มทุกบล็อกให้อ่าน /workspace/final-hw/brief-a/TEAM-RULES.md, /workspace/final-hw/HANDOFF.md และไฟล์ brief-a ที่เกี่ยวกับบล็อกตัวเอง (PROBLEM.md, RUBRIC.md, WEB-SPEC.md, EVIDENCE-AND-SERVING.md, FORMATS-AND-REPO.md, TRAINING-RECIPE.md) path ผลทั้งหมดอยู่ใต้รากของ repo (= cwd) เช่น hw/docs/... ห้ามเห็นหรือใช้ชุดวัดผลลับ ห้ามแสดงความลับ ห้าม push ห้ามใช้ GPU\nคุณรับผิดชอบบล็อก B06 (1 ใน 14 บล็อก): UI Next.js ทุกหน้า + data-testid + build-stamp\nไฟล์ผลที่ต้องเขียน: /workspace/plans/id12-roadcount-a/app/hw/app/web/pages/index.jsx (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/id12-roadcount-a/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): หน้า /login /submit /results /report /telemetry ภาษาไทย มี data-testid และ data-* ครบตามตารางใน WEB-SPEC.md ทุกแถว · build-stamp ท้ายทุกหน้า · /results ไม่แบ่งหน้า ≥300 แถว · ผู้ไม่มีสิทธิ์ถูกพากลับ /login หรือ 403 · next build ผ่าน\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/id12-roadcount-a/app/hw/app/web/server.mjs (ผลของ B05: เว็บ API: auth · สิทธิ์ · ส่งชุด · ผล · แก้ผล · รายงาน · telemetry · test API · health)\n- /workspace/plans/id12-roadcount-a/app/hw/app/web/public/roadcount-logo.png (ผลของ B03: ภาพประกอบเว็บ: โลโก้ + ภาพสถานะว่าง)\nห้ามแก้หรือลบไฟล์ที่เป็นของบล็อกอื่น แต่ **เขียนได้หลายไฟล์** ตามที่เกณฑ์เสร็จของบล็อกนี้ระบุทุกข้อ (สร้างไฟล์ที่ขาดทั้งหมดใต้ hw/ ตามโครงใน CONTRACT.md)\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่\n\n[รอบแก้ — รอบที่ 2] รอบแรกเขียนได้ไฟล์เดียวจึงไม่ครบเกณฑ์เสร็จ ไฟล์จากรอบแรกมีอยู่แล้ว ให้อ่านแล้วต่อเติมให้ครบทุกข้อของเกณฑ์เสร็จ อย่าเขียนทับส่วนที่ถูกต้อง ห้ามติดตั้งแพ็กเกจจากอินเทอร์เน็ต (เขียน package.json/Dockerfile/requirements ให้ติดตั้งตอน docker build จริง) ใช้ node:test และไลบรารีมาตรฐานสำหรับทดสอบ ถ้าบางข้อยังทำไม่ได้ ให้ระบุให้ชัดในคำตอบท้ายสุด ว่าข้อไหนและเพราะอะไร และเมื่อ B05 สร้าง package.json แล้ว ให้ตรวจ next build ได้ถ้ามี dependencies ในเครื่อง ไม่มีก็ให้ระบุ",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: RoadCount ข้อ 1 (แทร็ก A) เลขผู้สอบ 12: เว็บ Next.js+PostgreSQL+docker compose (พอร์ต 3430) + สคริปต์เทรน/ประเมิน/serve/loadgen ของ YOLO11s + เอกสาร + ชุดทดสอบ ตามโครง repo ใน /workspace/final-hw/brief-a/FORMATS-AND-REPO.md ก่อนเริ่มทุกบล็อกให้อ่าน /workspace/final-hw/brief-a/TEAM-RULES.md, /workspace/final-hw/HANDOFF.md และไฟล์ brief-a ที่เกี่ยวกับบล็อกตัวเอง (PROBLEM.md, RUBRIC.md, WEB-SPEC.md, EVIDENCE-AND-SERVING.md, FORMATS-AND-REPO.md, TRAINING-RECIPE.md) path ผลทั้งหมดอยู่ใต้รากของ repo (= cwd) เช่น hw/docs/... ห้ามเห็นหรือใช้ชุดวัดผลลับ ห้ามแสดงความลับ ห้าม push ห้ามใช้ GPU\nคุณรับผิดชอบบล็อก B06 (1 ใน 14 บล็อก): UI Next.js ทุกหน้า + data-testid + build-stamp\nไฟล์ผลที่ต้องเขียน: /workspace/plans/id12-roadcount-a/app/hw/app/web/pages/index.jsx (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/id12-roadcount-a/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): หน้า /login /submit /results /report /telemetry ภาษาไทย มี data-testid และ data-* ครบตามตารางใน WEB-SPEC.md ทุกแถว · build-stamp ท้ายทุกหน้า · /results ไม่แบ่งหน้า ≥300 แถว · ผู้ไม่มีสิทธิ์ถูกพากลับ /login หรือ 403 · next build ผ่าน\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/id12-roadcount-a/app/hw/app/web/server.mjs (ผลของ B05: เว็บ API: auth · สิทธิ์ · ส่งชุด · ผล · แก้ผล · รายงาน · telemetry · test API · health)\n- /workspace/plans/id12-roadcount-a/app/hw/app/web/public/roadcount-logo.png (ผลของ B03: ภาพประกอบเว็บ: โลโก้ + ภาพสถานะว่าง)\nห้ามแก้หรือลบไฟล์ที่เป็นของบล็อกอื่น แต่ **เขียนได้หลายไฟล์** ตามที่เกณฑ์เสร็จของบล็อกนี้ระบุทุกข้อ (สร้างไฟล์ที่ขาดทั้งหมดใต้ hw/ ตามโครงใน CONTRACT.md)\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่\n\n[รอบแก้ — รอบที่ 2] รอบแรกเขียนได้ไฟล์เดียวจึงไม่ครบเกณฑ์เสร็จ ไฟล์จากรอบแรกมีอยู่แล้ว ให้อ่านแล้วต่อเติมให้ครบทุกข้อของเกณฑ์เสร็จ อย่าเขียนทับส่วนที่ถูกต้อง ห้ามติดตั้งแพ็กเกจจากอินเทอร์เน็ต (เขียน package.json/Dockerfile/requirements ให้ติดตั้งตอน docker build จริง) ใช้ node:test และไลบรารีมาตรฐานสำหรับทดสอบ ถ้าบางข้อยังทำไม่ได้ ให้ระบุให้ชัดในคำตอบท้ายสุด ว่าข้อไหนและเพราะอะไร และเมื่อ B05 สร้าง package.json แล้ว ให้ตรวจ next build ได้ถ้ามี dependencies ในเครื่อง ไม่มีก็ให้ระบุ\n\n[รอบที่ 3 — แก้ข้อบกพร่องที่ B14 ตรวจพบ] อ่าน hw/test/TEST-REPORT.md (หัวข้อ TC-FLT-1 และ TC-BLD-1) และ /workspace/final-hw/brief-a/WEB-SPEC.md แล้วแก้ใน hw/app/web (pages/index.jsx และไฟล์ UI ที่เป็นของบล็อกนี้ ถ้าต้องแตะ server.mjs เพื่อให้ตัวกรองทำงานให้แก้เท่าที่จำเป็นและเขียนบอกท้ายคำตอบ): (1) หน้าผล /results ต้องมีตัวกรองสถานะตาม FR-23 และ data-testid/data-* ตรงตาราง WEB-SPEC.md ทุกแถว โดยยังไม่แบ่งหน้า (2) build-stamp ต้องปรากฏท้ายทุกหน้า รวมถึงหน้า 403 และหน้าล็อกอิน ห้ามค่าว่าง ถ้ายังไม่มี commit ให้ใช้ค่าจาก env ตาม CONTRACT.md ห้ามรบกวนฟีเจอร์เดิมและ data-testid เดิม ห้ามแตะชุดลับ ห้าม push ห้ามใช้ GPU ตอบท้ายระบุไฟล์ที่แก้ทั้งหมด",
     "account": "yolo",
     "type": "task",
     "board": true
@@ -426,16 +426,16 @@
     "B05",
     "B03"
    ],
-   "planned": "yolo1",
-   "started": "2026-12-21T12:27:03+07:00",
-   "account": "yolo1",
-   "model": "opus",
+   "planned": "cyolo1",
+   "started": "2026-12-21T14:06:45+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6.1-terra",
    "effort": "high",
-   "value": "ทำครบทุกข้อในเกณฑ์เสร็จแล้ว ยกเว้น `next build` ที่ยังไม่ได้รัน เพราะ next/react ไม่มีทั้งในเครื่องและใน npm cache ส่วนเรื่องห้ามติดตั้งจากอินเทอร์เน็ตตามกติกา คือ `next build` จะรันจริงครั้งแรกตอน `docker build` (Dockerfile ของ B05 รัน `npm install` และ `npm run build`)\n\n**ไฟล์ที่เขียนในรอบนี้** (ใต้ `hw/app/web/`)\n- `pages/index.jsx`: ต่อจากรอบแรก ย้าย build-stamp ไปไว้ใน component แยก และเพิ่มการตรวจสิทธิ์ใน `getServerSideProps` อีกชั้น ถ้าบทบาทไม่มีสิทธิ์จะได้ 403 พร้อม `forbidden-message` และ build-stamp ตารางสิทธิ์ตรงกับใน `server.mjs` จึงเข้าผ่าน `/?view=…` หรือ `_next/data` ไม่ได้\n- `components/BuildStamp.jsx`: build-stamp ที่ใช้ร่วมกันทุกหน้า\n- `pages/_document.jsx`: ตั้ง `lang=\"th\"`\n- `pages/404.jsx`: หน้าไม่พบ มี build-stamp ด้วย\n- `test/ui.test.mjs`: ทดสอบด้วย node:test มีแค่ 2 ส่วน:\n  - ตรวจจากซอร์ส: มี data-testid และ data-* ครบทุกแถวของ WEB-SPEC และ CONTRACT §5, `/results` ไม่แบ่งหน้า, `override-open` เห็นเฉพาะ reviewer, build-stamp อยู่ท้ายทุกหน้า, ตารางสิทธิ์ตรงกับ server.mjs, rewrites ครบ และข้อความเป็นภาษาไทย\n  - render หน้าจริงหลัง `next build`\n\n**ผลตรวจ**\n- `node --test test/ui.test.mjs`: ผ่าน 9 ข้าม 2 ที่ข้ามคือ 2 ข้อที่ต้อง render หลัง `next build` จะรันได้เมื่อมี `.next` และ react-dom\n- 2 ข้อที่ข้าม รันผ่านแล้วกับตัวแปลง JSX และ React จำลองที่ทำชั่วคราวใน `/tmp` (ลบทิ้งแล้ว) ได้ 305 แถวในหน้าเดียว, `override-open` 305 ปุ่มสำหรับ reviewer และ 0 ปุ่มสำหรับ staff, และหน้า 403 ยังมี build-stamp นี่ไม่ใช่การ render ด้วย React จริง\n- `getServerSideProps` ทดสอบด้วย fetch จำลองแล้วได้ผลถูกทุกกรณี: ยังไม่ล็อกอินถูกพากลับ `/login`, บทบาทผิดได้ 403 และไม่โหลดข้อมูล, บทบาทถูกโหลดข้อมูลตามหน้า\n\n`test/ui.test.mjs` ไม่มีเจ้าของใน CONTRACT ผมเลยสร้างเองในฐานะ B06 สคริปต์ `npm test` ของ B05 รันไฟล์นี้ด้วยอยู่แล้ว",
+   "value": "แก้ [index.jsx](/workspace/plans/id12-roadcount-a/app/hw/app/web/pages/index.jsx), [filter-results.mjs](/workspace/plans/id12-roadcount-a/app/hw/app/web/components/filter-results.mjs), [server.mjs](/workspace/plans/id12-roadcount-a/app/hw/app/web/server.mjs) และ [ui.test.mjs](/workspace/plans/id12-roadcount-a/app/hw/app/web/test/ui.test.mjs): เพิ่มตัวกรองและข้อความ stamp หน้า 403; ทดสอบผ่าน 10 ข้อ ข้าม 2 ข้อ\n\nยังยืนยันเกณฑ์ทั้งหมดไม่ได้: `next build` รันไม่ได้เพราะไม่มี Next.js ในเครื่อง; หากยังไม่มี commit ต้องกำหนด `GIT_COMMIT` เพื่อให้ stamp แสดงค่าจาก env มิฉะนั้นจะแสดง `unknown` ตาม CONTRACT.",
    "error": "",
    "out": "/workspace/.agent-team/id12-roadcount-a-20261221-113042/out/B06.md",
-   "ended": "2026-12-21T12:32:34+07:00",
-   "duration_s": 330.7,
+   "ended": "2026-12-21T14:08:00+07:00",
+   "duration_s": 75.3,
    "review": null
   },
   "B07": {
@@ -474,8 +474,8 @@
    "review": null
   },
   "B14": {
-   "status": "running",
-   "spec": "cyolo1",
+   "status": "ok",
+   "spec": "yolo1",
    "kind": null,
    "type": "task",
    "pinned": true,
@@ -493,7 +493,7 @@
     "difficulty": 3,
     "cwd": "/workspace/plans/id12-roadcount-a/app",
     "timeout": 3600,
-    "prompt": "เป้าหมายรวมของโปรเจกต์: RoadCount ข้อ 1 (แทร็ก A) เลขผู้สอบ 12: เว็บ Next.js+PostgreSQL+docker compose (พอร์ต 3430) + สคริปต์เทรน/ประเมิน/serve/loadgen ของ YOLO11s + เอกสาร + ชุดทดสอบ ตามโครง repo ใน /workspace/final-hw/brief-a/FORMATS-AND-REPO.md ก่อนเริ่มทุกบล็อกให้อ่าน /workspace/final-hw/brief-a/TEAM-RULES.md, /workspace/final-hw/HANDOFF.md และไฟล์ brief-a ที่เกี่ยวกับบล็อกตัวเอง (PROBLEM.md, RUBRIC.md, WEB-SPEC.md, EVIDENCE-AND-SERVING.md, FORMATS-AND-REPO.md, TRAINING-RECIPE.md) path ผลทั้งหมดอยู่ใต้รากของ repo (= cwd) เช่น hw/docs/... ห้ามเห็นหรือใช้ชุดวัดผลลับ ห้ามแสดงความลับ ห้าม push ห้ามใช้ GPU\nคุณรับผิดชอบบล็อก B14 (1 ใน 14 บล็อก): รวม: e2e Playwright ทุก TC + GIF + BUG-HUNT + PLAN-REVIEW + เอกสารส่งมอบ\nรายละเอียดงาน: อ่าน run_id จาก /workspace/plans/id12-roadcount-a/run.json แล้วอ่าน ledger ที่ /workspace/.agent-team/<run_id>/ เพื่อเขียน PLAN-REVIEW.md ให้ตรงของจริง ห้ามเปิด BUGS-SECRET.md ก่อนรัน BUG-HUNT ห้ามแก้ผลทดสอบที่คาดหวังเพื่อให้ผ่าน แก้ไฟล์ของบล็อกอื่นได้เฉพาะบั๊กที่ทดสอบพบ และต้องบันทึกใน TEST-REPORT.md\nไฟล์ผลที่ต้องเขียน: /workspace/plans/id12-roadcount-a/app/hw/DELIVERY.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/id12-roadcount-a/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): compose ขึ้นใน clone สะอาด health 200 ภายใน 600 วินาที · test/e2e รันทุก TC ผ่านหรือจัดสาเหตุ (เว็บผิด/แผนผิด/สคริปต์ผิด) พร้อม GIF ทุก TC ใน hw/evidence/gif (960px 10fps ≤3MB) · TEST-REPORT.md · EXPLORATION.md · BUG-HUNT.md ตรงผลรัน BUG_MODE=1 ใน hw/test/evidence/bughunt/ · PLAN-REVIEW.md ระบุบัญชี/CLI ผู้ตรวจที่ตรง ledger.jsonl ของ run นี้ · DELIVERY.md ตาราง US→REQ→TC→ผล + ข้อสรุปตาม Exit Criteria · hw/PROMPTS.md · submission.json ตาม FORMATS · README.md ตาม FORMATS (ชื่อ รหัสพนักงาน ใส่เป็น <รอกรอกจากเจ้าของ>) · rubric-check.md ตาราง A1..E3b→ไฟล์→วิธีตรวจ→ผล\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/id12-roadcount-a/app/hw/app/web/pages/index.jsx (ผลของ B06: UI Next.js ทุกหน้า + data-testid + build-stamp)\n- /workspace/plans/id12-roadcount-a/app/hw/app/docker-compose.yml (ผลของ B07: docker compose + NGINX (จำลอง) + mock-ai + BUG_MODE)\n- /workspace/plans/id12-roadcount-a/app/hw/app/ai/eval/evaluate.py (ผลของ B09: สคริปต์ประเมิน: validation + ชุดลับผ่าน NGINX + COMPARE)\n- /workspace/plans/id12-roadcount-a/app/hw/app/ai/loadgen/loadgen.py (ผลของ B11: loadgen c1/c2/c3 + failover + summary + selfcheck)\n- /workspace/plans/id12-roadcount-a/app/hw/app/dashboard/index.html (ผลของ B12: เครื่องมือหลักฐาน: dashboard · capture · blur · xfer · ffmpeg · gif · backcheck)\n- /workspace/plans/id12-roadcount-a/app/hw/test/TEST-PLAN.md (ผลของ B13: Test Plan ≥30 เคส + Charters + Exploration (ตรวจไขว้ต่างค่าย))\nบล็อกนี้เป็นบล็อกรวมระบบ/ทดสอบสุดท้าย (รันคนเดียว) แก้ไฟล์ของบล็อกอื่นได้เท่าที่จำเป็นเพื่อรวมและทดสอบ\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่\n\n[รอบที่ 2 — เปลี่ยนบัญชีเป็น cyolo1 เพราะ yolo2 ชน session limit] มีไฟล์ที่ทำไว้แล้วจากรอบแรกใน hw/ (ประมาณ 78 ไฟล์ใหม่ในรอบนั้น) ให้ตรวจสิ่งที่มีอยู่ก่อน แล้วต่อเติมเฉพาะส่วนที่ขาดตามเกณฑ์เสร็จ ห้ามเริ่มใหม่หรือเขียนทับของที่ถูกต้อง ห้ามติดตั้งแพ็กเกจจากอินเทอร์เน็ตถ้าไม่มีในเครื่อง (ใช้ที่ติดตั้งแล้วใน container เช่น Playwright) เขียน PLAN-REVIEW.md ให้ตรงบัญชีจริงใน ledger.jsonl (ผู้เขียน Test Plan = yolo/Claude, ผู้ตรวจ = cyolo1/Codex) ข้อไหนทดสอบไม่ได้หรือไม่ผ่านให้ระบุตามจริงใน TEST-REPORT.md ห้ามแก้ผลที่คาดหวังเพื่อให้ผ่าน",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: RoadCount ข้อ 1 (แทร็ก A) เลขผู้สอบ 12: เว็บ Next.js+PostgreSQL+docker compose (พอร์ต 3430) + สคริปต์เทรน/ประเมิน/serve/loadgen ของ YOLO11s + เอกสาร + ชุดทดสอบ ตามโครง repo ใน /workspace/final-hw/brief-a/FORMATS-AND-REPO.md ก่อนเริ่มทุกบล็อกให้อ่าน /workspace/final-hw/brief-a/TEAM-RULES.md, /workspace/final-hw/HANDOFF.md และไฟล์ brief-a ที่เกี่ยวกับบล็อกตัวเอง (PROBLEM.md, RUBRIC.md, WEB-SPEC.md, EVIDENCE-AND-SERVING.md, FORMATS-AND-REPO.md, TRAINING-RECIPE.md) path ผลทั้งหมดอยู่ใต้รากของ repo (= cwd) เช่น hw/docs/... ห้ามเห็นหรือใช้ชุดวัดผลลับ ห้ามแสดงความลับ ห้าม push ห้ามใช้ GPU\nคุณรับผิดชอบบล็อก B14 (1 ใน 14 บล็อก): รวม: e2e Playwright ทุก TC + GIF + BUG-HUNT + PLAN-REVIEW + เอกสารส่งมอบ\nรายละเอียดงาน: อ่าน run_id จาก /workspace/plans/id12-roadcount-a/run.json แล้วอ่าน ledger ที่ /workspace/.agent-team/<run_id>/ เพื่อเขียน PLAN-REVIEW.md ให้ตรงของจริง ห้ามเปิด BUGS-SECRET.md ก่อนรัน BUG-HUNT ห้ามแก้ผลทดสอบที่คาดหวังเพื่อให้ผ่าน แก้ไฟล์ของบล็อกอื่นได้เฉพาะบั๊กที่ทดสอบพบ และต้องบันทึกใน TEST-REPORT.md\nไฟล์ผลที่ต้องเขียน: /workspace/plans/id12-roadcount-a/app/hw/DELIVERY.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/id12-roadcount-a/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): compose ขึ้นใน clone สะอาด health 200 ภายใน 600 วินาที · test/e2e รันทุก TC ผ่านหรือจัดสาเหตุ (เว็บผิด/แผนผิด/สคริปต์ผิด) พร้อม GIF ทุก TC ใน hw/evidence/gif (960px 10fps ≤3MB) · TEST-REPORT.md · EXPLORATION.md · BUG-HUNT.md ตรงผลรัน BUG_MODE=1 ใน hw/test/evidence/bughunt/ · PLAN-REVIEW.md ระบุบัญชี/CLI ผู้ตรวจที่ตรง ledger.jsonl ของ run นี้ · DELIVERY.md ตาราง US→REQ→TC→ผล + ข้อสรุปตาม Exit Criteria · hw/PROMPTS.md · submission.json ตาม FORMATS · README.md ตาม FORMATS (ชื่อ รหัสพนักงาน ใส่เป็น <รอกรอกจากเจ้าของ>) · rubric-check.md ตาราง A1..E3b→ไฟล์→วิธีตรวจ→ผล\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/id12-roadcount-a/app/hw/app/web/pages/index.jsx (ผลของ B06: UI Next.js ทุกหน้า + data-testid + build-stamp)\n- /workspace/plans/id12-roadcount-a/app/hw/app/docker-compose.yml (ผลของ B07: docker compose + NGINX (จำลอง) + mock-ai + BUG_MODE)\n- /workspace/plans/id12-roadcount-a/app/hw/app/ai/eval/evaluate.py (ผลของ B09: สคริปต์ประเมิน: validation + ชุดลับผ่าน NGINX + COMPARE)\n- /workspace/plans/id12-roadcount-a/app/hw/app/ai/loadgen/loadgen.py (ผลของ B11: loadgen c1/c2/c3 + failover + summary + selfcheck)\n- /workspace/plans/id12-roadcount-a/app/hw/app/dashboard/index.html (ผลของ B12: เครื่องมือหลักฐาน: dashboard · capture · blur · xfer · ffmpeg · gif · backcheck)\n- /workspace/plans/id12-roadcount-a/app/hw/test/TEST-PLAN.md (ผลของ B13: Test Plan ≥30 เคส + Charters + Exploration (ตรวจไขว้ต่างค่าย))\nบล็อกนี้เป็นบล็อกรวมระบบ/ทดสอบสุดท้าย (รันคนเดียว) แก้ไฟล์ของบล็อกอื่นได้เท่าที่จำเป็นเพื่อรวมและทดสอบ\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่\n\n[รอบที่ 7 — clean clone] repo /workspace/final-hw/track-a (= app/ ของแผนนี้) ตอนนี้มี commit ในเครื่องแล้ว (HEAD ad37e0e) ขอบเขตรอบนี้แคบ: (1) ทำ TC-SYS-1 ตามแผนใน hw/test/TEST-PLAN.md: git clone จาก repo นี้ลงโฟลเดอร์ใหม่ชั่วคราวนอก repo (เช่น /tmp/clean-clone ห้ามแก้ git ของ repo จริง ห้ามเพิ่ม remote ห้าม push) แล้วใน hw/app รัน docker compose up -d --build โดยจับเวลาจนกว่า /api/health จะตอบ 200 ต้องไม่เกิน 600 วินาที บันทึกเวลา เอาต์พุตสั้น ๆ และ GIF ตามเกณฑ์ในหลักฐาน (2) ใน clone นั้นตรวจ TC-BLD-1 ว่า build-stamp แสดงรหัส commit แบบสั้น 7 ตัวอักษร hex ไม่ใช่ unknown (ถ้า compose ต้องส่ง GIT_COMMIT ให้ใช้ค่าจาก git ใน clone ตามที่ CONTRACT.md กำหนด ถ้าไม่ตรงให้บันทึกเป็นข้อบกพร่องของเว็บ/compose อย่าแก้ไฟล์บล็อกอื่น) (3) รัน TC-SYS ที่เหลือและชุดเคสหลัก (smoke) กับ stack จาก clone เพื่อยืนยันว่าตรงกับของเดิม (4) ปิด stack และลบ clone ชั่วคราวเมื่อเสร็จ (5) อัปเดต TEST-REPORT.md DELIVERY.md rubric-check.md ตามผลจริง ห้ามปรับผลที่คาดหวัง ห้ามแตะชุดลับ ห้าม push ห้ามใช้ GPU ตอบท้ายระบุเวลา up→health และผลของ TC-SYS-1/TC-BLD-1",
     "account": "cyolo1",
     "type": "task",
     "board": true
@@ -506,36 +506,36 @@
     "B12",
     "B13"
    ],
-   "planned": "cyolo1",
+   "planned": "yolo1",
    "error": "",
-   "value": null,
-   "started": "2026-12-21T13:19:09+07:00",
-   "account": "cyolo1",
-   "model": "gpt-6.1-terra",
+   "value": "คำสั่งรอผลที่ถูกหยุดเพราะครบเวลาไม่กระทบผลใด ๆ มันแค่วนรอผลของ build แบบ `--no-cache` ซึ่งเสร็จและผมอ่านผลไปก่อนแล้ว ที่มันวนจนครบเวลาเพราะเงื่อนไขหยุดเขียนผิด ไม่จำเป็นต้องรันใหม่\n\nผลทั้งหมดยังเหมือนที่รายงานไป บันทึก `hw/test/evidence/round7/sys1-nocache.log` ครบ: build 92 วินาที และนับถึง health 200 รวม 105 วินาที",
+   "started": "2026-12-21T15:01:36+07:00",
+   "account": "yolo1",
+   "model": "opus",
    "effort": "high",
    "out": "/workspace/.agent-team/id12-roadcount-a-20261221-113042/out/B14.md",
-   "ended": "2026-12-21T13:18:18+07:00",
-   "duration_s": 0.1,
+   "ended": "2026-12-21T15:36:22+07:00",
+   "duration_s": 2085.7,
    "review": null
   }
  },
  "accounts": {
   "yolo1": {
    "check": "ready",
-   "check_detail": "ตอบ OK ใน 7.2s",
+   "check_detail": "ตอบ OK ใน 6.6s",
    "role": "ลูกทีม",
    "stopped": true,
    "quota": {
     "account": "yolo1",
-    "as_of": "2026-12-21T13:19:04+07:00",
+    "as_of": "2026-12-21T15:01:30+07:00",
     "source": "/usage",
-    "session_pct": 82,
-    "session_resets": "Dec 21, 3pm (Asia/Bangkok)",
+    "session_pct": 0,
+    "session_resets": "Dec 21, 8pm (Asia/Bangkok)",
     "week_pct": 70,
     "week_resets": "Dec 23, 10pm (Asia/Bangkok)"
    },
    "unusable": null,
-   "stop_reason": "โควตา 82% ≥ เกณฑ์ 80%"
+   "stop_reason": "เกินงบโทเค็นลูกทีม (866359 > 700000)"
   },
   "yolo2": {
    "check": "error",
@@ -556,40 +556,32 @@
   },
   "cyolo1": {
    "check": "ready",
-   "check_detail": "ตอบ OK ใน 8.7s",
+   "check_detail": "ตอบ OK ใน 6.9s",
    "role": "ลูกทีม",
    "stopped": false,
    "quota": {
     "account": "cyolo1",
     "source": "sessions rollout",
-    "as_of": "2026-12-21T12:51:57+07:00",
+    "as_of": "2026-12-21T15:00:54+07:00",
     "primary": {
-     "used_percent": 1.0,
+     "used_percent": 36.0,
      "window_minutes": 300,
      "resets": "2026-12-21 17:32"
     },
     "secondary": {
-     "used_percent": 42.0,
+     "used_percent": 48.0,
      "window_minutes": 10080,
      "resets": "2026-12-27 07:36"
     },
-    "session_pct": 1,
-    "week_pct": 42,
+    "session_pct": 36,
+    "week_pct": 48,
     "plan": "plus"
    },
    "unusable": null,
    "stop_reason": null
   }
  },
- "running": [
-  {
-   "account": "cyolo1",
-   "node": "B14",
-   "pid": 37766,
-   "token": "37766-130499313362624-1797833949.6742103",
-   "since": "2026-12-21T13:19:09+07:00"
-  }
- ],
+ "running": [],
  "switches": [],
  "lead_history": [],
  "events": [
@@ -603,6 +595,12 @@
    "account": "yolo2",
    "reason": "โควตา 100% ≥ เกณฑ์ 80%",
    "ts": "2026-12-21T12:50:41+07:00",
+   "event": "worker_stop"
+  },
+  {
+   "account": "yolo1",
+   "reason": "เกินงบโทเค็นลูกทีม (866359 > 700000)",
+   "ts": "2026-12-21T15:36:22+07:00",
    "event": "worker_stop"
   }
  ],

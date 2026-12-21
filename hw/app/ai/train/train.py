@@ -786,6 +786,9 @@ class TrainRun:
         self.step = int(rows[-1]["step"]) if rows else 0
         self.train_log = self.val_log = None
         self._pending, self._stepped = [], False
+        # Session-local: a resumed run may legitimately start with an epoch already
+        # present in the logs, but final_eval repeats the last callback in this run.
+        self._last_fit_epoch = None
         self._session_loop_start = None
         self.opt_info: dict = {}
 
@@ -843,6 +846,9 @@ class TrainRun:
                               gpu_mem_mb()])
 
     def on_fit_epoch_end(self, trainer) -> None:
+        if self._last_fit_epoch is not None and trainer.epoch <= self._last_fit_epoch:
+            return  # final_eval validates best.pt and repeats the last epoch callback
+        self._last_fit_epoch = trainer.epoch
         m = getattr(trainer, "metrics", None) or {}
         val_loss = sum(float(v) for k, v in m.items() if k.startswith("val/") and k.endswith("loss"))
         map50 = m.get("metrics/mAP50(B)")
@@ -1136,6 +1142,9 @@ class _StubTrainer:
             if self.stop:
                 break
             epoch += 1
+        # Ultralytics final_eval invokes this again for best.pt after the loop.
+        self.metrics = {"metrics/mAP50(B)": -1.0}
+        self._run("on_fit_epoch_end")
         self._run("on_train_end")
 
 
@@ -1517,8 +1526,10 @@ def cmd_smoke(a) -> int:
     epochs = tc.get("epochs")
     with open(tdir / "val-log.csv", encoding="utf-8") as f:
         vheader = f.readline().strip()
+    state = read_json(tdir / "run" / "plan-state.json", {}) or {}
     ok("val-log.csv", vheader == ",".join(VAL_LOG_HEADER) and [int(r["epoch"]) for r in vl] == list(range(1, (epochs or 0) + 1))
-       and all(r["tag"] == tag for r in vl), f"{len(vl)} epochs")
+       and all(r["tag"] == tag and r["val_metric"] != "-1.00000" for r in vl)
+       and state.get("completed_epochs") == epochs, f"{len(vl)} epochs; completed={state.get('completed_epochs')}")
     need = ["tag", "base_model", "method", "seed", "epochs", "batch_size", "learning_rate", "image_size", "gpus",
             "conf_threshold", "selected_checkpoint"]
     ok("train-config.json schema", all(k in tc for k in need) and tc["seed"] == seed and tc["method"] == "finetune"

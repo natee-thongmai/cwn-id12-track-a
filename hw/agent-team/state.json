@@ -151,10 +151,10 @@
   },
   "B08": {
    "status": "ok",
-   "spec": "yolo",
+   "spec": "cyolo1",
    "kind": null,
    "type": "task",
-   "pinned": false,
+   "pinned": true,
    "difficulty": 4,
    "spec_node": {
     "id": "B08",
@@ -164,7 +164,7 @@
     "difficulty": 4,
     "cwd": "/workspace/plans/id12-roadcount-a/app",
     "timeout": 2400,
-    "prompt": "เป้าหมายรวมของโปรเจกต์: RoadCount ข้อ 1 (แทร็ก A) เลขผู้สอบ 12: เว็บ Next.js+PostgreSQL+docker compose (พอร์ต 3430) + สคริปต์เทรน/ประเมิน/serve/loadgen ของ YOLO11s + เอกสาร + ชุดทดสอบ ตามโครง repo ใน /workspace/final-hw/brief-a/FORMATS-AND-REPO.md ก่อนเริ่มทุกบล็อกให้อ่าน /workspace/final-hw/brief-a/TEAM-RULES.md, /workspace/final-hw/HANDOFF.md และไฟล์ brief-a ที่เกี่ยวกับบล็อกตัวเอง (PROBLEM.md, RUBRIC.md, WEB-SPEC.md, EVIDENCE-AND-SERVING.md, FORMATS-AND-REPO.md, TRAINING-RECIPE.md) path ผลทั้งหมดอยู่ใต้รากของ repo (= cwd) เช่น hw/docs/... ห้ามเห็นหรือใช้ชุดวัดผลลับ ห้ามแสดงความลับ ห้าม push ห้ามใช้ GPU\nคุณรับผิดชอบบล็อก B08 (1 ใน 14 บล็อก): สคริปต์เตรียมข้อมูล + เทรน YOLO11s ตาม TRAINING-RECIPE\nรายละเอียดงาน: ห้ามใช้ split test ห้ามแตะ hidden_eval ถ้าไม่มีอินเทอร์เน็ตหรือชุดข้อมูลให้ทดสอบด้วยภาพสังเคราะห์ขนาดเล็กตามโครงเดียวกัน และบันทึกว่าไม่ได้ทดสอบกับข้อมูลจริง อ่านค่า SEED/NONCE จาก env เท่านั้น ห้ามเขียนค่าลงไฟล์\nไฟล์ผลที่ต้องเขียน: /workspace/plans/id12-roadcount-a/app/hw/app/ai/train/train.py (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/id12-roadcount-a/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): ai/train/ ติดตั้ง/ตรวจ (pin ultralytics==8.3.230 + polars scipy opencv libgl1) · โหลด Dataset แปลง 12→3 คลาส (class-map.json) · split.json+DATA-CARD.md · train.py ตาม TRAINING-RECIPE (วัดวินาที/epoch → กำหนด epochs ใช้ 40-45 นาที ไม่ใช้ time=, save_period=1, seed จาก nonce ผ่าน env, เขียน train-log.csv/val-log.csv/train-config.json/model-card.json/curves.png ตาม schema ใน FORMATS-AND-REPO.md) · select.py กวาด checkpoint×conf บน validation ด้วย status_agreement · smoke test CPU ผ่านกับ 20 ภาพ\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/id12-roadcount-a/app/hw/docs/CONTRACT.md (ผลของ B01: โครง hw/ + สัญญากลาง CONTRACT.md)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/ai/train/train.py\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: RoadCount ข้อ 1 (แทร็ก A) เลขผู้สอบ 12: เว็บ Next.js+PostgreSQL+docker compose (พอร์ต 3430) + สคริปต์เทรน/ประเมิน/serve/loadgen ของ YOLO11s + เอกสาร + ชุดทดสอบ ตามโครง repo ใน /workspace/final-hw/brief-a/FORMATS-AND-REPO.md ก่อนเริ่มทุกบล็อกให้อ่าน /workspace/final-hw/brief-a/TEAM-RULES.md, /workspace/final-hw/HANDOFF.md และไฟล์ brief-a ที่เกี่ยวกับบล็อกตัวเอง (PROBLEM.md, RUBRIC.md, WEB-SPEC.md, EVIDENCE-AND-SERVING.md, FORMATS-AND-REPO.md, TRAINING-RECIPE.md) path ผลทั้งหมดอยู่ใต้รากของ repo (= cwd) เช่น hw/docs/... ห้ามเห็นหรือใช้ชุดวัดผลลับ ห้ามแสดงความลับ ห้าม push ห้ามใช้ GPU\nคุณรับผิดชอบบล็อก B08 (1 ใน 14 บล็อก): สคริปต์เตรียมข้อมูล + เทรน YOLO11s ตาม TRAINING-RECIPE\nรายละเอียดงาน: ห้ามใช้ split test ห้ามแตะ hidden_eval ถ้าไม่มีอินเทอร์เน็ตหรือชุดข้อมูลให้ทดสอบด้วยภาพสังเคราะห์ขนาดเล็กตามโครงเดียวกัน และบันทึกว่าไม่ได้ทดสอบกับข้อมูลจริง อ่านค่า SEED/NONCE จาก env เท่านั้น ห้ามเขียนค่าลงไฟล์\nไฟล์ผลที่ต้องเขียน: /workspace/plans/id12-roadcount-a/app/hw/app/ai/train/train.py (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/id12-roadcount-a/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): ai/train/ ติดตั้ง/ตรวจ (pin ultralytics==8.3.230 + polars scipy opencv libgl1) · โหลด Dataset แปลง 12→3 คลาส (class-map.json) · split.json+DATA-CARD.md · train.py ตาม TRAINING-RECIPE (วัดวินาที/epoch → กำหนด epochs ใช้ 40-45 นาที ไม่ใช้ time=, save_period=1, seed จาก nonce ผ่าน env, เขียน train-log.csv/val-log.csv/train-config.json/model-card.json/curves.png ตาม schema ใน FORMATS-AND-REPO.md) · select.py กวาด checkpoint×conf บน validation ด้วย status_agreement · smoke test CPU ผ่านกับ 20 ภาพ\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/id12-roadcount-a/app/hw/docs/CONTRACT.md (ผลของ B01: โครง hw/ + สัญญากลาง CONTRACT.md)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/ai/train/train.py\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่\n\n[รอบที่ 2 — แก้บั๊กที่พบจาก smoke test บน CPU] รัน `python3 hw/app/ai/train/train.py smoke --source synthetic` ด้วย /root/venv-smoke/bin/python (engine ultralytics 8.3.230 CPU) ได้ 23/24: เช็ก 'val-log.csv' ล้ม เพราะ val-log.csv มี 3 แถวทั้งที่เทรน 2 epoch สาเหตุที่น่าจะเป็น: Ultralytics เรียก callback on_fit_epoch_end อีกครั้งตอน final validation ของ best.pt หลังเทรนจบ (ฟังก์ชัน final_eval) hook ใน TrainRun.on_fit_epoch_end (ประมาณบรรทัด 845 ของ hw/app/ai/train/train.py) จึงบันทึกแถว epoch เกิน งานรอบนี้: แก้ hook ให้บันทึก val-log.csv และสถานะ epoch เฉพาะรอบ epoch ปกติของการเทรนเท่านั้น (เช่นเทียบ trainer.epoch กับ trainer.epochs หรือข้ามเมื่ออยู่ในช่วง final_eval หรือซ้ำ epoch เดิม) ต้องไม่กระทบ resume, การคำนวณ epoch ตามเวลา, train-log.csv และไฟล์ M2 อื่น แล้วเพิ่มหรือปรับการตรวจใน smoke ให้ครอบคลุมเรื่องนี้ ตรวจด้วยการรัน smoke ให้ได้ 24/24 (venv /root/venv-smoke มี torch CPU + ultralytics 8.3.230 ติดตั้งแล้ว ห้ามติดตั้งเพิ่มจากอินเทอร์เน็ต) ห้ามแตะไฟล์ของบล็อกอื่น ห้ามใช้ข้อมูลจริง ชุดลับ หรือ GPU ตอบท้ายระบุผล smoke และไฟล์ที่แก้",
     "account": "yolo",
     "type": "task",
     "board": true
@@ -172,16 +172,16 @@
    "depends_on": [
     "B01"
    ],
-   "planned": "yolo2",
-   "started": "2026-12-21T11:46:40+07:00",
-   "account": "yolo2",
-   "model": "opus",
+   "planned": "cyolo1",
+   "started": "2026-12-21T15:51:26+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6.1-terra",
    "effort": "xhigh",
-   "value": "เขียน `/workspace/plans/id12-roadcount-a/app/hw/app/ai/train/train.py` เสร็จแล้ว ส่วนที่รันได้บนเครื่องนี้ผ่านทั้งหมด selftest ผ่าน 30/30 และ smoke ผ่าน 24/24 ทั้งกับภาพสังเคราะห์ 20 ภาพ และกับ train/validation จริงจาก HF 16+4 แถว ส่วน curves.png ข้ามเพราะเครื่องนี้ไม่มี matplotlib แต่**ยังไม่ผ่านเกณฑ์ครบ**: การเทรนกับ predict ผ่าน Ultralytics และการอ่าน parquet ด้วย polars ยังไม่เคยรันจริง เพราะเครื่องนี้ไม่มี torch/ultralytics และ PyPI อยู่นอกเครือข่ายที่อนุญาต smoke จึงรันด้วยตัวเทรนจำลอง (stub) ที่เรียก callback ชุดเดียวกัน ต้องรัน `train.py smoke --engine ultralytics` บนเครื่องที่มี ultralytics ให้ผ่านก่อนเข้าช่วง train · ส่วน select ทำเป็นคำสั่งย่อย `train.py select` แทน select.py แยก เพราะงานนี้ให้เขียนได้แค่ไฟล์เดียว",
+   "value": "แก้ [train.py](/workspace/plans/id12-roadcount-a/app/hw/app/ai/train/train.py) แล้ว; smoke ด้วย Ultralytics บน CPU ผ่าน **24/24** โดยใช้ภาพสังเคราะห์",
    "error": "",
    "out": "/workspace/.agent-team/id12-roadcount-a-20261221-113042/out/B08.md",
-   "ended": "2026-12-21T12:06:23+07:00",
-   "duration_s": 1183.9,
+   "ended": "2026-12-21T15:54:06+07:00",
+   "duration_s": 160.3,
    "review": null
   },
   "B10": {
@@ -522,20 +522,20 @@
  "accounts": {
   "yolo1": {
    "check": "ready",
-   "check_detail": "ตอบ OK ใน 6.6s",
+   "check_detail": "ตอบ OK ใน 9.9s",
    "role": "ลูกทีม",
-   "stopped": true,
+   "stopped": false,
    "quota": {
     "account": "yolo1",
-    "as_of": "2026-12-21T15:01:30+07:00",
+    "as_of": "2026-12-21T15:51:20+07:00",
     "source": "/usage",
-    "session_pct": 0,
+    "session_pct": 16,
     "session_resets": "Dec 21, 8pm (Asia/Bangkok)",
-    "week_pct": 70,
+    "week_pct": 72,
     "week_resets": "Dec 23, 10pm (Asia/Bangkok)"
    },
    "unusable": null,
-   "stop_reason": "เกินงบโทเค็นลูกทีม (866359 > 700000)"
+   "stop_reason": null
   },
   "yolo2": {
    "check": "error",
@@ -556,7 +556,7 @@
   },
   "cyolo1": {
    "check": "ready",
-   "check_detail": "ตอบ OK ใน 6.9s",
+   "check_detail": "ตอบ OK ใน 13.4s",
    "role": "ลูกทีม",
    "stopped": false,
    "quota": {

@@ -1,0 +1,188 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/workspace/final-hw/track-a/hw/test/e2e/node_modules/playwright/cli.js",
+      "test",
+      "-c",
+      "hw/test/e2e/playwright.config.mjs",
+      "tests/01-sys.spec.mjs",
+      "--grep",
+      "TC-SYS-2 "
+    ],
+    "configFile": "/workspace/final-hw/track-a/hw/test/e2e/playwright.config.mjs",
+    "rootDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/final-hw/track-a/.local/e2e-out/A-sys/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/final-hw/track-a/.local/e2e-out/A-sys/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "snapshotDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 240000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "viewport": {
+            "width": 960,
+            "height": 600
+          },
+          "locale": "th-TH",
+          "timezoneId": "Asia/Bangkok",
+          "actionTimeout": 15000,
+          "trace": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/workspace/final-hw/track-a/.local/e2e-out/A-sys/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0-alpha-1790635538000",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "01-sys.spec.mjs",
+      "file": "01-sys.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-SYS-2 ชื่อ service และพอร์ต · ค่า .env.example @SYS",
+          "ok": false,
+          "tags": [
+            "SYS"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3661,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/01-sys.spec.mjs:67:18",
+                    "location": {
+                      "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/01-sys.spec.mjs",
+                      "column": 18,
+                      "line": 67
+                    },
+                    "snippet": "  65 |   await c.check('.env.example มีค่าโหมดจำลองครบ 5 ค่า', missing.length === 0, missing.join(' ') || want.join(' · '));\n  66 |   expect(okServices).toBe(true);\n> 67 |   expect(okPort).toBe(true);\n     |                  ^\n  68 |   expect(missing).toEqual([]);\n  69 | });\n  70 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/01-sys.spec.mjs",
+                        "column": 18,
+                        "line": 67
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  65 |   await c.check('.env.example มีค่าโหมดจำลองครบ 5 ค่า', missing.length === 0, missing.join(' ') || want.join(' · '));\n  66 |   expect(okServices).toBe(true);\n> 67 |   expect(okPort).toBe(true);\n     |                  ^\n  68 |   expect(missing).toEqual([]);\n  69 | });\n  70 |\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/01-sys.spec.mjs:67:18"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:35.982Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/final-hw/track-a/.local/e2e-out/A-sys/test-output/01-sys-TC-SYS-2-ชื่อ-service-และพอร์ต-·-ค่า-env-example-SYS/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/01-sys.spec.mjs",
+                    "column": 18,
+                    "line": 67
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a8955a3ed70e6af37583-51ced5597f58cdca6ba6",
+          "file": "01-sys.spec.mjs",
+          "line": 50,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-21T06:23:34.635Z",
+    "duration": 5367.117,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/usr/lib/node_modules/@playwright/mcp/node_modules/.bin/playwright",
+      "test",
+      "tests/05-g6.spec.mjs",
+      "tests/08-round4.spec.mjs",
+      "--grep",
+      "TC-G6-[1-6]"
+    ],
+    "configFile": "/workspace/final-hw/track-a/hw/test/e2e/playwright.config.mjs",
+    "rootDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/plans/id12-roadcount-a/app/hw/test/evidence/bughunt/round4-B/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/plans/id12-roadcount-a/app/hw/test/evidence/bughunt/round4-B/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "snapshotDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 240000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "viewport": {
+            "width": 960,
+            "height": 600
+          },
+          "locale": "th-TH",
+          "timezoneId": "Asia/Bangkok",
+          "actionTimeout": 15000,
+          "trace": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/workspace/plans/id12-roadcount-a/app/hw/test/evidence/bughunt/round4-B/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0-alpha-1790635538000",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "05-g6.spec.mjs",
+      "file": "05-g6.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G6-2 P 199 plus 1 reaches 200 @E2E",
+          "ok": false,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3074,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/05-g6.spec.mjs:25:22",
+                    "location": {
+                      "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/05-g6.spec.mjs",
+                      "column": 22,
+                      "line": 25
+                    },
+                    "snippet": "  23 |     const r = await staff.submit([file('c1_b0_t0_boundary.jpg')]);\n  24 |     await c.log(`HTTP ${r.status}; expected 201`);\n> 25 |     expect(r.status).toBe(201);\n     |                      ^\n  26 |     const pending = (await admin.telemetry()).pending;\n  27 |     await c.check('P = 200', pending === 200, String(pending));\n  28 |     expect(pending).toBe(200);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/05-g6.spec.mjs",
+                        "column": 22,
+                        "line": 25
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n\n  23 |     const r = await staff.submit([file('c1_b0_t0_boundary.jpg')]);\n  24 |     await c.log(`HTTP ${r.status}; expected 201`);\n> 25 |     expect(r.status).toBe(201);\n     |                      ^\n  26 |     const pending = (await admin.telemetry()).pending;\n  27 |     await c.check('P = 200', pending === 200, String(pending));\n  28 |     expect(pending).toBe(200);\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/05-g6.spec.mjs:25:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:47:57.580Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/id12-roadcount-a/app/hw/test/evidence/bughunt/round4-B/test-output/05-g6-TC-G6-2-P-199-plus-1-reaches-200-E2E/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/05-g6.spec.mjs",
+                    "column": 22,
+                    "line": 25
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "6a7df7d11eb6f423c65c-e4aec2bb9b8dd6b64cd9",
+          "file": "05-g6.spec.mjs",
+          "line": 8,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "08-round4.spec.mjs",
+      "file": "08-round4.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G6-1 capacity boundary @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4320,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:48:01.939Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d9a56dcea9b27194a5f9-2ef8646d890ae4bddade",
+          "file": "08-round4.spec.mjs",
+          "line": 28,
+          "column": 30
+        },
+        {
+          "title": "TC-G6-3 capacity boundary @E2E",
+          "ok": false,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1911,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n    at send (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:5:96)\n    at queued (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:27:112)\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:29:28",
+                    "location": {
+                      "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                      "column": 96,
+                      "line": 5
+                    },
+                    "snippet": "  3 | import { reset, as, dispatcher, waitFinal, waitPending } from '../lib/api.mjs';\n  4 |\n> 5 | const send = async (api, list, urgent=false) => expect((await api.submit(list,urgent)).status).toBe(201);\n    |                                                                                                ^\n  6 | const setupOne = async (name='c5_b0_t0.jpg', kind) => {await reset(); await send(await as('staff1'),[file(name,kind)]); const items=await waitFinal(1); expect(items[0].status).toBe('OK'); return items[0];};\n  7 | const ov = (api,id,status,reason='abcdefghij') => api.req('POST',`/api/items/${id}/override`,{json:{status,reason}});\n  8 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                        "column": 96,
+                        "line": 5
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n\n  3 | import { reset, as, dispatcher, waitFinal, waitPending } from '../lib/api.mjs';\n  4 |\n> 5 | const send = async (api, list, urgent=false) => expect((await api.submit(list,urgent)).status).toBe(201);\n    |                                                                                                ^\n  6 | const setupOne = async (name='c5_b0_t0.jpg', kind) => {await reset(); await send(await as('staff1'),[file(name,kind)]); const items=await waitFinal(1); expect(items[0].status).toBe('OK'); return items[0];};\n  7 | const ov = (api,id,status,reason='abcdefghij') => api.req('POST',`/api/items/${id}/override`,{json:{status,reason}});\n  8 |\n    at send (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:5:96)\n    at queued (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:27:112)\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:29:28"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:48:06.448Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/id12-roadcount-a/app/hw/test/evidence/bughunt/round4-B/test-output/08-round4-TC-G6-3-capacity-boundary-E2E/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                    "column": 96,
+                    "line": 5
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d9a56dcea9b27194a5f9-795255f463c3af66ee91",
+          "file": "08-round4.spec.mjs",
+          "line": 28,
+          "column": 30
+        },
+        {
+          "title": "TC-G6-4 capacity boundary @API",
+          "ok": false,
+          "tags": [
+            "API"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2007,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n    at send (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:5:96)\n    at queued (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:27:112)\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:29:28",
+                    "location": {
+                      "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                      "column": 96,
+                      "line": 5
+                    },
+                    "snippet": "  3 | import { reset, as, dispatcher, waitFinal, waitPending } from '../lib/api.mjs';\n  4 |\n> 5 | const send = async (api, list, urgent=false) => expect((await api.submit(list,urgent)).status).toBe(201);\n    |                                                                                                ^\n  6 | const setupOne = async (name='c5_b0_t0.jpg', kind) => {await reset(); await send(await as('staff1'),[file(name,kind)]); const items=await waitFinal(1); expect(items[0].status).toBe('OK'); return items[0];};\n  7 | const ov = (api,id,status,reason='abcdefghij') => api.req('POST',`/api/items/${id}/override`,{json:{status,reason}});\n  8 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                        "column": 96,
+                        "line": 5
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n\n  3 | import { reset, as, dispatcher, waitFinal, waitPending } from '../lib/api.mjs';\n  4 |\n> 5 | const send = async (api, list, urgent=false) => expect((await api.submit(list,urgent)).status).toBe(201);\n    |                                                                                                ^\n  6 | const setupOne = async (name='c5_b0_t0.jpg', kind) => {await reset(); await send(await as('staff1'),[file(name,kind)]); const items=await waitFinal(1); expect(items[0].status).toBe('OK'); return items[0];};\n  7 | const ov = (api,id,status,reason='abcdefghij') => api.req('POST',`/api/items/${id}/override`,{json:{status,reason}});\n  8 |\n    at send (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:5:96)\n    at queued (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:27:112)\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:29:28"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:48:09.669Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/id12-roadcount-a/app/hw/test/evidence/bughunt/round4-B/test-output/08-round4-TC-G6-4-capacity-boundary-API/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                    "column": 96,
+                    "line": 5
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d9a56dcea9b27194a5f9-5c536be0b75e9eeeef7f",
+          "file": "08-round4.spec.mjs",
+          "line": 28,
+          "column": 30
+        },
+        {
+          "title": "TC-G6-5 capacity boundary @E2E",
+          "ok": false,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1973,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n    at send (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:5:96)\n    at queued (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:27:112)\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:29:28",
+                    "location": {
+                      "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                      "column": 96,
+                      "line": 5
+                    },
+                    "snippet": "  3 | import { reset, as, dispatcher, waitFinal, waitPending } from '../lib/api.mjs';\n  4 |\n> 5 | const send = async (api, list, urgent=false) => expect((await api.submit(list,urgent)).status).toBe(201);\n    |                                                                                                ^\n  6 | const setupOne = async (name='c5_b0_t0.jpg', kind) => {await reset(); await send(await as('staff1'),[file(name,kind)]); const items=await waitFinal(1); expect(items[0].status).toBe('OK'); return items[0];};\n  7 | const ov = (api,id,status,reason='abcdefghij') => api.req('POST',`/api/items/${id}/override`,{json:{status,reason}});\n  8 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                        "column": 96,
+                        "line": 5
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n\n  3 | import { reset, as, dispatcher, waitFinal, waitPending } from '../lib/api.mjs';\n  4 |\n> 5 | const send = async (api, list, urgent=false) => expect((await api.submit(list,urgent)).status).toBe(201);\n    |                                                                                                ^\n  6 | const setupOne = async (name='c5_b0_t0.jpg', kind) => {await reset(); await send(await as('staff1'),[file(name,kind)]); const items=await waitFinal(1); expect(items[0].status).toBe('OK'); return items[0];};\n  7 | const ov = (api,id,status,reason='abcdefghij') => api.req('POST',`/api/items/${id}/override`,{json:{status,reason}});\n  8 |\n    at send (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:5:96)\n    at queued (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:27:112)\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:29:28"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:48:13.036Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/id12-roadcount-a/app/hw/test/evidence/bughunt/round4-B/test-output/08-round4-TC-G6-5-capacity-boundary-E2E/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                    "column": 96,
+                    "line": 5
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d9a56dcea9b27194a5f9-ccebc3556a4d465c417b",
+          "file": "08-round4.spec.mjs",
+          "line": 28,
+          "column": 30
+        },
+        {
+          "title": "TC-G6-6 capacity boundary @E2E",
+          "ok": false,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2056,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n    at send (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:5:96)\n    at queued (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:27:112)\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:29:28",
+                    "location": {
+                      "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                      "column": 96,
+                      "line": 5
+                    },
+                    "snippet": "  3 | import { reset, as, dispatcher, waitFinal, waitPending } from '../lib/api.mjs';\n  4 |\n> 5 | const send = async (api, list, urgent=false) => expect((await api.submit(list,urgent)).status).toBe(201);\n    |                                                                                                ^\n  6 | const setupOne = async (name='c5_b0_t0.jpg', kind) => {await reset(); await send(await as('staff1'),[file(name,kind)]); const items=await waitFinal(1); expect(items[0].status).toBe('OK'); return items[0];};\n  7 | const ov = (api,id,status,reason='abcdefghij') => api.req('POST',`/api/items/${id}/override`,{json:{status,reason}});\n  8 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                        "column": 96,
+                        "line": 5
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m429\u001b[39m\n\n  3 | import { reset, as, dispatcher, waitFinal, waitPending } from '../lib/api.mjs';\n  4 |\n> 5 | const send = async (api, list, urgent=false) => expect((await api.submit(list,urgent)).status).toBe(201);\n    |                                                                                                ^\n  6 | const setupOne = async (name='c5_b0_t0.jpg', kind) => {await reset(); await send(await as('staff1'),[file(name,kind)]); const items=await waitFinal(1); expect(items[0].status).toBe('OK'); return items[0];};\n  7 | const ov = (api,id,status,reason='abcdefghij') => api.req('POST',`/api/items/${id}/override`,{json:{status,reason}});\n  8 |\n    at send (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:5:96)\n    at queued (/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:27:112)\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs:29:28"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:48:16.338Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/id12-roadcount-a/app/hw/test/evidence/bughunt/round4-B/test-output/08-round4-TC-G6-6-capacity-boundary-E2E/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/08-round4.spec.mjs",
+                    "column": 96,
+                    "line": 5
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d9a56dcea9b27194a5f9-3b9f84470be8d0f623df",
+          "file": "08-round4.spec.mjs",
+          "line": 28,
+          "column": 30
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-21T06:47:56.331Z",
+    "duration": 22533.349,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}

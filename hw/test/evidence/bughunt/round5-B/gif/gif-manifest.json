@@ -1,0 +1,72 @@
+{
+ "TC-G6-1": {
+  "id": "TC-G6-1",
+  "bytes": 460629,
+  "frames": 73,
+  "width": 960,
+  "colors": 128,
+  "seconds": 7.3,
+  "cut_head_s": 0.0,
+  "status": "passed"
+ },
+ "TC-G6-2": {
+  "id": "TC-G6-2",
+  "bytes": 125477,
+  "frames": 51,
+  "width": 960,
+  "colors": 128,
+  "seconds": 5.1,
+  "cut_head_s": 0.0,
+  "status": "failed"
+ },
+ "TC-G6-3": {
+  "id": "TC-G6-3",
+  "bytes": 30145,
+  "frames": 31,
+  "width": 960,
+  "colors": 128,
+  "seconds": 3.1,
+  "cut_head_s": 0.0,
+  "status": "failed"
+ },
+ "TC-G6-4": {
+  "id": "TC-G6-4",
+  "bytes": 28007,
+  "frames": 27,
+  "width": 960,
+  "colors": 128,
+  "seconds": 2.7,
+  "cut_head_s": 0.0,
+  "status": "failed"
+ },
+ "TC-G6-5": {
+  "id": "TC-G6-5",
+  "bytes": 27950,
+  "frames": 27,
+  "width": 960,
+  "colors": 128,
+  "seconds": 2.7,
+  "cut_head_s": 0.0,
+  "status": "failed"
+ },
+ "TC-G6-6": {
+  "id": "TC-G6-6",
+  "bytes": 30008,
+  "frames": 31,
+  "width": 960,
+  "colors": 128,
+  "seconds": 3.1,
+  "cut_head_s": 0.0,
+  "status": "failed"
+ },
+ "TC-G6-7": {
+  "id": "TC-G6-7",
+  "bytes": 437691,
+  "frames": 49,
+  "width": 960,
+  "colors": 128,
+  "seconds": 4.9,
+  "cut_head_s": 0.0,
+  "status": "passed"
+ }
+}

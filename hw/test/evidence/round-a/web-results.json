@@ -1,0 +1,1759 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/workspace/final-hw/track-a/hw/test/e2e/node_modules/playwright/cli.js",
+      "test",
+      "-c",
+      "hw/test/e2e/playwright.config.mjs",
+      "tests/03-rules.spec.mjs",
+      "tests/04-submit.spec.mjs"
+    ],
+    "configFile": "/workspace/final-hw/track-a/hw/test/e2e/playwright.config.mjs",
+    "rootDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/final-hw/track-a/.local/e2e-out/A-web/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/final-hw/track-a/.local/e2e-out/A-web/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "snapshotDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 240000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "viewport": {
+            "width": 960,
+            "height": 600
+          },
+          "locale": "th-TH",
+          "timezoneId": "Asia/Bangkok",
+          "actionTimeout": 15000,
+          "trace": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/workspace/final-hw/track-a/.local/e2e-out/A-web/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0-alpha-1790635538000",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "03-rules.spec.mjs",
+      "file": "03-rules.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-R1-1 R1 ใต้เส้น T = 16 · c15_b0_t0.jpg → OK @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2200,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:30.353Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-42fde79199637f220884",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-2 R1 เท่ากับเส้น T = 16 · c16_b0_t0.jpg → WARN @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2142,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:32.723Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-36794094684b4e4366a3",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-3 R1 เหนือเส้น T = 16 · c17_b0_t0.jpg → WARN @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2088,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:34.887Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-ff3fd65477d592dd644b",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-4 R1 ใต้เส้น T = 31 · c30_b0_t0.jpg → WARN @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2239,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:37.000Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-72154ad3b06f165f8984",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-5 R1 เท่ากับเส้น T = 31 · c31_b0_t0.jpg → ALERT @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2101,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:39.260Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-c5efd74d7aaa5f9ec920",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-6 R1 เหนือเส้น T = 31 · c32_b0_t0.jpg → ALERT @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2164,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:41.378Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-9a3c15d439cb05d81199",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-1 R2 ใต้เส้น 40% · c7_b3_t0.jpg → OK @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2058,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:43.566Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-9bd167767ce0ebb5f077",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-2 R2 เท่ากับเส้น 40% · c6_b4_t0.jpg → OK @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2124,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:45.643Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-e51ffe4b549746007a4c",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-3 R2 เหนือเส้น 40% · c5_b5_t0.jpg → WARN @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2127,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:47.787Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-faf3c817ce343aab09c4",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-1 R3 ใต้เส้น truck = 8 · c9_b0_t7.jpg → WARN @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2019,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:49.934Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-6a227492977bac4191c7",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-2 R3 เท่ากับเส้น truck = 8 · c8_b0_t8.jpg → ALERT @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2727,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:51.973Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-f4af2e253f3dedb92503",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-3 R3 เหนือเส้น truck = 8 · c7_b0_t9.jpg → ALERT @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2253,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:54.726Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-e1caa52f4f39cdc94ae6",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-1 R4 ด้านสั้น 319 · c5_b0_t0.jpg → INVALID @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2588,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:57.003Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-63b7f2359e0c0d867c12",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-2 R4 ด้านสั้น 320 · c5_b0_t0.jpg → OK @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2131,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:59.613Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-77e0c92c3588b213c01c",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-3 R4 ด้านสั้น 321 · c5_b0_t0.jpg → OK @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1811,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:01.768Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-347be25c6cf276699431",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-1 G7 หลายกติกาชนกัน (R2 WARN · R3 ALERT · R4 INVALID) · c2_b0_t8.jpg → INVALID @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2128,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:03.596Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-34c693e2ed6aba38e559",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-4 R2 ไม่ใช้เมื่อ T = 0 · c0_b0_t0.jpg → OK @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2131,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:05.745Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-b4fd61d39bad4b5fb9a1",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-5 R2 เลื่อนเป็น WARN แม้ T < 16 · c0_b1_t0.jpg → WARN @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1984,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:07.896Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-94085a435181fdad5140",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-4 R3 ชนะ R2 แม้ T < 16 · c0_b0_t8.jpg → ALERT @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2010,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:09.900Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-de83dbcb47f1d098007a",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-4 ด้านสั้นเป็นความกว้าง 319 × 640 · c5_b0_t0_w.jpg → INVALID @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2033,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:11.932Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-ec39379f413934324aee",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-5 อ่านขนาดจาก PNG (IHDR) 640 × 319 · c5_b0_t0.png → INVALID @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2115,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:13.985Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-d80a1f2c7114479c56ec",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-6 JPEG ที่อ่านขนาดไม่ได้ (มี ffd8ff ไม่มี SOF) → รับแล้ว INVALID · c5_b0_t0_trunc.jpg → INVALID @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2171,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:16.120Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-cc431494795f6c9c97b1",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-2 R1 ALERT แพ้ R4 · c31_b0_t0.jpg → INVALID @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2009,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:18.313Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-e980bcfac0e304e5fd4e",
+          "file": "03-rules.spec.mjs",
+          "line": 48,
+          "column": 3
+        },
+        {
+          "title": "TC-MOCK-1 ชื่อไฟล์ไม่ตรงรูปแบบ → ค่าตั้งต้น c5_b0_t0 @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2730,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:20.342Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-b0d1c66c41b3babf3b77",
+          "file": "03-rules.spec.mjs",
+          "line": 53,
+          "column": 1
+        },
+        {
+          "title": "TC-MOCK-2 ชื่อมีข้อความต่อท้าย c12_b1_t3_a.jpg → WARN @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2769,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:23.092Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-11f82249cbc66beac9ea",
+          "file": "03-rules.spec.mjs",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "TC-MOCK-3 ไม่สนตัวพิมพ์ทั้งชื่อและนามสกุล C16_B0_T0.JPG → WARN @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2048,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:25.884Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-941099ef5cb381fea291",
+          "file": "03-rules.spec.mjs",
+          "line": 67,
+          "column": 1
+        },
+        {
+          "title": "TC-ANS-1 กรอบหลอก conf 0.12 ของ mock ไม่ถูกนับ (GET /api/items · reviewer1) @API",
+          "ok": true,
+          "tags": [
+            "API"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3848,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:27.953Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45e893cd50a4dba080a4-7337da869c8dad17c825",
+          "file": "03-rules.spec.mjs",
+          "line": 71,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "04-submit.spec.mjs",
+      "file": "04-submit.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-SUB-1 ส่งชุดสำเร็จและผูกเขตของผู้ส่ง (staff2 → U2) @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1971,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:31.869Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-afd50b16e504384d446d",
+          "file": "04-submit.spec.mjs",
+          "line": 47,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-1 ชุดว่าง → ปฏิเสธ G1_EMPTY @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3376,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:33.862Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-2a81cdb00a3adbfc7d77",
+          "file": "04-submit.spec.mjs",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-2 1 ภาพ (เส้นล่าง เท่ากับ) → รับ OK @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2179,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:37.262Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-5c77c44bd95d67976cc8",
+          "file": "04-submit.spec.mjs",
+          "line": 60,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-3 29 ภาพ → รับ 29 แถว @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4469,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:39.473Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-c014a974fa256dda5bbf",
+          "file": "04-submit.spec.mjs",
+          "line": 63,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-4 30 ภาพ → รับ 30 แถว · OK ครบภายใน 60 วินาที @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "elapsed_ms",
+                  "description": "2830"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4436,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:43.964Z",
+                  "annotations": [
+                    {
+                      "type": "elapsed_ms",
+                      "description": "2830"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-c993c481344dec3d6d17",
+          "file": "04-submit.spec.mjs",
+          "line": 66,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-5 31 ภาพ → ปฏิเสธ G1_TOO_MANY @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3518,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:48.420Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-bc7fdd6575719a930079",
+          "file": "04-submit.spec.mjs",
+          "line": 71,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-1 ขนาด 5 MB − 1 ไบต์ (5,242,879) → รับ OK @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4479,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:51.957Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-bf22a97aacbde2d700ba",
+          "file": "04-submit.spec.mjs",
+          "line": 75,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-2 ขนาด 5 MB พอดี (5,242,880) → รับ OK @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4650,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:24:56.458Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-0708394c7467a0ac9a1a",
+          "file": "04-submit.spec.mjs",
+          "line": 78,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-3 ขนาด 5 MB + 1 ไบต์ ในชุดที่มีไฟล์ดี → ปฏิเสธ G2_SIZE @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4878,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:25:01.128Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-a2c33f0629ab469d80a4",
+          "file": "04-submit.spec.mjs",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-4 ไฟล์ผิดชนิด (GIF จริง) → ปฏิเสธ G2_TYPE @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3524,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:25:06.026Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-5fc02d40cdca410c5a5e",
+          "file": "04-submit.spec.mjs",
+          "line": 84,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-5 ไฟล์ข้อความ → ปฏิเสธ G2_TYPE @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3487,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:25:09.569Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-09fd7eb459235b30324a",
+          "file": "04-submit.spec.mjs",
+          "line": 87,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-6 นามสกุล .jpg แต่เนื้อไม่ใช่ภาพ → ปฏิเสธ G2_TYPE @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3450,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:25:13.077Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-93f38a4777abf0e71cd1",
+          "file": "04-submit.spec.mjs",
+          "line": 90,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-7 PNG จริงถูกรับ → OK @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2024,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:25:16.552Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-80a47f20f209f36154ea",
+          "file": "04-submit.spec.mjs",
+          "line": 93,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-1 ชุดด่วน 4 ภาพ → รับ 4 แถว ด่วน @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2173,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:25:18.598Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-6cc8ac439b8e0338943e",
+          "file": "04-submit.spec.mjs",
+          "line": 98,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-2 ชุดด่วน 5 ภาพ (เท่ากับเส้น) → รับ 5 แถว ด่วน @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3226,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:25:20.798Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-7e5f8103c0020b9599e8",
+          "file": "04-submit.spec.mjs",
+          "line": 101,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-3 ชุดด่วน 6 ภาพ → ปฏิเสธ G3_URGENT_LIMIT @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3657,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:25:24.052Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-08a1581178cac4bf9eb0",
+          "file": "04-submit.spec.mjs",
+          "line": 104,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-4 6 ภาพแบบปกติถูกรับ @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3108,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:25:27.732Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-7ff42c940715c74d4710",
+          "file": "04-submit.spec.mjs",
+          "line": 107,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-3 ไม่มีปกติรอ → ด่วนติดกัน 10 รายการ เรียง U1…U10 @E2E",
+          "ok": true,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4897,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:25:30.857Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2dabc81f1042235c6c91-24c53ff24874e7838f28",
+          "file": "04-submit.spec.mjs",
+          "line": 111,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-21T06:23:28.866Z",
+    "duration": 127051.73800000001,
+    "expected": 45,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

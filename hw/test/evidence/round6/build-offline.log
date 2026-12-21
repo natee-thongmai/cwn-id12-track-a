@@ -1,0 +1,69 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.offline
+#1 transferring dockerfile: 107B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/rc12a-web:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 32B 0.0s
+#3 transferring context: 79B 0.1s done
+#3 DONE 0.1s
+
+#4 [1/4] FROM docker.io/library/rc12a-web:latest@sha256:5a0d5dbc86e73057e2a244a52b5b7be61394b9b1c12db763c82b26a4a3a3989b
+#4 resolve docker.io/library/rc12a-web:latest@sha256:5a0d5dbc86e73057e2a244a52b5b7be61394b9b1c12db763c82b26a4a3a3989b 0.1s done
+#4 DONE 0.2s
+
+#5 [2/4] WORKDIR /app
+#5 DONE 0.1s
+
+#6 [internal] load build context
+#6 transferring context: 582.67kB 0.2s done
+#6 DONE 0.2s
+
+#7 [3/4] COPY . .
+#7 DONE 0.1s
+
+#8 [4/4] RUN npm run build
+#8 0.508 
+#8 0.508 > roadcount-web@1.0.0 build
+#8 0.508 > next build
+#8 0.508 
+#8 2.578   ▲ Next.js 14.2.35
+#8 2.579 
+#8 2.579    Linting and checking validity of types ...
+#8 2.872    Creating an optimized production build ...
+#8 10.60  ✓ Compiled successfully
+#8 10.60    Collecting page data ...
+#8 11.73    Generating static pages (0/2) ...
+#8 12.48  ✓ Generating static pages (2/2)
+#8 13.10    Finalizing page optimization ...
+#8 13.10    Collecting build traces ...
+#8 23.75 
+#8 23.77 Route (pages)                             Size     First Load JS
+#8 23.77 ┌ ƒ /                                     7.71 kB        92.1 kB
+#8 23.77 └ ○ /404                                  1.34 kB        85.7 kB
+#8 23.77 + First Load JS shared by all             84.4 kB
+#8 23.77   ├ chunks/framework-64ad27b21261a9ce.js  44.8 kB
+#8 23.77   ├ chunks/main-5e450df66d6c1b57.js       38.6 kB
+#8 23.77   └ other shared chunks (total)           947 B
+#8 23.77 
+#8 23.77 ○  (Static)   prerendered as static content
+#8 23.77 ƒ  (Dynamic)  server-rendered on demand
+#8 23.77 
+#8 DONE 23.9s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 0.7s done
+#9 exporting manifest sha256:98b8ea1766668a305ce2841e7cba4d3ce1e368c2b8c6b1207dd97c0cb3f7482e 0.0s done
+#9 exporting config sha256:68ecad6cf04568b2e270c0fe8d77cd37bbde968b79bedfefb406e5c975cd7dc8 0.0s done
+#9 exporting attestation manifest sha256:5ebc68bf7021ced30425696c2343c92294b51a9cc3617a84f259ffa7be1ec328 0.0s done
+#9 exporting manifest list sha256:6d0f6bd6fdf690ccb8d78aeaee9d0f1a1a535dcb337d4faea0c1cc774d5f8c1b
+#9 exporting manifest list sha256:6d0f6bd6fdf690ccb8d78aeaee9d0f1a1a535dcb337d4faea0c1cc774d5f8c1b 0.0s done
+#9 naming to docker.io/library/rc12a-web:round6 done
+#9 unpacking to docker.io/library/rc12a-web:round6
+#9 unpacking to docker.io/library/rc12a-web:round6 0.3s done
+#9 DONE 1.2s

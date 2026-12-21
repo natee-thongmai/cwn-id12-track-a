@@ -1,0 +1,4 @@
+FROM rc12a-web:latest
+WORKDIR /app
+COPY . .
+RUN npm run build

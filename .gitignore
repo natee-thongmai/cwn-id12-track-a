@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.key
+*storage-state*
+node_modules/
+__pycache__/
+.local/
+hw/results/train/weights/
+hw/app/logs/*.log

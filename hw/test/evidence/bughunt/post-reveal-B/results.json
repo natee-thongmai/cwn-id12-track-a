@@ -1,0 +1,190 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/workspace/final-hw/track-a/hw/test/e2e/node_modules/playwright/cli.js",
+      "test",
+      "-c",
+      "hw/test/e2e/playwright.config.mjs",
+      "tests/05-g6.spec.mjs"
+    ],
+    "configFile": "/workspace/final-hw/track-a/hw/test/e2e/playwright.config.mjs",
+    "rootDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/final-hw/track-a/hw/test/evidence/bughunt/post-reveal-B/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/final-hw/track-a/hw/test/evidence/bughunt/post-reveal-B/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "snapshotDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 240000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "viewport": {
+            "width": 960,
+            "height": 600
+          },
+          "locale": "th-TH",
+          "timezoneId": "Asia/Bangkok",
+          "actionTimeout": 15000,
+          "trace": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/workspace/final-hw/track-a/hw/test/evidence/bughunt/post-reveal-B/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0-alpha-1790635538000",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "05-g6.spec.mjs",
+      "file": "05-g6.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G6-2 P 199 plus 1 reaches 200 @E2E",
+          "ok": false,
+          "tags": [
+            "E2E"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2868,
+                  "error": {
+                    "message": "TypeError: fetch failed",
+                    "stack": "TypeError: fetch failed\n    at Api.req (/workspace/final-hw/track-a/hw/test/e2e/lib/api.mjs:13:17)\n    at reset (/workspace/final-hw/track-a/hw/test/e2e/lib/api.mjs:52:13)\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/05-g6.spec.mjs:30:5",
+                    "cause": {
+                      "message": "Error: read ECONNRESET",
+                      "stack": "Error: read ECONNRESET"
+                    },
+                    "location": {
+                      "file": "/workspace/final-hw/track-a/hw/test/e2e/lib/api.mjs",
+                      "column": 17,
+                      "line": 13
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m../lib/api.mjs:13\n\n  11 |     if (json !== undefined) { h['content-type'] = 'application/json'; body = JSON.stringify(json); }\n  12 |     if (form) body = form;\n> 13 |     const res = await fetch(BASE + path, { method, headers: h, body, redirect: 'manual' });\n     |                 ^\n  14 |     const setCookie = res.headers.get('set-cookie');\n  15 |     if (setCookie) {\n  16 |       const m = setCookie.match(/rc_session=([^;]*)/);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/final-hw/track-a/hw/test/e2e/lib/api.mjs",
+                        "column": 17,
+                        "line": 13
+                      },
+                      "message": "TypeError: fetch failed\n\n   at ../lib/api.mjs:13\n\n  11 |     if (json !== undefined) { h['content-type'] = 'application/json'; body = JSON.stringify(json); }\n  12 |     if (form) body = form;\n> 13 |     const res = await fetch(BASE + path, { method, headers: h, body, redirect: 'manual' });\n     |                 ^\n  14 |     const setCookie = res.headers.get('set-cookie');\n  15 |     if (setCookie) {\n  16 |       const m = setCookie.match(/rc_session=([^;]*)/);\n    at Api.req (/workspace/final-hw/track-a/hw/test/e2e/lib/api.mjs:13:17)\n    at reset (/workspace/final-hw/track-a/hw/test/e2e/lib/api.mjs:52:13)\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/05-g6.spec.mjs:30:5\n[cause]: Error: read ECONNRESET"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:26:13.878Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/final-hw/track-a/hw/test/evidence/bughunt/post-reveal-B/test-output/05-g6-TC-G6-2-P-199-plus-1-reaches-200-E2E/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/final-hw/track-a/hw/test/e2e/lib/api.mjs",
+                    "column": 17,
+                    "line": 13
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "6a7df7d11eb6f423c65c-e4aec2bb9b8dd6b64cd9",
+          "file": "05-g6.spec.mjs",
+          "line": 8,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-21T06:26:12.254Z",
+    "duration": 4876.475,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,34 @@
+2026-12-21T05:36:57Z
+ Network rc12a_default Creating 
+ Network rc12a_default Creating 
+ Volume rc12a_pgdata Creating 
+ Volume rc12a_pgdata Creating 
+ Volume rc12a_pgdata Created 
+ Volume rc12a_pgdata Created 
+ Network rc12a_default Created 
+ Network rc12a_default Created 
+ Container rc12a-db-1 Creating 
+ Container rc12a-nginx-1 Creating 
+ Container rc12a-db-1 Created 
+ Container rc12a-nginx-1 Created 
+ Container rc12a-mock-ai-0-1 Creating 
+ Container rc12a-web-1 Creating 
+ Container rc12a-mock-ai-1-1 Creating 
+ Container rc12a-mock-ai-1-1 Created 
+ Container rc12a-mock-ai-0-1 Created 
+ Container rc12a-web-1 Created 
+ Container rc12a-nginx-1 Starting 
+ Container rc12a-db-1 Starting 
+ Container rc12a-nginx-1 Started 
+ Container rc12a-mock-ai-1-1 Starting 
+ Container rc12a-mock-ai-0-1 Starting 
+ Container rc12a-db-1 Started 
+ Container rc12a-db-1 Waiting 
+ Container rc12a-mock-ai-1-1 Started 
+ Container rc12a-mock-ai-0-1 Started 
+ Container rc12a-db-1 Healthy 
+ Container rc12a-web-1 Starting 
+ Container rc12a-web-1 Started 
+UP_CMD_SECONDS=121
+HEALTH_200_AFTER=5s body={"status":"ok"}
+2026-12-21T05:39:03Z

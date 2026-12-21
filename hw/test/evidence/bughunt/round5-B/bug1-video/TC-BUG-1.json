@@ -1,0 +1,1 @@
+{"id": "TC-BUG-1", "title": "Round 5 B: G6-2 only; see BUG-HUNT for R1/R2 and limitations", "status": "failed", "error": "G6 expected HTTP 201, observed 429; overall BUG-HUNT incomplete"}

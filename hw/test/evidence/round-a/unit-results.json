@@ -1,0 +1,510 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/workspace/final-hw/track-a/hw/test/e2e/node_modules/playwright/cli.js",
+      "test",
+      "-c",
+      "hw/test/e2e/playwright.config.mjs",
+      "tests/02-unit.spec.mjs"
+    ],
+    "configFile": "/workspace/final-hw/track-a/hw/test/e2e/playwright.config.mjs",
+    "rootDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/final-hw/track-a/.local/e2e-out/A/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/final-hw/track-a/.local/e2e-out/A/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "snapshotDir": "/workspace/final-hw/track-a/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 240000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "viewport": {
+            "width": 960,
+            "height": 600
+          },
+          "locale": "th-TH",
+          "timezoneId": "Asia/Bangkok",
+          "actionTimeout": 15000,
+          "trace": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/workspace/final-hw/track-a/.local/e2e-out/A/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0-alpha-1790635538000",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "02-unit.spec.mjs",
+      "file": "02-unit.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-ANS-2 ฟังก์ชันกติกา JS ผ่าน vector ร่วม · countAnswer ที่ค่าขอบ @UNIT",
+          "ok": true,
+          "tags": [
+            "UNIT"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4586,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:22:24.522Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "999d3d7aab9e38d5b361-50201ad1cc56a5effa0d",
+          "file": "02-unit.spec.mjs",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "TC-ANS-3 ฟังก์ชันกติกา Python ผ่าน vector ชุดเดียวกัน · ตรงกับ JS @UNIT",
+          "ok": true,
+          "tags": [
+            "UNIT"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3279,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:22:29.297Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "999d3d7aab9e38d5b361-0efbf175f3667657e27e",
+          "file": "02-unit.spec.mjs",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-7 ตาราง Retry-After ระดับฟังก์ชัน g6Check @UNIT",
+          "ok": true,
+          "tags": [
+            "UNIT"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2774,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:22:32.609Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "999d3d7aab9e38d5b361-d6b4bd9ad4e55139757d",
+          "file": "02-unit.spec.mjs",
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-7 วันตามเวลา Asia/Bangkok · g9OkRate ที่ค่าขอบ G10 @UNIT",
+          "ok": true,
+          "tags": [
+            "UNIT"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2494,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:22:35.406Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "999d3d7aab9e38d5b361-785b32cbb9e45da2d2b4",
+          "file": "02-unit.spec.mjs",
+          "line": 85,
+          "column": 1
+        },
+        {
+          "title": "TC-AI-1 ตารางแปลงคลาส (train.py class-map) @SCR",
+          "ok": true,
+          "tags": [
+            "SCR"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3598,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:22:37.926Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "999d3d7aab9e38d5b361-e9f46a05e66420a16675",
+          "file": "02-unit.spec.mjs",
+          "line": 98,
+          "column": 1
+        },
+        {
+          "title": "TC-AI-2 สคริปต์เทรนไม่ใช้ split test (selftest · smoke stub) @SCR",
+          "ok": true,
+          "tags": [
+            "SCR"
+          ],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8648,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:22:41.553Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "999d3d7aab9e38d5b361-b12a34c8e129dd08a91f",
+          "file": "02-unit.spec.mjs",
+          "line": 120,
+          "column": 1
+        },
+        {
+          "title": "TC-AI-3 ตัวชี้วัดคำนวณตรงตัวอย่างโจทย์ §6 @SCR",
+          "ok": true,
+          "tags": [
+            "SCR"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3133,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:22:50.229Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "999d3d7aab9e38d5b361-18ab88be9c523502d546",
+          "file": "02-unit.spec.mjs",
+          "line": 147,
+          "column": 1
+        },
+        {
+          "title": "TC-AI-4 สัญญา POST /predict ของ serve (engine ทดสอบ · CPU) @SCR",
+          "ok": true,
+          "tags": [
+            "SCR"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3292,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:22:53.387Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "999d3d7aab9e38d5b361-f562e942cf5b2e92e778",
+          "file": "02-unit.spec.mjs",
+          "line": 166,
+          "column": 1
+        },
+        {
+          "title": "TC-AI-5 เกณฑ์ผ่านของ loadgen ที่ค่าขอบ (p95 500/501 · error 0.9/1.0%) @SCR",
+          "ok": true,
+          "tags": [
+            "SCR"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3612,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:22:56.698Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "999d3d7aab9e38d5b361-cd00bd4179ee5d16d38a",
+          "file": "02-unit.spec.mjs",
+          "line": 181,
+          "column": 1
+        },
+        {
+          "title": "TC-SEC-2 ไม่มีความลับใน repository @SYS",
+          "ok": false,
+          "tags": [
+            "SYS"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5557,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 62\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:423 [hf_] def _guard_split(hf_split: str) -> None:\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:424 [hf_] if hf_split not in HF_SPLITS:\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:425 [hf_] die(f\\\"split '{hf_split}' is not allowed (only train and validation; never test)\\\")\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:428 [hf_] def hf_parquet_files() -> dict[str, list[tuple[str, str | None]]]:\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:446 [hf_] def hf_download(path_in_repo: str, dest_dir: Path, expect_sha: str | None) -> tuple[Path, \",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:490 [hf_] def iter_hf_rows_api(hf_split: str, offset: int, length: int):\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:492 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:497 [hf_] + f\\\"&config=default&split={hf_split}&offset={offset + got}&length={n}\\\")\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:539 [hf_] for hf_split, entries in hf_parquet_files().items():\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:540 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:543 [hf_] p, digest = hf_download(rfile, cache, lfs_sha)\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:545 [hf_] prov[\\\"files\\\"].append({\\\"split\\\": hf_split, \\\"file\\\": rfile, \\\"sha256\\\": digest})\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:546 [hf_] files[HF_SPLITS[hf_split]] = paths\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:563 [hf_] return {\\\"train\\\": lambda: iter_hf_rows_api(\\\"train\\\", 0, limits[\\\"train\\\"]),\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:564 [hf_] \\\"val\\\": lambda: iter_hf_rows_api(\\\"validation\\\", 0, limits[\\\"val\\\"])}, prov\",\u001b[39m\n\u001b[31m+   \"hw/app/web/server.mjs:74 [password=] if(path==='/api/login' && method==='POST') { const body=await json(req); const row=(await \",\u001b[39m\n\u001b[31m+   \"hw/test/TEST-PLAN.md:262 [sk-] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา `.env` (ไม่ใช่ `.env.example`) \",\u001b[39m\n\u001b[31m+   \"hw/test/TEST-PLAN.md:262 [hf_] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา `.env` (ไม่ใช่ `.env.example`) \",\u001b[39m\n\u001b[31m+   \"hw/test/TEST-PLAN.md:262 [password=] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา `.env` (ไม่ใช่ `.env.example`) \",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:221 [sk-] const pats = [['Bearer [A-Za-z0-9]{16,}', /Bearer [A-Za-z0-9]{16,}/], ['sk-', /sk-/], ['hf\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:221 [hf_] const pats = [['Bearer [A-Za-z0-9]{16,}', /Bearer [A-Za-z0-9]{16,}/], ['sk-', /sk-/], ['hf\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:221 [password=] const pats = [['Bearer [A-Za-z0-9]{16,}', /Bearer [A-Za-z0-9]{16,}/], ['sk-', /sk-/], ['hf\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:232 [sk-] const real = [/sk-[A-Za-z0-9_-]{20,}/, /hf_[A-Za-z0-9]{30,}/, /Bearer [A-Za-z0-9]{16,}/, /\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:232 [hf_] const real = [/sk-[A-Za-z0-9_-]{20,}/, /hf_[A-Za-z0-9]{30,}/, /Bearer [A-Za-z0-9]{16,}/, /\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:238 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_/password= = 0 รายการ', hits.length === 0, `$\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:238 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_/password= = 0 รายการ', hits.length === 0, `$\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:238 [password=] const r2 = await c.check('grep Bearer/sk-/hf_/password= = 0 รายการ', hits.length === 0, `$\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:3 [hf_] hw/app/ai/train/train.py:423 [hf_] def _guard_split(hf_split: str) -> None:\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:4 [hf_] hw/app/ai/train/train.py:424 [hf_] if hf_split not in HF_SPLITS:\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:5 [hf_] hw/app/ai/train/train.py:425 [hf_] die(f\\\"split '{hf_split}' is not allowed (only train and\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:6 [hf_] hw/app/ai/train/train.py:428 [hf_] def hf_parquet_files() -> dict[str, list[tuple[str, str\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:7 [hf_] hw/app/ai/train/train.py:446 [hf_] def hf_download(path_in_repo: str, dest_dir: Path, expe\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:8 [hf_] hw/app/ai/train/train.py:490 [hf_] def iter_hf_rows_api(hf_split: str, offset: int, length\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:9 [hf_] hw/app/ai/train/train.py:492 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:10 [hf_] hw/app/ai/train/train.py:497 [hf_] + f\\\"&config=default&split={hf_split}&offset={offset + g\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:11 [hf_] hw/app/ai/train/train.py:539 [hf_] for hf_split, entries in hf_parquet_files().items():\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:12 [hf_] hw/app/ai/train/train.py:540 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:13 [hf_] hw/app/ai/train/train.py:543 [hf_] p, digest = hf_download(rfile, cache, lfs_sha)\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:14 [hf_] hw/app/ai/train/train.py:545 [hf_] prov[\\\"files\\\"].append({\\\"split\\\": hf_split, \\\"file\\\": rfile,\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:15 [hf_] hw/app/ai/train/train.py:546 [hf_] files[HF_SPLITS[hf_split]] = paths\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:16 [hf_] hw/app/ai/train/train.py:563 [hf_] return {\\\"train\\\": lambda: iter_hf_rows_api(\\\"train\\\", 0, l\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:17 [hf_] hw/app/ai/train/train.py:564 [hf_] \\\"val\\\": lambda: iter_hf_rows_api(\\\"validation\\\", 0, limits\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:18 [password=] hw/app/web/server.mjs:74 [password=] if(path==='/api/login' && method==='POST') { const bo\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:19 [sk-] hw/test/TEST-PLAN.md:262 [sk-] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา \",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:20 [hf_] hw/test/TEST-PLAN.md:262 [hf_] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา \",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:21 [password=] hw/test/TEST-PLAN.md:262 [password=] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-file\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:22 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:217 [sk-] const pats = [['Bearer [A-Za-z0-9]{16,}', /Be\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:23 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:217 [hf_] const pats = [['Bearer [A-Za-z0-9]{16,}', /Be\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:23 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:217 [hf_] const pats = [['Bearer [A-Za-z0-9]{16,}', /Be\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:24 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:217 [password=] const pats = [['Bearer [A-Za-z0-9]{16,}\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:24 [password=] hw/test/e2e/tests/02-unit.spec.mjs:217 [password=] const pats = [['Bearer [A-Za-z0-9]{16,}\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:25 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:229 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:25 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:229 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:25 [password=] hw/test/e2e/tests/02-unit.spec.mjs:229 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:26 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:229 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:26 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:229 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:26 [password=] hw/test/e2e/tests/02-unit.spec.mjs:229 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:27 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:229 [password=] const r2 = await c.check('grep Bearer/s\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:27 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:229 [password=] const r2 = await c.check('grep Bearer/s\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:27 [password=] hw/test/e2e/tests/02-unit.spec.mjs:229 [password=] const r2 = await c.check('grep Bearer/s\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 62\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:423 [hf_] def _guard_split(hf_split: str) -> None:\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:424 [hf_] if hf_split not in HF_SPLITS:\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:425 [hf_] die(f\\\"split '{hf_split}' is not allowed (only train and validation; never test)\\\")\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:428 [hf_] def hf_parquet_files() -> dict[str, list[tuple[str, str | None]]]:\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:446 [hf_] def hf_download(path_in_repo: str, dest_dir: Path, expect_sha: str | None) -> tuple[Path, \",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:490 [hf_] def iter_hf_rows_api(hf_split: str, offset: int, length: int):\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:492 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:497 [hf_] + f\\\"&config=default&split={hf_split}&offset={offset + got}&length={n}\\\")\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:539 [hf_] for hf_split, entries in hf_parquet_files().items():\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:540 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:543 [hf_] p, digest = hf_download(rfile, cache, lfs_sha)\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:545 [hf_] prov[\\\"files\\\"].append({\\\"split\\\": hf_split, \\\"file\\\": rfile, \\\"sha256\\\": digest})\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:546 [hf_] files[HF_SPLITS[hf_split]] = paths\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:563 [hf_] return {\\\"train\\\": lambda: iter_hf_rows_api(\\\"train\\\", 0, limits[\\\"train\\\"]),\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:564 [hf_] \\\"val\\\": lambda: iter_hf_rows_api(\\\"validation\\\", 0, limits[\\\"val\\\"])}, prov\",\u001b[39m\n\u001b[31m+   \"hw/app/web/server.mjs:74 [password=] if(path==='/api/login' && method==='POST') { const body=await json(req); const row=(await \",\u001b[39m\n\u001b[31m+   \"hw/test/TEST-PLAN.md:262 [sk-] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา `.env` (ไม่ใช่ `.env.example`) \",\u001b[39m\n\u001b[31m+   \"hw/test/TEST-PLAN.md:262 [hf_] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา `.env` (ไม่ใช่ `.env.example`) \",\u001b[39m\n\u001b[31m+   \"hw/test/TEST-PLAN.md:262 [password=] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา `.env` (ไม่ใช่ `.env.example`) \",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:221 [sk-] const pats = [['Bearer [A-Za-z0-9]{16,}', /Bearer [A-Za-z0-9]{16,}/], ['sk-', /sk-/], ['hf\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:221 [hf_] const pats = [['Bearer [A-Za-z0-9]{16,}', /Bearer [A-Za-z0-9]{16,}/], ['sk-', /sk-/], ['hf\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:221 [password=] const pats = [['Bearer [A-Za-z0-9]{16,}', /Bearer [A-Za-z0-9]{16,}/], ['sk-', /sk-/], ['hf\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:232 [sk-] const real = [/sk-[A-Za-z0-9_-]{20,}/, /hf_[A-Za-z0-9]{30,}/, /Bearer [A-Za-z0-9]{16,}/, /\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:232 [hf_] const real = [/sk-[A-Za-z0-9_-]{20,}/, /hf_[A-Za-z0-9]{30,}/, /Bearer [A-Za-z0-9]{16,}/, /\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:238 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_/password= = 0 รายการ', hits.length === 0, `$\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:238 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_/password= = 0 รายการ', hits.length === 0, `$\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:238 [password=] const r2 = await c.check('grep Bearer/sk-/hf_/password= = 0 รายการ', hits.length === 0, `$\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:3 [hf_] hw/app/ai/train/train.py:423 [hf_] def _guard_split(hf_split: str) -> None:\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:4 [hf_] hw/app/ai/train/train.py:424 [hf_] if hf_split not in HF_SPLITS:\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:5 [hf_] hw/app/ai/train/train.py:425 [hf_] die(f\\\"split '{hf_split}' is not allowed (only train and\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:6 [hf_] hw/app/ai/train/train.py:428 [hf_] def hf_parquet_files() -> dict[str, list[tuple[str, str\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:7 [hf_] hw/app/ai/train/train.py:446 [hf_] def hf_download(path_in_repo: str, dest_dir: Path, expe\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:8 [hf_] hw/app/ai/train/train.py:490 [hf_] def iter_hf_rows_api(hf_split: str, offset: int, length\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:9 [hf_] hw/app/ai/train/train.py:492 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:10 [hf_] hw/app/ai/train/train.py:497 [hf_] + f\\\"&config=default&split={hf_split}&offset={offset + g\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:11 [hf_] hw/app/ai/train/train.py:539 [hf_] for hf_split, entries in hf_parquet_files().items():\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:12 [hf_] hw/app/ai/train/train.py:540 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:13 [hf_] hw/app/ai/train/train.py:543 [hf_] p, digest = hf_download(rfile, cache, lfs_sha)\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:14 [hf_] hw/app/ai/train/train.py:545 [hf_] prov[\\\"files\\\"].append({\\\"split\\\": hf_split, \\\"file\\\": rfile,\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:15 [hf_] hw/app/ai/train/train.py:546 [hf_] files[HF_SPLITS[hf_split]] = paths\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:16 [hf_] hw/app/ai/train/train.py:563 [hf_] return {\\\"train\\\": lambda: iter_hf_rows_api(\\\"train\\\", 0, l\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:17 [hf_] hw/app/ai/train/train.py:564 [hf_] \\\"val\\\": lambda: iter_hf_rows_api(\\\"validation\\\", 0, limits\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:18 [password=] hw/app/web/server.mjs:74 [password=] if(path==='/api/login' && method==='POST') { const bo\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:19 [sk-] hw/test/TEST-PLAN.md:262 [sk-] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา \",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:20 [hf_] hw/test/TEST-PLAN.md:262 [hf_] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา \",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:21 [password=] hw/test/TEST-PLAN.md:262 [password=] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-file\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:22 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:217 [sk-] const pats = [['Bearer [A-Za-z0-9]{16,}', /Be\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:23 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:217 [hf_] const pats = [['Bearer [A-Za-z0-9]{16,}', /Be\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:23 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:217 [hf_] const pats = [['Bearer [A-Za-z0-9]{16,}', /Be\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:24 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:217 [password=] const pats = [['Bearer [A-Za-z0-9]{16,}\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:24 [password=] hw/test/e2e/tests/02-unit.spec.mjs:217 [password=] const pats = [['Bearer [A-Za-z0-9]{16,}\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:25 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:229 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:25 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:229 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:25 [password=] hw/test/e2e/tests/02-unit.spec.mjs:229 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:26 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:229 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:26 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:229 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:26 [password=] hw/test/e2e/tests/02-unit.spec.mjs:229 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:27 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:229 [password=] const r2 = await c.check('grep Bearer/s\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:27 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:229 [password=] const r2 = await c.check('grep Bearer/s\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:27 [password=] hw/test/e2e/tests/02-unit.spec.mjs:229 [password=] const r2 = await c.check('grep Bearer/s\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/02-unit.spec.mjs:242:16",
+                    "location": {
+                      "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/02-unit.spec.mjs",
+                      "column": 16,
+                      "line": 242
+                    },
+                    "snippet": "  240 |   fs.writeFileSync(path.join(REPO, 'hw/test/evidence/sys/TC-SEC-2.txt'), [`files=${list.length}`, `env_files=${envFiles.join(',')}`, `token_shaped=${tokenHits.length}`, `storage_state_files=${storage.length}`, `literal_grep_hits=${hits.length}`, ...hits].join('\\n') + '\\n');\n  241 |   expect(envFiles).toEqual([]);\n> 242 |   expect(hits).toEqual([]);\n      |                ^\n  243 | });\n  244 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/02-unit.spec.mjs",
+                        "column": 16,
+                        "line": 242
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 62\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:423 [hf_] def _guard_split(hf_split: str) -> None:\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:424 [hf_] if hf_split not in HF_SPLITS:\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:425 [hf_] die(f\\\"split '{hf_split}' is not allowed (only train and validation; never test)\\\")\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:428 [hf_] def hf_parquet_files() -> dict[str, list[tuple[str, str | None]]]:\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:446 [hf_] def hf_download(path_in_repo: str, dest_dir: Path, expect_sha: str | None) -> tuple[Path, \",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:490 [hf_] def iter_hf_rows_api(hf_split: str, offset: int, length: int):\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:492 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:497 [hf_] + f\\\"&config=default&split={hf_split}&offset={offset + got}&length={n}\\\")\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:539 [hf_] for hf_split, entries in hf_parquet_files().items():\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:540 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:543 [hf_] p, digest = hf_download(rfile, cache, lfs_sha)\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:545 [hf_] prov[\\\"files\\\"].append({\\\"split\\\": hf_split, \\\"file\\\": rfile, \\\"sha256\\\": digest})\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:546 [hf_] files[HF_SPLITS[hf_split]] = paths\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:563 [hf_] return {\\\"train\\\": lambda: iter_hf_rows_api(\\\"train\\\", 0, limits[\\\"train\\\"]),\",\u001b[39m\n\u001b[31m+   \"hw/app/ai/train/train.py:564 [hf_] \\\"val\\\": lambda: iter_hf_rows_api(\\\"validation\\\", 0, limits[\\\"val\\\"])}, prov\",\u001b[39m\n\u001b[31m+   \"hw/app/web/server.mjs:74 [password=] if(path==='/api/login' && method==='POST') { const body=await json(req); const row=(await \",\u001b[39m\n\u001b[31m+   \"hw/test/TEST-PLAN.md:262 [sk-] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา `.env` (ไม่ใช่ `.env.example`) \",\u001b[39m\n\u001b[31m+   \"hw/test/TEST-PLAN.md:262 [hf_] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา `.env` (ไม่ใช่ `.env.example`) \",\u001b[39m\n\u001b[31m+   \"hw/test/TEST-PLAN.md:262 [password=] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา `.env` (ไม่ใช่ `.env.example`) \",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:221 [sk-] const pats = [['Bearer [A-Za-z0-9]{16,}', /Bearer [A-Za-z0-9]{16,}/], ['sk-', /sk-/], ['hf\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:221 [hf_] const pats = [['Bearer [A-Za-z0-9]{16,}', /Bearer [A-Za-z0-9]{16,}/], ['sk-', /sk-/], ['hf\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:221 [password=] const pats = [['Bearer [A-Za-z0-9]{16,}', /Bearer [A-Za-z0-9]{16,}/], ['sk-', /sk-/], ['hf\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:232 [sk-] const real = [/sk-[A-Za-z0-9_-]{20,}/, /hf_[A-Za-z0-9]{30,}/, /Bearer [A-Za-z0-9]{16,}/, /\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:232 [hf_] const real = [/sk-[A-Za-z0-9_-]{20,}/, /hf_[A-Za-z0-9]{30,}/, /Bearer [A-Za-z0-9]{16,}/, /\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:238 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_/password= = 0 รายการ', hits.length === 0, `$\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:238 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_/password= = 0 รายการ', hits.length === 0, `$\",\u001b[39m\n\u001b[31m+   \"hw/test/e2e/tests/02-unit.spec.mjs:238 [password=] const r2 = await c.check('grep Bearer/sk-/hf_/password= = 0 รายการ', hits.length === 0, `$\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:3 [hf_] hw/app/ai/train/train.py:423 [hf_] def _guard_split(hf_split: str) -> None:\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:4 [hf_] hw/app/ai/train/train.py:424 [hf_] if hf_split not in HF_SPLITS:\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:5 [hf_] hw/app/ai/train/train.py:425 [hf_] die(f\\\"split '{hf_split}' is not allowed (only train and\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:6 [hf_] hw/app/ai/train/train.py:428 [hf_] def hf_parquet_files() -> dict[str, list[tuple[str, str\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:7 [hf_] hw/app/ai/train/train.py:446 [hf_] def hf_download(path_in_repo: str, dest_dir: Path, expe\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:8 [hf_] hw/app/ai/train/train.py:490 [hf_] def iter_hf_rows_api(hf_split: str, offset: int, length\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:9 [hf_] hw/app/ai/train/train.py:492 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:10 [hf_] hw/app/ai/train/train.py:497 [hf_] + f\\\"&config=default&split={hf_split}&offset={offset + g\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:11 [hf_] hw/app/ai/train/train.py:539 [hf_] for hf_split, entries in hf_parquet_files().items():\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:12 [hf_] hw/app/ai/train/train.py:540 [hf_] _guard_split(hf_split)\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:13 [hf_] hw/app/ai/train/train.py:543 [hf_] p, digest = hf_download(rfile, cache, lfs_sha)\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:14 [hf_] hw/app/ai/train/train.py:545 [hf_] prov[\\\"files\\\"].append({\\\"split\\\": hf_split, \\\"file\\\": rfile,\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:15 [hf_] hw/app/ai/train/train.py:546 [hf_] files[HF_SPLITS[hf_split]] = paths\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:16 [hf_] hw/app/ai/train/train.py:563 [hf_] return {\\\"train\\\": lambda: iter_hf_rows_api(\\\"train\\\", 0, l\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:17 [hf_] hw/app/ai/train/train.py:564 [hf_] \\\"val\\\": lambda: iter_hf_rows_api(\\\"validation\\\", 0, limits\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:18 [password=] hw/app/web/server.mjs:74 [password=] if(path==='/api/login' && method==='POST') { const bo\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:19 [sk-] hw/test/TEST-PLAN.md:262 [sk-] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา \",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:20 [hf_] hw/test/TEST-PLAN.md:262 [hf_] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-files` หา \",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:21 [password=] hw/test/TEST-PLAN.md:262 [password=] | TC-SEC-2 | ไม่มีความลับใน repository | `git ls-file\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:22 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:217 [sk-] const pats = [['Bearer [A-Za-z0-9]{16,}', /Be\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:23 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:217 [hf_] const pats = [['Bearer [A-Za-z0-9]{16,}', /Be\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:23 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:217 [hf_] const pats = [['Bearer [A-Za-z0-9]{16,}', /Be\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:24 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:217 [password=] const pats = [['Bearer [A-Za-z0-9]{16,}\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:24 [password=] hw/test/e2e/tests/02-unit.spec.mjs:217 [password=] const pats = [['Bearer [A-Za-z0-9]{16,}\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:25 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:229 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:25 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:229 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:25 [password=] hw/test/e2e/tests/02-unit.spec.mjs:229 [sk-] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:26 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:229 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:26 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:229 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:26 [password=] hw/test/e2e/tests/02-unit.spec.mjs:229 [hf_] const r2 = await c.check('grep Bearer/sk-/hf_\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:27 [sk-] hw/test/e2e/tests/02-unit.spec.mjs:229 [password=] const r2 = await c.check('grep Bearer/s\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:27 [hf_] hw/test/e2e/tests/02-unit.spec.mjs:229 [password=] const r2 = await c.check('grep Bearer/s\",\u001b[39m\n\u001b[31m+   \"hw/test/evidence/sys/TC-SEC-2.txt:27 [password=] hw/test/e2e/tests/02-unit.spec.mjs:229 [password=] const r2 = await c.check('grep Bearer/s\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  240 |   fs.writeFileSync(path.join(REPO, 'hw/test/evidence/sys/TC-SEC-2.txt'), [`files=${list.length}`, `env_files=${envFiles.join(',')}`, `token_shaped=${tokenHits.length}`, `storage_state_files=${storage.length}`, `literal_grep_hits=${hits.length}`, ...hits].join('\\n') + '\\n');\n  241 |   expect(envFiles).toEqual([]);\n> 242 |   expect(hits).toEqual([]);\n      |                ^\n  243 | });\n  244 |\n    at /workspace/final-hw/track-a/hw/test/e2e/tests/02-unit.spec.mjs:242:16"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T06:23:00.338Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/final-hw/track-a/.local/e2e-out/A/test-output/02-unit-TC-SEC-2-ไม่มีความลับใน-repository-SYS/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/final-hw/track-a/hw/test/e2e/tests/02-unit.spec.mjs",
+                    "column": 16,
+                    "line": 242
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "999d3d7aab9e38d5b361-5d4f023478e719e8d32c",
+          "file": "02-unit.spec.mjs",
+          "line": 216,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-21T06:22:23.339Z",
+    "duration": 42751.921,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

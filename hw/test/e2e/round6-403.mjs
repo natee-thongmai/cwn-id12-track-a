@@ -1,0 +1,18 @@
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+const dir = new URL('../evidence/round6/', import.meta.url).pathname;
+const browser = await chromium.launch({headless:true});
+const context = await browser.newContext({viewport:{width:960,height:600},recordVideo:{dir:dir+'videos/.raw',size:{width:960,height:600}}});
+const page = await context.newPage();
+await page.goto('http://127.0.0.1:3430/login');
+await page.getByTestId('login-username').fill('staff1');
+await page.getByTestId('login-password').fill('Hw-test-pass');
+await page.getByTestId('login-submit').click();
+await page.waitForURL('**/submit');
+const response = await page.goto('http://127.0.0.1:3430/telemetry');
+const stamp = page.getByTestId('build-stamp');
+const result = {http:response.status(),text:await stamp.innerText(),data:await stamp.evaluate(e=>({...e.dataset}))};
+await page.waitForTimeout(2500);
+const video=page.video(); await context.close(); await video.saveAs(dir+'videos/TC-BLD-403.webm'); await video.delete(); await browser.close();
+fs.writeFileSync(dir+'TC-BLD-1-403.json', JSON.stringify(result,null,2));
+console.log(JSON.stringify(result));

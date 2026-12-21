@@ -1,0 +1,115 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      TZ: UTC
+      POSTGRES_USER: ${POSTGRES_USER:-roadcount}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-roadcount-local-only}
+      POSTGRES_DB: ${POSTGRES_DB:-roadcount}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"']
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  nginx:
+    image: nginx:1.27-alpine
+    environment:
+      TZ: UTC
+      STUDENT_TAG: ${STUDENT_TAG:-hw-12a-xxxxxx}
+      AI_API_KEY: ${AI_API_KEY:-mock-only-not-a-secret}
+    volumes:
+      - ./logs:/var/log/hw
+    command:
+      - /bin/sh
+      - -ec
+      - |
+        cat > /tmp/hw.conf.template <<'CONF'
+        log_format hw '$$request_id|$$msec|$$upstream_addr|$$upstream_response_time|$$request_time|$$status|$$request_method|$$uri|$${STUDENT_TAG}';
+        map $$http_authorization $$hw_auth_ok { default 0; "Bearer $${AI_API_KEY}" 1; }
+        upstream hw_ai {
+          least_conn;
+          server 127.0.0.1:8101 max_fails=1 fail_timeout=10s;
+          server 127.0.0.1:8201 max_fails=1 fail_timeout=10s;
+        }
+        server {
+          listen 8080;
+          client_max_body_size 32m;
+          access_log /var/log/hw/nginx_access.log hw;
+          error_log /var/log/hw/nginx_error.log warn;
+          add_header X-Request-Id $$request_id always;
+          add_header X-Upstream $$upstream_addr always;
+          location / {
+            if ($$hw_auth_ok = 0) { return 401 '{"error":"unauthorized"}'; }
+            proxy_pass http://hw_ai;
+            proxy_http_version 1.1;
+            proxy_set_header Connection "";
+            proxy_set_header X-Request-Id $$request_id;
+            proxy_hide_header X-Request-Id;
+            proxy_hide_header X-Upstream;
+            proxy_next_upstream error timeout non_idempotent;
+            proxy_connect_timeout 2s;
+            proxy_send_timeout 65s;
+            proxy_read_timeout 65s;
+          }
+        }
+        CONF
+        envsubst '$${STUDENT_TAG} $${AI_API_KEY}' < /tmp/hw.conf.template > /etc/nginx/conf.d/default.conf
+        exec nginx -g 'daemon off;'
+  web:
+    build: ./web
+    ports:
+      - '3430:3430'
+    extra_hosts:
+      - host.docker.internal:host-gateway
+    volumes:
+      - ../../.git:/repo-git:ro
+    depends_on:
+      db:
+        condition: service_healthy
+      nginx:
+        condition: service_started
+    environment:
+      TZ: UTC
+      PORT: '3430'
+      AI_MODE: ${AI_MODE:-mock}
+      ENABLE_TEST_API: ${ENABLE_TEST_API:-1}
+      TEST_KEY: ${TEST_KEY:-hw-test-key}
+      BUG_MODE: ${BUG_MODE:-0}
+      STUDENT_TAG: ${STUDENT_TAG:-hw-12a-xxxxxx}
+      SEED_PASSWORD: ${SEED_PASSWORD:-Hw-test-pass}
+      SESSION_SECRET: ${SESSION_SECRET:-mock-only-session-secret-not-for-gpu-mode}
+      GIT_COMMIT: ${GIT_COMMIT:-}
+      VAST_INSTANCE_ID: ${VAST_INSTANCE_ID:-}
+      DATABASE_URL: ${DATABASE_URL:-postgres://roadcount:roadcount-local-only@db:5432/roadcount}
+      AI_BASE_URL: ${AI_BASE_URL:-http://nginx:8080}
+      AI_API_KEY: ${AI_API_KEY:-mock-only-not-a-secret}
+      AI_TIMEOUT_MS: ${AI_TIMEOUT_MS:-60000}
+      AI_UPSTREAMS: ${AI_UPSTREAMS:-127.0.0.1:8101,127.0.0.1:8201}
+      DISPATCH_CONCURRENCY: ${DISPATCH_CONCURRENCY:-4}
+      DISPATCH_POLL_MS: ${DISPATCH_POLL_MS:-100}
+      RETRY_BACKOFF_MS: ${RETRY_BACKOFF_MS:-200}
+  mock-ai-0: &mock
+    build: ./mock-ai
+    network_mode: service:nginx
+    depends_on:
+      nginx:
+        condition: service_started
+    environment: &mock-env
+      TZ: UTC
+      MOCK_PORT: '8101'
+      MOCK_NAME: mock-ai-0
+      STUDENT_TAG: ${STUDENT_TAG:-hw-12a-xxxxxx}
+      AI_API_KEY: ${AI_API_KEY:-mock-only-not-a-secret}
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+      MOCK_CONF_THRESHOLD: ${MOCK_CONF_THRESHOLD:-0.25}
+      MOCK_IMGSZ: ${MOCK_IMGSZ:-640}
+  mock-ai-1:
+    <<: *mock
+    environment:
+      <<: *mock-env
+      MOCK_PORT: '8201'
+      MOCK_NAME: mock-ai-1
+volumes:
+  pgdata:

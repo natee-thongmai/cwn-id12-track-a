@@ -40,7 +40,7 @@
 | EX-7 | ผ่าน: TC-ANS-2 และ TC-ANS-3 |
 | EX-8 | ไม่ผ่าน: BUG-HUNT แบบ blind 2/3; ตรวจเพิ่มเติมหลังเปิดรายละเอียดยืนยัน 3/3 แต่รอบ B ไม่ครบ |
 
-ผล serving และความแม่นยำยังไม่มีข้อมูลจริง ห้ามตีความผล mock เป็นผล GPU. ชื่อ รหัสพนักงาน ป้ายจริง และ commit ส่งมอบรอเจ้าของกรอก
+ผล serving และความแม่นยำมาจากเครื่อง GPU จริง ดู `results/train/COMPARE.md` `results/serving/SERVING.md` `results/cost.md` (ผล mock ของ TEST-REPORT ไม่ใช่ผล GPU). ชื่อ รหัสพนักงาน ป้ายจริง และ commit ส่งมอบรอเจ้าของกรอก
 
 รอบ 3: TC-SYS-2 ผ่านบน stack เดิม; TC-SEC-2 ไม่ผ่านตาม literal grep ในแผนซึ่งมี false positive (ดู TEST-REPORT); TC-AUTH-1/2/3, TC-G12-3/5/6/7/8 และ TC-TAPI-1 ผ่าน. การตรวจ G6 หลังเปิดรายละเอียดพบ BUG_MODE=1 ตอบ 429 และโหมดปกติตอบ 201; ไม่ใช่ผล blind.
 

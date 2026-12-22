@@ -54,3 +54,20 @@ The owner opened these hidden images personally and counted the vehicles by eye.
 | 58d89bd7 | เห็น car อย่างน้อย 10 คัน และ truck อย่างน้อย 6 คัน รวมอย่างน้อย 16 คัน โมเดลนับ car 9 รวม 15 จึงให้ OK ทั้งที่เข้าเกณฑ์ WARN |
 | 96ef8b00 | เห็น car อย่างน้อย 11 คัน และ truck อย่างน้อย 5 คัน รวมอย่างน้อย 16 คัน โมเดลนับ car 10 รวม 15 จึงให้ OK ทั้งที่เข้าเกณฑ์ WARN |
 | cf371f5f | เห็น car อย่างน้อย 11 คัน, bus 1 คัน และ truck อย่างน้อย 5 คัน รวมอย่างน้อย 17 คัน โมเดลนับ car 9 รวม 15 จึงให้ OK ทั้งที่เข้าเกณฑ์ WARN |
+
+## Overfitting check (from `train-log.csv` and `val-log.csv`)
+
+`train_loss` is the mean of the logged steps of each epoch; `val_loss` is the value logged at the end of that epoch (`val-log.csv`).
+
+| epoch | train_loss | val_loss |
+|---:|---:|---:|
+| 1 | 4.2347 | 4.6782 |
+| 12 | 2.9894 | 3.6844 |
+| 30 | 2.6827 | 3.4871 |
+| 50 | 2.5012 | 3.3778 |
+| 55 | (not shown) | 3.3498 (lowest) |
+| 74 | 2.3584 | 3.4369 (selected checkpoint) |
+| 90 | 2.2610 | 3.4410 |
+
+Reading: train_loss keeps falling to 2.26 at epoch 90 while val_loss stops improving after epoch ~55 (3.3498) and drifts up to 3.4410, so the gap grows from 0.88 (epoch 50) to 1.18 (epoch 90): mild overfitting in the last ~35 epochs. The selected checkpoint (epoch 74, chosen by validation status_agreement 68.6) is already past the val_loss minimum. Validation `status_agreement` is 68.6 against a 75 target, so the model is also under-fitting the counts (car count bias -1039 over 458 images), not only overfitting.
+What to do next: (1) stop earlier or keep checkpoints by validation loss as well as the status metric, (2) add training data / stronger augmentation for small and occluded cars, (3) lower the confidence threshold only after re-measuring the status confusion matrix.

@@ -1,0 +1,74 @@
+{
+  "tag": "hw-12a-d8oh99",
+  "base_model": "yolo11s.pt",
+  "method": "finetune",
+  "seed": 3492859391,
+  "epochs": 90,
+  "batch_size": 64,
+  "learning_rate": 0.001429,
+  "image_size": 640,
+  "gpus": 1,
+  "conf_threshold": 0.45,
+  "selected_checkpoint": "run/weights/best.pt",
+  "imgsz": 640,
+  "nms_iou": 0.7,
+  "optimizer": "auto -> AdamW",
+  "cos_lr": true,
+  "close_mosaic": 10,
+  "mixup": 0.0,
+  "copy_paste": 0.0,
+  "amp": true,
+  "freeze": 0,
+  "patience": 1000,
+  "save_period": 1,
+  "cache": "ram",
+  "workers": 8,
+  "accumulate": 1,
+  "batches_per_epoch": 42,
+  "base_model_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "ultralytics": "8.3.230",
+  "dataset": {
+    "repo": "Francesco/vehicles-q0x2v",
+    "revision": "c8685b5cdb5d505fe9e79286a8c532729bcac470",
+    "splits": {
+      "train": 2634,
+      "val": 458
+    }
+  },
+  "epochs_plan": {
+    "mode": "auto",
+    "target_minutes": 42.0,
+    "max_loop_minutes": 50.0,
+    "min_epochs": 25,
+    "measured_after_epoch": 2,
+    "sec_per_epoch": 27.89,
+    "planned_epochs": 90,
+    "stopped_early_after_epoch": null
+  },
+  "train_started_utc": "2026-12-22T04:39:07.728Z",
+  "train_ended_utc": "2026-12-22T05:01:12.769Z",
+  "selected_epoch": 74,
+  "selection": {
+    "metric": "status_agreement (R1-R3 + G7) on validation",
+    "n_val": 458,
+    "checkpoints": [
+      "epoch82.pt",
+      "epoch83.pt",
+      "epoch84.pt",
+      "epoch85.pt",
+      "epoch86.pt",
+      "epoch87.pt",
+      "epoch88.pt",
+      "epoch89.pt",
+      "best.pt"
+    ],
+    "conf_grid": [
+      0.1,
+      0.9,
+      0.05
+    ],
+    "trained_status_agreement": 68.6,
+    "baseline_status_agreement": 49.6,
+    "sweep_file": "select-sweep.csv"
+  }
+}

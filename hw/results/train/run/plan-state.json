@@ -1,0 +1,12 @@
+{
+  "planned": true,
+  "epochs": 90,
+  "sec_per_epoch": 27.89,
+  "planned_after_epoch": 2,
+  "loop_seconds_prev": 1302.93,
+  "train_seconds_prev": 1363.61,
+  "started_utc": "2026-12-22T04:39:07.728Z",
+  "loop_seconds": 1302.93,
+  "completed_epochs": 90,
+  "ul_best_epoch": 74
+}

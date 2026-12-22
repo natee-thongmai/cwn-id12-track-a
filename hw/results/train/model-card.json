@@ -1,0 +1,20 @@
+{
+  "tag": "hw-12a-d8oh99",
+  "base_model": "yolo11s.pt",
+  "train_seconds": 1363.61,
+  "best_epoch": 74,
+  "files": [
+    {
+      "name": "best.pt",
+      "sha256": "6366596fc15c136c4f03617b95e95e9ece3ee2a96afdec3dcaf82bf5f3bc97e3",
+      "bytes": 19210577
+    },
+    {
+      "name": "baseline.pt",
+      "sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+      "bytes": 19313732
+    }
+  ],
+  "selection": "status_agreement on validation (train.py select)",
+  "selected_checkpoint": "run/weights/best.pt"
+}

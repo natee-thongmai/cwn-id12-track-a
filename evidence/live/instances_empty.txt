@@ -1,0 +1,2 @@
+2026-12-22T06:25:46Z
+vastai show instances --raw -> 0 instances (Track A instance 67256013 destroyed)

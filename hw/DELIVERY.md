@@ -1,6 +1,6 @@
 # สถานะส่งมอบ RoadCount
 
-**ยังส่งมอบไม่ได้**: ผ่าน 117/119, ไม่ผ่าน 2 (TC-SEC-2 แผนผิด, TC-BUG-1 P1); GIF 119/119. clean clone จาก commit `ad37e0e` ขึ้น health 200 ใน 47.7 วินาที (TC-SYS-1 ผ่าน) และ build-stamp แสดง commit จริง (TC-BLD-1 ผ่าน). ที่ขาด: EX-2 และ EX-8 (TC-BUG-1: รอบ blind พบ 2/3 กติกา; หลังเปิดเอกสารยืนยันครบ 3/3 แต่รอบ B ยังไม่ครบ) · ไม่มีผล train/evaluation/serving GPU หรือ summary.json จริง
+**ยังส่งมอบไม่ได้**: ผ่าน 117/119, ไม่ผ่าน 2 (TC-SEC-2 แผนผิด, TC-BUG-1 P1); GIF 119/119. clean clone จาก commit `ad37e0e` ขึ้น health 200 ใน 47.7 วินาที (TC-SYS-1 ผ่าน) และ build-stamp แสดง commit จริง (TC-BLD-1 ผ่าน). ที่ขาด: EX-2 และ EX-8 (TC-BUG-1: รอบ blind พบ 2/3 กติกา; หลังเปิดเอกสารยืนยันครบ 3/3 แต่รอบ B ยังไม่ครบ) · เฟส GPU เสร็จแล้ว (2026-12-22): validation `status_agreement` trained 68.6 / baseline 49.6 (+19.0 · เป้า 75 ยังไม่ถึง) · ความจุ c1/c2/c3 = 16/16/64 · Failover N=32 errors_40_90 = 0 · C1 e2e 10/10 · ค่าเช่า $1.527 · รายละเอียดใน `results/train/COMPARE.md` · `results/serving/SERVING.md` · `results/cost.md`
 
 | User Story (Must) | Requirement | Test Case ตามแผน | ผล |
 |---|---|---|---|

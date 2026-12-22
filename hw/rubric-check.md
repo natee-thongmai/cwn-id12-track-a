@@ -12,22 +12,22 @@
 | A3b | hw/docs/ | เทียบเงื่อนไข A3b ใน RUBRIC กับหลักฐาน | ยังไม่ยืนยัน |
 | A3c | hw/docs/ | เทียบเงื่อนไข A3c ใน RUBRIC กับหลักฐาน | ยังไม่ยืนยัน |
 | A4 | hw/docs/ | เทียบเงื่อนไข A4 ใน RUBRIC กับหลักฐาน | ยังไม่ยืนยัน |
-| B1 | hw/plan/ และ hw/agent-team/ | เทียบเงื่อนไข B1 ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| B2 | hw/plan/ และ hw/agent-team/ | เทียบเงื่อนไข B2 ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| B3a | hw/plan/ และ hw/agent-team/ | เทียบเงื่อนไข B3a ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| B3b | hw/plan/ และ hw/agent-team/ | เทียบเงื่อนไข B3b ใน RUBRIC กับหลักฐาน | มี snapshot ledger/board/state; ยังไม่มี blocks.json สำหรับเทียบ |
-| C1a | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C1a ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| C1b | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C1b ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| C2a | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C2a ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| C2b | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C2b ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| C2c | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C2c ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| C3a | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C3a ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| C3b | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C3b ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| C3c | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C3c ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| C4a | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C4a ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| C4b | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C4b ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| C4c | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C4c ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| C5 | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C5 ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
+| B1 | hw/plan/ และ hw/agent-team/ | เทียบเงื่อนไข B1 ใน RUBRIC กับหลักฐาน | มี `hw/plan/blocks.json` |
+| B2 | hw/plan/ และ hw/agent-team/ | เทียบเงื่อนไข B2 ใน RUBRIC กับหลักฐาน | มี `hw/plan/PLAN.md` · `dag.png` · `gantt-plan.png` |
+| B3a | hw/plan/ และ hw/agent-team/ | เทียบเงื่อนไข B3a ใน RUBRIC กับหลักฐาน | มี `hw/plan/REPORT.md` · `gantt-actual.png` |
+| B3b | hw/plan/ และ hw/agent-team/ | เทียบเงื่อนไข B3b ใน RUBRIC กับหลักฐาน | มี hw/agent-team/ (board · ledger · state) และ hw/plan/blocks.json |
+| C1a | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C1a ใน RUBRIC กับหลักฐาน | มี `results/deploy/E2E.md` (10 ภาพ) · `nginx_access.log` |
+| C1b | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C1b ใน RUBRIC กับหลักฐาน | มี `evidence/gif/gpu-e2e.gif` |
+| C2a | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C2a ใน RUBRIC กับหลักฐาน | มี predictions ครบทั้ง baseline และ trained · selfcheck K7 PASS · K9 ตรวจครบเฉพาะส่วนที่รันเองได้ |
+| C2b | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C2b ใน RUBRIC กับหลักฐาน | validation status_agreement trained 68.6 vs baseline 49.6 (+19.0) · ผลบนชุดลับตัดสินโดยผู้สอน |
+| C2c | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C2c ใน RUBRIC กับหลักฐาน | trained 68.6 ต่ำกว่าเป้า 75 บน validation (เสี่ยงไม่ได้คะแนนข้อนี้) |
+| C3a | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C3a ใน RUBRIC กับหลักฐาน | มี `loadgen_raw.jsonl.gz` · `summary.json` · selfcheck K10 PASS |
+| C3b | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C3b ใน RUBRIC กับหลักฐาน | ความจุ c1/c2/c3 = 16/16/64 (ดู `SERVING.md`) |
+| C3c | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C3c ใน RUBRIC กับหลักฐาน | error 0.0% ทุกระดับ · มี `gpu-load.gif` |
+| C4a | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C4a ใน RUBRIC กับหลักฐาน | มี `failover_timeline.json` |
+| C4b | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C4b ใน RUBRIC กับหลักฐาน | Failover N=32 errors_40_90 = 0 |
+| C4c | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C4c ใน RUBRIC กับหลักฐาน | มี `gpu-failover.gif` (ถ่ายหลังเหตุการณ์ ระบุไว้แล้ว) |
+| C5 | hw/results/ และ hw/evidence/gif/ | เทียบเงื่อนไข C5 ใน RUBRIC กับหลักฐาน | มี `results/serving/SERVING.md` |
 | D1 | hw/test/ และ hw/evidence/gif/ | เทียบเงื่อนไข D1 ใน RUBRIC กับหลักฐาน | ตรวจรายละเอียดในรายงาน; ยังไม่ครบ |
 | D2a | hw/test/ และ hw/evidence/gif/ | เทียบเงื่อนไข D2a ใน RUBRIC กับหลักฐาน | มีในแผน; ตรวจด้วยตา |
 | D2b | hw/test/ และ hw/evidence/gif/ | เทียบเงื่อนไข D2b ใน RUBRIC กับหลักฐาน | มีในแผน; ตรวจด้วยตา |
@@ -38,12 +38,12 @@
 | D4b | hw/test/ และ hw/evidence/gif/ | เทียบเงื่อนไข D4b ใน RUBRIC กับหลักฐาน | ข้อไม่ผ่าน 2 ข้อจัดสาเหตุแล้ว (TC-SEC-2 แผนผิด · TC-BUG-1 การรันไม่ครบ); ตรวจด้วยตา |
 | D5a | hw/test/ และ hw/evidence/gif/ | เทียบเงื่อนไข D5a ใน RUBRIC กับหลักฐาน | ตรวจรายละเอียดในรายงาน; ยังไม่ครบ |
 | D5b | hw/test/ และ hw/evidence/gif/ | เทียบเงื่อนไข D5b ใน RUBRIC กับหลักฐาน | ตรวจรายละเอียดในรายงาน; ยังไม่ครบ |
-| E1a | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E1a ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| E1b | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E1b ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| E1c | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E1c ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| E2a | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E2a ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| E2b | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E2b ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
-| E2c | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E2c ใน RUBRIC กับหลักฐาน | ขาดหลักฐาน |
+| E1a | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E1a ใน RUBRIC กับหลักฐาน | มี `results/cost.md` = $1.527 ตรงแถวใน `vast_billing.csv` |
+| E1b | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E1b ใน RUBRIC กับหลักฐาน | instance 67256013 ลบแล้ว · `instances_empty.txt` (รออยู่ใน evidence-live) |
+| E1c | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E1c ใน RUBRIC กับหลักฐาน | มี `vast_backcheck.mp4` (รอ push เข้า evidence-live) |
+| E2a | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E2a ใน RUBRIC กับหลักฐาน | `heartbeat.jsonl` 707 บรรทัด · โซ่ต่อเนื่อง |
+| E2b | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E2b ใน RUBRIC กับหลักฐาน | push ทุก ~10 นาทีระหว่าง heartbeat แรกถึงสุดท้าย |
+| E2c | hw/DELIVERY.md และ hw/results/ | เทียบเงื่อนไข E2c ใน RUBRIC กับหลักฐาน | timelapse 269 เฟรมอยู่ในโซ่ heartbeat · `train.mp4` `eval.mp4` |
 | E3a | hw/DELIVERY.md | ตาราง US→REQ→TC→ผล ครบทุก Must | มีครบ; US-22 อัปเดตรอบ 7 (SYS-1/BLD-1 ผ่าน) · US-20 ยังไม่ครบเพราะ TC-BUG-1 |
 | E3b | hw/DELIVERY.md · TEST-REPORT · summary.json | ข้อสรุปเทียบ Exit Criteria | สอดคล้อง: "ยังส่งมอบไม่ได้" เพราะ EX-2/EX-8 ไม่ผ่าน; EX-1/3/4/5/6/7 ผ่าน · ยังไม่มี summary.json จริง (GPU ไม่ได้รัน) |
 
